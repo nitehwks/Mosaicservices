@@ -79,24 +79,55 @@
 }
 
 .text-secondary {
-  color: hsl(215, 16%, 47%);
+  color: hsl(var(--secondary));
 }
 
 .text-dark-slate {
-  color: hsl(210, 24%, 16%);
+  color: var(--dark-slate);
 }
 
 .bg-neutral {
-  background-color: hsl(248, 24%, 97%);
+  background-color: var(--neutral);
 }
 
 .bg-dark-slate {
-  background-color: hsl(210, 24%, 16%);
+  background-color: var(--dark-slate);
+}
+
+/* Theme-aware text colors */
+.text-primary {
+  color: hsl(var(--primary));
+}
+
+.text-accent {
+  color: hsl(var(--accent));
+}
+
+/* Theme-aware background colors */
+.bg-primary {
+  background-color: hsl(var(--primary));
+}
+
+.bg-accent {
+  background-color: hsl(var(--accent));
+}
+
+/* Theme-aware hover states */
+.hover\:bg-primary:hover {
+  background-color: hsl(var(--primary));
+}
+
+.hover\:text-primary:hover {
+  color: hsl(var(--primary));
+}
+
+.hover\:border-primary:hover {
+  border-color: hsl(var(--primary));
 }
 
 /* Hero background */
 .hero-bg {
-  background: linear-gradient(135deg, var(--primary) 0%, var(--dark-slate) 100%);
+  background: linear-gradient(135deg, hsl(var(--primary)) 0%, var(--dark-slate) 100%);
 }
 
 /* Gallery hover animations */
@@ -166,41 +197,41 @@
 
 /* Theme-specific overrides */
 [data-theme="forest"] {
-  --primary: hsl(142, 76%, 36%);
-  --secondary: hsl(142, 25%, 55%);
-  --accent: hsl(32, 95%, 60%);
+  --primary: 142 76% 36%;
+  --secondary: 142 25% 55%;
+  --accent: 32 95% 60%;
   --dark-slate: hsl(156, 24%, 16%);
   --neutral: hsl(140, 24%, 97%);
 }
 
 [data-theme="slate"] {
-  --primary: hsl(215, 28%, 17%);
-  --secondary: hsl(215, 20%, 65%);
-  --accent: hsl(340, 82%, 52%);
+  --primary: 215 28% 17%;
+  --secondary: 215 20% 65%;
+  --accent: 340 82% 52%;
   --dark-slate: hsl(222, 84%, 5%);
   --neutral: hsl(210, 24%, 97%);
 }
 
 [data-theme="sunset"] {
-  --primary: hsl(24, 95%, 53%);
-  --secondary: hsl(24, 25%, 55%);
-  --accent: hsl(45, 100%, 65%);
+  --primary: 24 95% 53%;
+  --secondary: 24 25% 55%;
+  --accent: 45 100% 65%;
   --dark-slate: hsl(14, 24%, 16%);
   --neutral: hsl(33, 24%, 97%);
 }
 
 [data-theme="ocean"] {
-  --primary: hsl(172, 66%, 50%);
-  --secondary: hsl(172, 25%, 55%);
-  --accent: hsl(198, 93%, 60%);
+  --primary: 172 66% 50%;
+  --secondary: 172 25% 55%;
+  --accent: 198 93% 60%;
   --dark-slate: hsl(184, 24%, 16%);
   --neutral: hsl(180, 24%, 97%);
 }
 
 [data-theme="purple"] {
-  --primary: hsl(271, 81%, 56%);
-  --secondary: hsl(271, 25%, 55%);
-  --accent: hsl(51, 100%, 65%);
+  --primary: 271 81% 56%;
+  --secondary: 271 25% 55%;
+  --accent: 51 100% 65%;
   --dark-slate: hsl(263, 24%, 16%);
   --neutral: hsl(270, 24%, 97%);
 }
