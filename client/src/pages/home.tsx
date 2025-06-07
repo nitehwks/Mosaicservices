@@ -10,6 +10,13 @@ export default function HomePage() {
       <section className="hero-bg py-20 lg:py-32">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
+            <div className="mb-8">
+              <img 
+                src="@assets/a0a7a0d0-5f4b-4638-9b96-7a463277ab4e_1749290608963.jpeg" 
+                alt="Mosaic Services LLC Logo" 
+                className="mx-auto h-32 md:h-40 w-auto mb-6"
+              />
+            </div>
             <h1 className="text-4xl md:text-6xl font-bold text-white mb-6">
               Your Complete <span className="text-accent">Handyman Solution</span>
             </h1>
