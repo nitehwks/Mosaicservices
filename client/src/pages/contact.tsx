@@ -67,9 +67,9 @@ export default function ContactPage() {
     <section className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h1 className="text-4xl md:text-5xl font-bold text-dark-slate mb-4">Get Your Free Estimate</h1>
+          <h1 className="text-4xl md:text-5xl font-bold text-dark-slate mb-4">Get Your Free Quote</h1>
           <p className="text-xl text-secondary max-w-3xl mx-auto">
-            Ready to transform your home? Contact Mosaic Services LLC today for a free consultation and estimate.
+            Need handyman services or home repairs? Contact Mosaic Services LLC today for a free quote and consultation.
           </p>
         </div>
 
@@ -77,7 +77,7 @@ export default function ContactPage() {
           {/* Contact Form */}
           <Card className="bg-neutral shadow-lg">
             <CardContent className="p-8">
-              <h2 className="text-2xl font-semibold text-dark-slate mb-6">Request Your Free Estimate</h2>
+              <h2 className="text-2xl font-semibold text-dark-slate mb-6">Request Your Free Quote</h2>
               <Form {...form}>
                 <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
                   <div className="grid md:grid-cols-2 gap-6">
@@ -164,9 +164,10 @@ export default function ContactPage() {
                             </SelectTrigger>
                           </FormControl>
                           <SelectContent>
-                            <SelectItem value="kitchen">Kitchen Remodeling</SelectItem>
-                            <SelectItem value="bathroom">Bathroom Renovation</SelectItem>
-                            <SelectItem value="whole-home">Whole Home Remodeling</SelectItem>
+                            <SelectItem value="repairs">General Repairs & Maintenance</SelectItem>
+                            <SelectItem value="painting">Painting & Flooring</SelectItem>
+                            <SelectItem value="installation">Installation Services</SelectItem>
+                            <SelectItem value="remodeling">Kitchen/Bathroom Remodeling</SelectItem>
                             <SelectItem value="other">Other</SelectItem>
                           </SelectContent>
                         </Select>
@@ -223,7 +224,7 @@ export default function ContactPage() {
                     disabled={contactMutation.isPending}
                     className="w-full bg-primary hover:bg-blue-700 text-white py-4 text-lg font-semibold"
                   >
-                    {contactMutation.isPending ? "Submitting..." : "Get My Free Estimate"}
+                    {contactMutation.isPending ? "Submitting..." : "Get My Free Quote"}
                   </Button>
                 </form>
               </Form>

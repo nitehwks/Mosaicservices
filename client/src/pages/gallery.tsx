@@ -26,9 +26,11 @@ export default function GalleryPage() {
 
   const categories = [
     { id: "all", label: "All Projects" },
-    { id: "kitchen", label: "Kitchens" },
-    { id: "bathroom", label: "Bathrooms" },
-    { id: "whole-home", label: "Whole Home" },
+    { id: "repairs", label: "Repairs" },
+    { id: "painting", label: "Painting" },
+    { id: "flooring", label: "Flooring" },
+    { id: "installation", label: "Installation" },
+    { id: "remodeling", label: "Remodeling" },
   ];
 
   const getCategoryProjects = (category: string) => {
@@ -96,42 +98,70 @@ export default function GalleryPage() {
           <>
             {activeCategory === "all" ? (
               <>
-                {/* Kitchen Projects */}
-                {getCategoryProjects("kitchen").length > 0 && (
+                {/* Repair Projects */}
+                {getCategoryProjects("repairs").length > 0 && (
                   <div className="mb-16">
                     <h2 className="text-3xl font-bold text-dark-slate mb-8 text-center">
-                      Kitchen Transformations
+                      Repair & Maintenance Work
                     </h2>
                     <div className="grid md:grid-cols-2 gap-8">
-                      {getCategoryProjects("kitchen").map((project) => (
+                      {getCategoryProjects("repairs").map((project) => (
                         <ProjectCard key={project.id} project={project} />
                       ))}
                     </div>
                   </div>
                 )}
 
-                {/* Bathroom Projects */}
-                {getCategoryProjects("bathroom").length > 0 && (
+                {/* Painting Projects */}
+                {getCategoryProjects("painting").length > 0 && (
                   <div className="mb-16">
                     <h2 className="text-3xl font-bold text-dark-slate mb-8 text-center">
-                      Bathroom Renovations
+                      Painting Projects
                     </h2>
                     <div className="grid md:grid-cols-2 gap-8">
-                      {getCategoryProjects("bathroom").map((project) => (
+                      {getCategoryProjects("painting").map((project) => (
                         <ProjectCard key={project.id} project={project} />
                       ))}
                     </div>
                   </div>
                 )}
 
-                {/* Whole Home Projects */}
-                {getCategoryProjects("whole-home").length > 0 && (
+                {/* Flooring Projects */}
+                {getCategoryProjects("flooring").length > 0 && (
                   <div className="mb-16">
                     <h2 className="text-3xl font-bold text-dark-slate mb-8 text-center">
-                      Whole Home Transformations
+                      Flooring Installation
                     </h2>
                     <div className="grid md:grid-cols-2 gap-8">
-                      {getCategoryProjects("whole-home").map((project) => (
+                      {getCategoryProjects("flooring").map((project) => (
+                        <ProjectCard key={project.id} project={project} />
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                {/* Installation Projects */}
+                {getCategoryProjects("installation").length > 0 && (
+                  <div className="mb-16">
+                    <h2 className="text-3xl font-bold text-dark-slate mb-8 text-center">
+                      Installation Services
+                    </h2>
+                    <div className="grid md:grid-cols-2 gap-8">
+                      {getCategoryProjects("installation").map((project) => (
+                        <ProjectCard key={project.id} project={project} />
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                {/* Remodeling Projects */}
+                {getCategoryProjects("remodeling").length > 0 && (
+                  <div className="mb-16">
+                    <h2 className="text-3xl font-bold text-dark-slate mb-8 text-center">
+                      Remodeling Projects
+                    </h2>
+                    <div className="grid md:grid-cols-2 gap-8">
+                      {getCategoryProjects("remodeling").map((project) => (
                         <ProjectCard key={project.id} project={project} />
                       ))}
                     </div>

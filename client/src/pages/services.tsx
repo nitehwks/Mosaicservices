@@ -61,92 +61,98 @@ export default function ServicesPage() {
           </div>
         </div>
 
-        {/* Bathroom Renovation Detail */}
+        {/* Painting & Flooring */}
         <div className="mb-20">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="lg:order-2">
-              <img
-                src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
-                alt="Luxury bathroom renovation"
-                className="rounded-xl shadow-lg w-full h-auto"
-              />
-            </div>
-            <div className="lg:order-1">
-              <h2 className="text-3xl font-bold text-dark-slate mb-6">Bathroom Renovation</h2>
+              <div className="w-20 h-20 bg-primary rounded-lg flex items-center justify-center mb-6">
+                <Paintbrush className="text-white h-12 w-12" />
+              </div>
+              <h2 className="text-3xl font-bold text-dark-slate mb-6">Painting & Flooring</h2>
               <p className="text-lg text-secondary mb-6">
-                Create your personal spa retreat with our luxury bathroom renovation services. 
-                From powder rooms to master suites, we deliver exceptional results.
+                Transform your spaces with professional painting and flooring services. 
+                We deliver quality finishes that enhance your home's beauty and value.
               </p>
               <ul className="space-y-3 mb-8">
                 <li className="flex items-center text-secondary">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Custom vanity and storage solutions
+                  Interior and exterior painting
                 </li>
                 <li className="flex items-center text-secondary">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Tile installation and waterproofing
+                  Vinyl floor installation and repair
                 </li>
                 <li className="flex items-center text-secondary">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Shower and tub installation
+                  Wood floor installation
                 </li>
                 <li className="flex items-center text-secondary">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Modern fixture and lighting upgrades
+                  Tile work and replacement
                 </li>
                 <li className="flex items-center text-secondary">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Ventilation and electrical work
+                  Shiplap and decorative finishes
                 </li>
               </ul>
               <Button asChild className="bg-primary hover:bg-blue-700 text-white">
-                <Link href="/contact">Get Bathroom Quote</Link>
+                <Link href="/contact">Get Painting Quote</Link>
               </Button>
+            </div>
+            <div className="lg:order-1">
+              <img
+                src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
+                alt="Professional painting and flooring"
+                className="rounded-xl shadow-lg w-full h-auto"
+              />
             </div>
           </div>
         </div>
 
-        {/* Whole Home Remodeling Detail */}
+        {/* Installation & Specialized Services */}
         <div className="mb-20">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <img
-                src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
-                alt="Whole home remodeling project"
-                className="rounded-xl shadow-lg w-full h-auto"
-              />
-            </div>
-            <div>
-              <h2 className="text-3xl font-bold text-dark-slate mb-6">Whole Home Remodeling</h2>
+              <div className="w-20 h-20 bg-primary rounded-lg flex items-center justify-center mb-6">
+                <Settings className="text-white h-12 w-12" />
+              </div>
+              <h2 className="text-3xl font-bold text-dark-slate mb-6">Installation & Specialized Services</h2>
               <p className="text-lg text-secondary mb-6">
-                Complete home transformations that reimagine your living space. From structural changes 
-                to finishing touches, we manage every aspect of your renovation.
+                Professional installation services and specialized handyman work. From fixtures to 
+                complete remodels, we handle projects of all sizes with precision and care.
               </p>
               <ul className="space-y-3 mb-8">
                 <li className="flex items-center text-secondary">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Structural modifications and additions
+                  Ceiling fan and light fixture installation
                 </li>
                 <li className="flex items-center text-secondary">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Open floor plan conversions
+                  TV mounting and electrical work
                 </li>
                 <li className="flex items-center text-secondary">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Complete electrical and plumbing updates
+                  Cabinet and vanity installation
                 </li>
                 <li className="flex items-center text-secondary">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Flooring throughout entire home
+                  Kitchen and bathroom remodeling
                 </li>
                 <li className="flex items-center text-secondary">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Interior and exterior finishing
+                  Rental turnovers and property prep
                 </li>
               </ul>
               <Button asChild className="bg-primary hover:bg-blue-700 text-white">
-                <Link href="/contact">Get Home Quote</Link>
+                <Link href="/contact">Get Installation Quote</Link>
               </Button>
+            </div>
+            <div>
+              <img
+                src="https://images.unsplash.com/photo-1504148455328-c376907d081c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
+                alt="Professional installation services"
+                className="rounded-xl shadow-lg w-full h-auto"
+              />
             </div>
           </div>
         </div>
