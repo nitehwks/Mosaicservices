@@ -135,6 +135,36 @@ export function ThemeSwitcher() {
       button[class*="bg-accent"] { background-color: ${palette.accent} !important; }
       button[class*="bg-primary"] { background-color: ${palette.primary} !important; }
       button[class*="text-primary"] { color: ${palette.primary} !important; }
+      
+      /* Services page specific targeting */
+      .w-20.h-20.bg-primary { background-color: ${palette.primary} !important; }
+      h1.text-dark-slate, h2.text-dark-slate, h3.text-dark-slate { color: ${palette.darkSlate} !important; }
+      .text-lg.text-secondary, .text-secondary { color: ${palette.secondary} !important; }
+      a[href="/contact"] button { background-color: ${palette.primary} !important; }
+      a[href="/contact"] button:hover { background-color: ${palette.primary} !important; filter: brightness(0.9); }
+      
+      /* Gallery page specific targeting */
+      .gallery-item .bg-red-500 { background-color: #dc2626 !important; }
+      .gallery-item .bg-green-500 { background-color: #10b981 !important; }
+      .gallery-item button.bg-slate-800 { background-color: ${palette.primary} !important; }
+      .gallery-item button:hover.bg-slate-900 { background-color: ${palette.primary} !important; filter: brightness(0.9); }
+      .gallery-item .bg-green-600 { background-color: ${palette.accent} !important; }
+      .gallery-item .hover\\:bg-green-700:hover { background-color: ${palette.accent} !important; filter: brightness(0.9); }
+      
+      /* Card components */
+      .bg-white { background-color: white !important; }
+      .group:hover .bg-gray-50 { background-color: ${palette.neutral} !important; }
+      
+      /* Ring colors for active states */
+      .ring-2 { --tw-ring-color: ${palette.primary} !important; }
+      
+      /* Footer targeting */
+      footer { background-color: ${palette.darkSlate} !important; }
+      footer .text-white { color: white !important; }
+      
+      /* Contact page targeting */
+      .contact-page .bg-primary { background-color: ${palette.primary} !important; }
+      .contact-page .text-primary { color: ${palette.primary} !important; }
     `;
     
     document.head.appendChild(styleElement);
