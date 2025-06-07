@@ -230,7 +230,7 @@ function ProjectCard({ project }: { project: GalleryProject }) {
         
         {/* Floating action button that appears on hover */}
         <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 opacity-0 group-hover:opacity-100 transition-all duration-500 scale-75 group-hover:scale-100 z-20">
-          <Button size="sm" className="bg-accent hover:bg-yellow-500 text-white shadow-lg backdrop-blur-sm">
+          <Button size="sm" className="bg-primary hover:bg-blue-700 text-white shadow-lg backdrop-blur-sm">
             View Transformation
           </Button>
         </div>
