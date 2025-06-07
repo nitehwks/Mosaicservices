@@ -46,7 +46,7 @@ export default function ContactPage() {
     onSuccess: () => {
       toast({
         title: "Thank you for your interest!",
-        description: "We will contact you within 24 hours to schedule your free estimate.",
+        description: "We will contact you within 24 hours to schedule your free quote.",
       });
       form.reset();
     },
@@ -282,8 +282,13 @@ export default function ContactPage() {
                     <div>
                       <p className="font-medium text-dark-slate">Business Hours</p>
                       <p className="text-secondary">
-                        Mon-Fri: 8AM-6PM<br />
-                        Sat: 9AM-4PM
+                        Mon: 7AM-6PM<br />
+                        Tue: 7AM-4:30PM<br />
+                        Wed: 7AM-6:30PM<br />
+                        Thu: 7AM-5PM<br />
+                        Fri: 7AM-4:30PM<br />
+                        Sat: 8AM-12PM<br />
+                        Sun: Closed
                       </p>
                     </div>
                   </div>

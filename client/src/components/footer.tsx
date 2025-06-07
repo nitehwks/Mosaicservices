@@ -12,8 +12,8 @@ export default function Footer() {
               Mosaic Services <span className="text-accent">LLC</span>
             </h3>
             <p className="text-gray-300 mb-4">
-              Professional home remodeling services with over 15 years of experience 
-              transforming homes throughout the metro area.
+              Comprehensive handyman and home repair services with over 10 years of experience 
+              solving household problems throughout the metro area.
             </p>
             <div className="flex space-x-4">
               <a href="#" className="text-gray-300 hover:text-accent transition-colors">
@@ -59,10 +59,10 @@ export default function Footer() {
           <div>
             <h4 className="text-lg font-semibold mb-4">Our Services</h4>
             <ul className="space-y-2">
-              <li><span className="text-gray-300">Kitchen Remodeling</span></li>
-              <li><span className="text-gray-300">Bathroom Renovation</span></li>
-              <li><span className="text-gray-300">Whole Home Remodeling</span></li>
-              <li><span className="text-gray-300">Custom Carpentry</span></li>
+              <li><span className="text-gray-300">General Repairs</span></li>
+              <li><span className="text-gray-300">Painting & Flooring</span></li>
+              <li><span className="text-gray-300">Installation Services</span></li>
+              <li><span className="text-gray-300">Handyman Services</span></li>
             </ul>
           </div>
 
@@ -84,7 +84,9 @@ export default function Footer() {
               </p>
               <p className="flex items-center">
                 <Clock className="mr-2 h-4 w-4" />
-                Mon-Fri: 8AM-6PM
+                Mon-Wed: 7AM-6PM<br />
+                Thu-Fri: 7AM-5PM<br />
+                Sat: 8AM-12PM
               </p>
             </div>
           </div>

@@ -116,6 +116,9 @@ export class MemStorage implements IStorage {
     const contactSubmission: ContactSubmission = {
       ...submission,
       id,
+      service: submission.service || null,
+      budget: submission.budget || null,
+      message: submission.message || null,
       createdAt: new Date()
     };
     this.contactSubmissions.set(id, contactSubmission);
