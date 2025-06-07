@@ -96,33 +96,61 @@ export function ThemeSwitcher() {
     
     console.log('Applying palette:', palette.name);
     
-    // Extract HSL values without hsl() wrapper for Tailwind compatibility
-    const hslPrimary = palette.primary.replace('hsl(', '').replace(')', '');
-    const hslSecondary = palette.secondary.replace('hsl(', '').replace(')', '');
-    const hslAccent = palette.accent.replace('hsl(', '').replace(')', '');
+    // Remove existing theme styles
+    const existingStyle = document.getElementById('dynamic-theme-styles');
+    if (existingStyle) {
+      existingStyle.remove();
+    }
     
-    // Apply CSS custom properties
-    root.style.setProperty('--primary', hslPrimary);
-    root.style.setProperty('--secondary', hslSecondary);
-    root.style.setProperty('--accent', hslAccent);
-    root.style.setProperty('--dark-slate', palette.darkSlate);
-    root.style.setProperty('--neutral', palette.neutral);
+    // Create new style element with theme-specific CSS
+    const styleElement = document.createElement('style');
+    styleElement.id = 'dynamic-theme-styles';
+    styleElement.textContent = `
+      :root {
+        --primary: ${palette.primary.replace('hsl(', '').replace(')', '')};
+        --secondary: ${palette.secondary.replace('hsl(', '').replace(')', '')};
+        --accent: ${palette.accent.replace('hsl(', '').replace(')', '')};
+        --dark-slate: ${palette.darkSlate};
+        --neutral: ${palette.neutral};
+      }
+      
+      .bg-primary, .bg-blue-600 { background-color: ${palette.primary} !important; }
+      .text-primary { color: ${palette.primary} !important; }
+      .bg-accent, .bg-yellow-500 { background-color: ${palette.accent} !important; }
+      .text-accent { color: ${palette.accent} !important; }
+      .hover\\:bg-primary:hover, .hover\\:bg-blue-700:hover { background-color: ${palette.primary} !important; }
+      .hover\\:bg-yellow-500:hover, .hover\\:bg-accent:hover { background-color: ${palette.accent} !important; }
+      .border-primary { border-color: ${palette.primary} !important; }
+      .hero-bg { background: linear-gradient(135deg, ${palette.primary} 0%, ${palette.darkSlate} 100%) !important; }
+      .bg-neutral { background-color: ${palette.neutral} !important; }
+      .bg-dark-slate { background-color: ${palette.darkSlate} !important; }
+      .text-dark-slate { color: ${palette.darkSlate} !important; }
+      .text-secondary { color: ${palette.secondary} !important; }
+      
+      /* Navigation specific */
+      nav a:hover { color: ${palette.primary} !important; }
+      nav a.text-primary { color: ${palette.primary} !important; }
+      
+      /* Button specific overrides */
+      button[class*="bg-accent"] { background-color: ${palette.accent} !important; }
+      button[class*="bg-primary"] { background-color: ${palette.primary} !important; }
+      button[class*="text-primary"] { color: ${palette.primary} !important; }
+    `;
     
-    // Apply direct style overrides for immediate effect
-    root.style.setProperty('--primary-rgb', palette.primary);
-    root.style.setProperty('--secondary-rgb', palette.secondary);
-    root.style.setProperty('--accent-rgb', palette.accent);
+    document.head.appendChild(styleElement);
     
-    // Update data attribute for CSS selectors
+    // Update data attribute
     root.setAttribute('data-theme', palette.id);
-    
-    // Force a style recalculation
-    root.offsetHeight;
     
     // Save to localStorage
     localStorage.setItem("mosaic-color-palette", palette.id);
     
-    console.log('Theme applied successfully');
+    // Force repaint
+    document.body.style.display = 'none';
+    document.body.offsetHeight;
+    document.body.style.display = '';
+    
+    console.log('Theme applied with CSS injection');
   };
 
   const handlePaletteChange = (palette: ColorPalette) => {
