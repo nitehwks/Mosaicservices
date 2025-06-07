@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Utensils, Bath, Home, Award, Shield, Clock, ThumbsUp, ArrowRight } from "lucide-react";
+import logoImage from "@assets/a0a7a0d0-5f4b-4638-9b96-7a463277ab4e_1749290608963.jpeg";
 
 export default function HomePage() {
   return (
@@ -12,7 +13,7 @@ export default function HomePage() {
           <div className="text-center">
             <div className="mb-8">
               <img 
-                src="@assets/a0a7a0d0-5f4b-4638-9b96-7a463277ab4e_1749290608963.jpeg" 
+                src={logoImage} 
                 alt="Mosaic Services LLC Logo" 
                 className="mx-auto h-32 md:h-40 w-auto mb-6"
               />
