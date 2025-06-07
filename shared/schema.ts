@@ -24,7 +24,7 @@ export const galleryProjects = pgTable("gallery_projects", {
   id: serial("id").primaryKey(),
   title: text("title").notNull(),
   description: text("description").notNull(),
-  category: text("category").notNull(), // 'kitchen', 'bathroom', 'whole-home'
+  category: text("category").notNull(), // 'repairs', 'painting', 'flooring', 'remodeling', 'installation'
   beforeImageUrl: text("before_image_url").notNull(),
   afterImageUrl: text("after_image_url").notNull(),
   createdAt: timestamp("created_at").defaultNow().notNull(),

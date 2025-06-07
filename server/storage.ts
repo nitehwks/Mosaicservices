@@ -46,46 +46,46 @@ export class MemStorage implements IStorage {
   private seedGalleryProjects() {
     const projects: InsertGalleryProject[] = [
       {
-        title: "Modern Kitchen Makeover",
-        description: "Complete kitchen renovation with custom cabinetry, quartz countertops, and stainless steel appliances.",
-        category: "kitchen",
-        beforeImageUrl: "https://pixabay.com/get/g03f6dcc060c1332699236d2af03e643b20058e99184fc0a85e2d9fa1b709d43141435da2d410cfb731f75a0fe0f7f79d6a609a872568de2b9f17e2ae89be4ca2_1280.jpg",
+        title: "Drywall Repair and Painting",
+        description: "Professional drywall repair with seamless patching and matching paint finish.",
+        category: "repairs",
+        beforeImageUrl: "@assets/IMG_0384_1749272789870.jpeg",
+        afterImageUrl: "@assets/a0a7a0d0-5f4b-4638-9b96-7a463277ab4e_1749272789869.jpeg"
+      },
+      {
+        title: "Interior Paint Refresh",
+        description: "Complete interior painting with premium paint and professional finish.",
+        category: "painting",
+        beforeImageUrl: "@assets/f33538b5-6e57-4ca1-9c54-39fbddbbbf88_1749272789870.jpeg",
+        afterImageUrl: "@assets/IMG_0384_1749272789870.jpeg"
+      },
+      {
+        title: "Flooring Installation",
+        description: "Professional flooring installation with precise cuts and seamless transitions.",
+        category: "flooring",
+        beforeImageUrl: "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300",
+        afterImageUrl: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
+      },
+      {
+        title: "Kitchen Cabinet Installation",
+        description: "Custom cabinet installation with precise measurements and professional hardware mounting.",
+        category: "installation",
+        beforeImageUrl: "https://images.unsplash.com/photo-1565182999561-18d7dc61c393?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300",
         afterImageUrl: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
       },
       {
-        title: "Open Concept Kitchen",
-        description: "Opened up the space with island seating, modern lighting, and premium finishes throughout.",
-        category: "kitchen",
-        beforeImageUrl: "https://images.unsplash.com/photo-1565182999561-18d7dc61c393?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300",
-        afterImageUrl: "https://pixabay.com/get/g401e74582bc72e0040b053badc4ce7f1ef0ad2d6d2ae95326a2cf8d61a9492d695fe66c37f3434a77a35df218ac1e8aeb167bf5d1c98cdd87615beb142698c43_1280.jpg"
-      },
-      {
-        title: "Luxury Master Bath",
-        description: "Spa-inspired retreat with walk-in shower, freestanding tub, and premium tile work.",
-        category: "bathroom",
-        beforeImageUrl: "https://pixabay.com/get/g45be5b77243c68fffa61d00957ef9eb8ec3cf41dc6fe8ac77bbdbea6c07398ab716f18e09c3194cb9e0455b7d3a650442a6a015a55ee4483381e76b472dd1dfb_1280.jpg",
+        title: "Bathroom Remodel",
+        description: "Complete bathroom renovation with modern fixtures and professional tile work.",
+        category: "remodeling",
+        beforeImageUrl: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300",
         afterImageUrl: "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
       },
       {
-        title: "Compact Bathroom Redesign",
-        description: "Maximized space with smart storage solutions and contemporary design elements.",
-        category: "bathroom",
-        beforeImageUrl: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300",
-        afterImageUrl: "https://images.unsplash.com/photo-1620626011761-996317b8d101?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
-      },
-      {
-        title: "Complete Home Makeover",
-        description: "Full exterior and interior renovation including new roofing, siding, windows, and complete interior remodel.",
-        category: "whole-home",
-        beforeImageUrl: "https://images.unsplash.com/photo-1449844908441-8829872d2607?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300",
-        afterImageUrl: "https://images.unsplash.com/photo-1570129477492-45c003edd2be?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
-      },
-      {
-        title: "Modern Home Addition",
-        description: "Added second story and completely redesigned the interior with open floor plan and contemporary finishes.",
-        category: "whole-home",
-        beforeImageUrl: "https://images.unsplash.com/photo-1448630360428-65456885c650?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300",
-        afterImageUrl: "https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
+        title: "Fan and Fixture Installation",
+        description: "Professional ceiling fan installation with proper electrical connections and balancing.",
+        category: "installation",
+        beforeImageUrl: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300",
+        afterImageUrl: "https://images.unsplash.com/photo-1513694203232-719a280e022f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
       }
     ];
 

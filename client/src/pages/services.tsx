@@ -1,59 +1,62 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { Check } from "lucide-react";
+import { Check, Wrench, Paintbrush, Hammer, Settings } from "lucide-react";
 
 export default function ServicesPage() {
   return (
     <section className="py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h1 className="text-4xl md:text-5xl font-bold text-dark-slate mb-4">Our Remodeling Services</h1>
+          <h1 className="text-4xl md:text-5xl font-bold text-dark-slate mb-4">Our Handyman Services</h1>
           <p className="text-xl text-secondary max-w-3xl mx-auto">
-            From concept to completion, we provide comprehensive remodeling services that transform your vision into reality.
+            Comprehensive home repair and handyman services. We solve household problems creatively and efficiently, often completing your entire task list in a single day.
           </p>
         </div>
 
-        {/* Kitchen Remodeling Detail */}
+        {/* General Repairs & Maintenance */}
         <div className="mb-20">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <img
-                src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
-                alt="Modern kitchen remodel"
-                className="rounded-xl shadow-lg w-full h-auto"
-              />
-            </div>
-            <div>
-              <h2 className="text-3xl font-bold text-dark-slate mb-6">Kitchen Remodeling</h2>
+              <div className="w-20 h-20 bg-primary rounded-lg flex items-center justify-center mb-6">
+                <Wrench className="text-white h-12 w-12" />
+              </div>
+              <h2 className="text-3xl font-bold text-dark-slate mb-6">General Repairs & Maintenance</h2>
               <p className="text-lg text-secondary mb-6">
-                Transform your kitchen into the heart of your home with our comprehensive remodeling services. 
-                We handle everything from design consultation to final installation.
+                We specialize in solving household problems that larger contractors often overlook. 
+                Our creative solutions handle all your repair and maintenance needs efficiently.
               </p>
               <ul className="space-y-3 mb-8">
                 <li className="flex items-center text-secondary">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Custom cabinet design and installation
+                  Drywall installation and repair
                 </li>
                 <li className="flex items-center text-secondary">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Countertop installation (granite, quartz, marble)
+                  Door and window repair/installation
                 </li>
                 <li className="flex items-center text-secondary">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Appliance installation and integration
+                  Furniture assembly and mounting
                 </li>
                 <li className="flex items-center text-secondary">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Flooring installation and finishing
+                  General construction and carpentry
                 </li>
                 <li className="flex items-center text-secondary">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Electrical and plumbing updates
+                  Home maintenance and repairs
                 </li>
               </ul>
               <Button asChild className="bg-primary hover:bg-blue-700 text-white">
-                <Link href="/contact">Get Kitchen Quote</Link>
+                <Link href="/contact">Get Repair Quote</Link>
               </Button>
+            </div>
+            <div>
+              <img
+                src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
+                alt="General home repairs"
+                className="rounded-xl shadow-lg w-full h-auto"
+              />
             </div>
           </div>
         </div>

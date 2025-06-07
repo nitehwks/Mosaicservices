@@ -11,18 +11,18 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="text-4xl md:text-6xl font-bold text-white mb-6">
-              Transform Your Home with <span className="text-accent">Expert Craftsmanship</span>
+              Your Complete <span className="text-accent">Handyman Solution</span>
             </h1>
             <p className="text-xl md:text-2xl text-gray-200 mb-8 max-w-3xl mx-auto">
-              From kitchen renovations to complete home makeovers, Mosaic Services LLC delivers 
-              quality remodeling solutions that exceed expectations.
+              Licensed contractor with 10+ years experience. We handle all your household repairs and improvements 
+              - from small fixes to complete remodels, often completed in a single day.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild size="lg" className="bg-accent hover:bg-yellow-500 text-white text-lg px-8 py-4">
-                <Link href="/contact">Get Free Estimate</Link>
+                <Link href="/contact">Get Free Quote</Link>
               </Button>
               <Button asChild variant="outline" size="lg" className="border-2 border-white text-white hover:bg-white hover:text-primary text-lg px-8 py-4">
-                <Link href="/gallery">View Our Work</Link>
+                <Link href="/gallery">See Our Work</Link>
               </Button>
             </div>
           </div>
@@ -33,58 +33,58 @@ export default function HomePage() {
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-dark-slate mb-4">Our Remodeling Services</h2>
+            <h2 className="text-4xl font-bold text-dark-slate mb-4">Our Handyman Services</h2>
             <p className="text-xl text-secondary max-w-2xl mx-auto">
-              We specialize in transforming homes with quality craftsmanship and attention to detail.
+              From quick repairs to complete renovations - we handle household problems with creative solutions.
             </p>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {/* Kitchen Remodeling */}
-            <Card className="service-card bg-neutral shadow-lg hover:shadow-xl transition-all">
-              <CardContent className="p-8">
-                <div className="w-16 h-16 bg-primary rounded-lg flex items-center justify-center mb-6">
-                  <Utensils className="text-white h-8 w-8" />
-                </div>
-                <h3 className="text-2xl font-semibold text-dark-slate mb-4">Kitchen Remodeling</h3>
-                <p className="text-secondary mb-6">
-                  Complete kitchen transformations including cabinets, countertops, flooring, and appliance installation.
-                </p>
-                <Button variant="link" asChild className="text-primary hover:text-blue-700 p-0">
-                  <Link href="/services">
-                    Learn More <ArrowRight className="ml-2 h-4 w-4" />
-                  </Link>
-                </Button>
-              </CardContent>
-            </Card>
-
-            {/* Bathroom Renovation */}
-            <Card className="service-card bg-neutral shadow-lg hover:shadow-xl transition-all">
-              <CardContent className="p-8">
-                <div className="w-16 h-16 bg-primary rounded-lg flex items-center justify-center mb-6">
-                  <Bath className="text-white h-8 w-8" />
-                </div>
-                <h3 className="text-2xl font-semibold text-dark-slate mb-4">Bathroom Renovation</h3>
-                <p className="text-secondary mb-6">
-                  Luxury bathroom upgrades with modern fixtures, tiling, and custom vanities.
-                </p>
-                <Button variant="link" asChild className="text-primary hover:text-blue-700 p-0">
-                  <Link href="/services">
-                    Learn More <ArrowRight className="ml-2 h-4 w-4" />
-                  </Link>
-                </Button>
-              </CardContent>
-            </Card>
-
-            {/* Whole Home Remodeling */}
+            {/* General Repairs */}
             <Card className="service-card bg-neutral shadow-lg hover:shadow-xl transition-all">
               <CardContent className="p-8">
                 <div className="w-16 h-16 bg-primary rounded-lg flex items-center justify-center mb-6">
                   <Home className="text-white h-8 w-8" />
                 </div>
-                <h3 className="text-2xl font-semibold text-dark-slate mb-4">Whole Home Remodeling</h3>
+                <h3 className="text-2xl font-semibold text-dark-slate mb-4">General Repairs</h3>
                 <p className="text-secondary mb-6">
-                  Complete home transformations including structural changes, additions, and full renovations.
+                  Drywall repair, door/window fixes, furniture assembly, and all household maintenance needs.
+                </p>
+                <Button variant="link" asChild className="text-primary hover:text-blue-700 p-0">
+                  <Link href="/services">
+                    Learn More <ArrowRight className="ml-2 h-4 w-4" />
+                  </Link>
+                </Button>
+              </CardContent>
+            </Card>
+
+            {/* Painting & Flooring */}
+            <Card className="service-card bg-neutral shadow-lg hover:shadow-xl transition-all">
+              <CardContent className="p-8">
+                <div className="w-16 h-16 bg-primary rounded-lg flex items-center justify-center mb-6">
+                  <Utensils className="text-white h-8 w-8" />
+                </div>
+                <h3 className="text-2xl font-semibold text-dark-slate mb-4">Painting & Flooring</h3>
+                <p className="text-secondary mb-6">
+                  Interior/exterior painting, vinyl/wood floor installation, and tile work replacement.
+                </p>
+                <Button variant="link" asChild className="text-primary hover:text-blue-700 p-0">
+                  <Link href="/services">
+                    Learn More <ArrowRight className="ml-2 h-4 w-4" />
+                  </Link>
+                </Button>
+              </CardContent>
+            </Card>
+
+            {/* Installation & Remodeling */}
+            <Card className="service-card bg-neutral shadow-lg hover:shadow-xl transition-all">
+              <CardContent className="p-8">
+                <div className="w-16 h-16 bg-primary rounded-lg flex items-center justify-center mb-6">
+                  <Bath className="text-white h-8 w-8" />
+                </div>
+                <h3 className="text-2xl font-semibold text-dark-slate mb-4">Installation & Remodeling</h3>
+                <p className="text-secondary mb-6">
+                  Fan/fixture installation, cabinet/vanity install, bathroom/kitchen remodeling projects.
                 </p>
                 <Button variant="link" asChild className="text-primary hover:text-blue-700 p-0">
                   <Link href="/services">
@@ -109,8 +109,8 @@ export default function HomePage() {
               <div className="w-16 h-16 bg-accent rounded-full flex items-center justify-center mx-auto mb-4">
                 <Award className="text-white h-8 w-8" />
               </div>
-              <h3 className="text-xl font-semibold text-dark-slate mb-2">15+ Years Experience</h3>
-              <p className="text-secondary">Proven track record of quality craftsmanship</p>
+              <h3 className="text-xl font-semibold text-dark-slate mb-2">10+ Years Experience</h3>
+              <p className="text-secondary">Licensed contractor with proven expertise</p>
             </div>
 
             <div className="text-center">
@@ -125,8 +125,8 @@ export default function HomePage() {
               <div className="w-16 h-16 bg-accent rounded-full flex items-center justify-center mx-auto mb-4">
                 <Clock className="text-white h-8 w-8" />
               </div>
-              <h3 className="text-xl font-semibold text-dark-slate mb-2">On-Time Completion</h3>
-              <p className="text-secondary">Projects completed on schedule and within budget</p>
+              <h3 className="text-xl font-semibold text-dark-slate mb-2">Same-Day Service</h3>
+              <p className="text-secondary">Most tasks completed in a single day</p>
             </div>
 
             <div className="text-center">
