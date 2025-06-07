@@ -29,7 +29,7 @@ export default function HomePage() {
               <Button asChild size="lg" className="bg-accent hover:bg-yellow-500 text-white text-lg px-8 py-4">
                 <Link href="/contact">Get Free Quote</Link>
               </Button>
-              <Button asChild variant="outline" size="lg" className="border-2 border-white text-white hover:bg-white hover:text-primary text-lg px-8 py-4">
+              <Button asChild variant="outline" size="lg" className="border-2 border-yellow-400 text-yellow-400 hover:bg-yellow-400 hover:text-black bg-transparent text-lg px-8 py-4 font-semibold">
                 <Link href="/gallery">See Our Work</Link>
               </Button>
             </div>
