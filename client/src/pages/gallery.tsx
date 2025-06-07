@@ -195,33 +195,72 @@ export default function GalleryPage() {
 
 function ProjectCard({ project }: { project: GalleryProject }) {
   return (
-    <Card className="gallery-item bg-neutral shadow-lg overflow-hidden">
-      <div className="grid grid-cols-2">
-        <div className="relative">
-          <Badge className="absolute top-4 left-4 bg-red-500 text-white z-10">
+    <Card className="group gallery-item bg-neutral shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-3 cursor-pointer">
+      <div className="grid grid-cols-2 relative overflow-hidden">
+        {/* Before Image */}
+        <div className="relative overflow-hidden gallery-shimmer">
+          <Badge className="absolute top-4 left-4 bg-red-500 text-white z-10 transform -translate-x-2 group-hover:translate-x-0 transition-transform duration-300 badge-animate">
             BEFORE
           </Badge>
           <img
             src={project.beforeImageUrl}
             alt={`${project.title} before renovation`}
-            className="w-full h-48 object-cover"
+            className="w-full h-48 object-cover transition-all duration-700 group-hover:scale-110 group-hover:brightness-110"
           />
+          {/* Subtle overlay on hover */}
+          <div className="absolute inset-0 bg-gradient-to-r from-red-500/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
         </div>
-        <div className="relative">
-          <Badge className="absolute top-4 left-4 bg-green-500 text-white z-10">
+        
+        {/* After Image */}
+        <div className="relative overflow-hidden gallery-shimmer">
+          <Badge className="absolute top-4 left-4 bg-green-500 text-white z-10 transform translate-x-2 group-hover:translate-x-0 transition-transform duration-300 badge-animate">
             AFTER
           </Badge>
           <img
             src={project.afterImageUrl}
             alt={`${project.title} after renovation`}
-            className="w-full h-48 object-cover"
+            className="w-full h-48 object-cover transition-all duration-700 group-hover:scale-110 group-hover:brightness-110"
           />
+          {/* Subtle overlay on hover */}
+          <div className="absolute inset-0 bg-gradient-to-l from-green-500/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
         </div>
+
+        {/* Center divider line that glows on hover */}
+        <div className="absolute left-1/2 top-0 bottom-0 w-px bg-white/50 transform -translate-x-px group-hover:bg-accent group-hover:shadow-accent group-hover:shadow-sm transition-all duration-300"></div>
+        
+        {/* Floating action button that appears on hover */}
+        <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 opacity-0 group-hover:opacity-100 transition-all duration-500 scale-75 group-hover:scale-100 z-20">
+          <Button size="sm" className="bg-accent hover:bg-yellow-500 text-white shadow-lg backdrop-blur-sm">
+            View Transformation
+          </Button>
+        </div>
+
+        {/* Corner accent triangles */}
+        <div className="absolute top-0 left-0 w-0 h-0 border-r-[30px] border-r-transparent border-t-[30px] border-t-red-500/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+        <div className="absolute top-0 right-0 w-0 h-0 border-l-[30px] border-l-transparent border-t-[30px] border-t-green-500/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
       </div>
-      <CardContent className="p-6">
-        <h3 className="text-xl font-semibold text-dark-slate mb-2">{project.title}</h3>
-        <p className="text-secondary">{project.description}</p>
+      
+      <CardContent className="p-6 bg-white group-hover:bg-gradient-to-r group-hover:from-gray-50 group-hover:to-white transition-all duration-300">
+        <div className="transform group-hover:translate-y-[-2px] transition-transform duration-300">
+          <h3 className="text-xl font-semibold text-dark-slate mb-2 group-hover:text-primary transition-colors duration-300">
+            {project.title}
+          </h3>
+          <p className="text-secondary group-hover:text-gray-600 transition-colors duration-300 line-clamp-2">
+            {project.description}
+          </p>
+          
+          {/* Additional info that slides in */}
+          <div className="mt-4 transform translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300 delay-100">
+            <div className="flex items-center justify-between text-sm">
+              <span className="text-primary font-medium">Category: {project.category}</span>
+              <span className="text-accent font-semibold">Recently Completed</span>
+            </div>
+          </div>
+        </div>
       </CardContent>
+      
+      {/* Bottom border that expands on hover */}
+      <div className="h-1 bg-gradient-to-r from-red-500 via-accent to-green-500 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-center"></div>
     </Card>
   );
 }
