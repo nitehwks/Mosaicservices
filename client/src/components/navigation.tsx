@@ -3,7 +3,6 @@ import { Link, useLocation } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Menu, Phone } from "lucide-react";
-import { ThemeSwitcher } from "./theme-switcher";
 
 export default function Navigation() {
   const [location] = useLocation();
@@ -49,15 +48,12 @@ export default function Navigation() {
                   {item.name}
                 </Link>
               ))}
-              <div className="flex items-center space-x-4">
-                <ThemeSwitcher />
-                <Button asChild className="bg-accent hover:bg-yellow-500 text-white">
-                  <a href="tel:(612) 501-4158">
-                    <Phone className="mr-2 h-4 w-4" />
-                    Call Now
-                  </a>
-                </Button>
-              </div>
+              <Button asChild className="bg-accent hover:bg-yellow-500 text-white">
+                <a href="tel:(612) 501-4158">
+                  <Phone className="mr-2 h-4 w-4" />
+                  Call Now
+                </a>
+              </Button>
             </div>
           </div>
 
@@ -85,15 +81,12 @@ export default function Navigation() {
                       {item.name}
                     </Link>
                   ))}
-                  <div className="flex items-center justify-between mt-6">
-                    <ThemeSwitcher />
-                    <Button asChild className="bg-accent hover:bg-yellow-500 text-white">
-                      <a href="tel:(612) 501-4158">
-                        <Phone className="mr-2 h-4 w-4" />
-                        Call Now
-                      </a>
-                    </Button>
-                  </div>
+                  <Button asChild className="bg-accent hover:bg-yellow-500 text-white mt-4">
+                    <a href="tel:(612) 501-4158">
+                      <Phone className="mr-2 h-4 w-4" />
+                      Call Now
+                    </a>
+                  </Button>
                 </div>
               </SheetContent>
             </Sheet>

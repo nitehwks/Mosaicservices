@@ -24,7 +24,7 @@
   --ring: hsl(207, 90%, 54%);
   --radius: 0.5rem;
   
-  /* Custom colors matching design - Dynamic theme variables */
+  /* Custom colors matching design */
   --neutral: hsl(248, 24%, 97%);
   --dark-slate: hsl(210, 24%, 16%);
   --secondary-text: hsl(215, 16%, 47%);
@@ -79,55 +79,24 @@
 }
 
 .text-secondary {
-  color: hsl(var(--secondary));
+  color: hsl(215, 16%, 47%);
 }
 
 .text-dark-slate {
-  color: var(--dark-slate);
+  color: hsl(210, 24%, 16%);
 }
 
 .bg-neutral {
-  background-color: var(--neutral);
+  background-color: hsl(248, 24%, 97%);
 }
 
 .bg-dark-slate {
-  background-color: var(--dark-slate);
-}
-
-/* Theme-aware text colors */
-.text-primary {
-  color: hsl(var(--primary));
-}
-
-.text-accent {
-  color: hsl(var(--accent));
-}
-
-/* Theme-aware background colors */
-.bg-primary {
-  background-color: hsl(var(--primary));
-}
-
-.bg-accent {
-  background-color: hsl(var(--accent));
-}
-
-/* Theme-aware hover states */
-.hover\:bg-primary:hover {
-  background-color: hsl(var(--primary));
-}
-
-.hover\:text-primary:hover {
-  color: hsl(var(--primary));
-}
-
-.hover\:border-primary:hover {
-  border-color: hsl(var(--primary));
+  background-color: hsl(210, 24%, 16%);
 }
 
 /* Hero background */
 .hero-bg {
-  background: linear-gradient(135deg, hsl(var(--primary)) 0%, var(--dark-slate) 100%);
+  background: linear-gradient(135deg, var(--primary) 0%, var(--dark-slate) 100%);
 }
 
 /* Gallery hover animations */
@@ -188,112 +157,4 @@
 /* Smooth category badge animations */
 .gallery-item .group:hover .badge-animate {
   animation: slide-in-up 0.4s ease-out;
-}
-
-/* Smooth theme transitions */
-* {
-  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
-}
-
-/* Force theme application with important rules */
-.bg-primary,
-.bg-blue-600,
-button:has(.text-white),
-.hero-bg {
-  background-color: hsl(var(--primary)) !important;
-}
-
-.text-primary {
-  color: hsl(var(--primary)) !important;
-}
-
-.bg-accent,
-.bg-yellow-500 {
-  background-color: hsl(var(--accent)) !important;
-}
-
-.text-accent {
-  color: hsl(var(--accent)) !important;
-}
-
-.hover\:bg-primary:hover,
-.hover\:bg-blue-700:hover {
-  background-color: hsl(var(--primary)) !important;
-}
-
-.hover\:text-primary:hover {
-  color: hsl(var(--primary)) !important;
-}
-
-.hover\:bg-yellow-500:hover {
-  background-color: hsl(var(--accent)) !important;
-}
-
-.border-primary {
-  border-color: hsl(var(--primary)) !important;
-}
-
-/* Target specific button classes */
-button[class*="bg-accent"],
-.bg-accent {
-  background-color: hsl(var(--accent)) !important;
-}
-
-/* Update navigation links */
-nav a[class*="text-primary"] {
-  color: hsl(var(--primary)) !important;
-}
-
-/* Update card components */
-.bg-neutral {
-  background-color: var(--neutral) !important;
-}
-
-.text-dark-slate {
-  color: var(--dark-slate) !important;
-}
-
-.bg-dark-slate {
-  background-color: var(--dark-slate) !important;
-}
-
-/* Theme-specific overrides */
-[data-theme="forest"] {
-  --primary: 142 76% 36%;
-  --secondary: 142 25% 55%;
-  --accent: 32 95% 60%;
-  --dark-slate: hsl(156, 24%, 16%);
-  --neutral: hsl(140, 24%, 97%);
-}
-
-[data-theme="slate"] {
-  --primary: 215 28% 17%;
-  --secondary: 215 20% 65%;
-  --accent: 340 82% 52%;
-  --dark-slate: hsl(222, 84%, 5%);
-  --neutral: hsl(210, 24%, 97%);
-}
-
-[data-theme="sunset"] {
-  --primary: 24 95% 53%;
-  --secondary: 24 25% 55%;
-  --accent: 45 100% 65%;
-  --dark-slate: hsl(14, 24%, 16%);
-  --neutral: hsl(33, 24%, 97%);
-}
-
-[data-theme="ocean"] {
-  --primary: 172 66% 50%;
-  --secondary: 172 25% 55%;
-  --accent: 198 93% 60%;
-  --dark-slate: hsl(184, 24%, 16%);
-  --neutral: hsl(180, 24%, 97%);
-}
-
-[data-theme="purple"] {
-  --primary: 271 81% 56%;
-  --secondary: 271 25% 55%;
-  --accent: 51 100% 65%;
-  --dark-slate: hsl(263, 24%, 16%);
-  --neutral: hsl(270, 24%, 97%);
 }
