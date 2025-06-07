@@ -94,15 +94,22 @@ export function ThemeSwitcher() {
   const applyColorPalette = (palette: ColorPalette) => {
     const root = document.documentElement;
     
-    // Apply CSS custom properties
-    root.style.setProperty('--primary', palette.primary);
-    root.style.setProperty('--secondary', palette.secondary);
-    root.style.setProperty('--accent', palette.accent);
+    // Apply CSS custom properties with HSL format for Tailwind compatibility
+    const hslPrimary = palette.primary.replace('hsl(', '').replace(')', '');
+    const hslSecondary = palette.secondary.replace('hsl(', '').replace(')', '');
+    const hslAccent = palette.accent.replace('hsl(', '').replace(')', '');
+    
+    root.style.setProperty('--primary', hslPrimary);
+    root.style.setProperty('--secondary', hslSecondary);
+    root.style.setProperty('--accent', hslAccent);
     root.style.setProperty('--dark-slate', palette.darkSlate);
     root.style.setProperty('--neutral', palette.neutral);
     
     // Update Tailwind color classes by adding data attribute
     root.setAttribute('data-theme', palette.id);
+    
+    // Add visual feedback with a brief flash effect
+    root.style.setProperty('--theme-transition', '0.5s ease-in-out');
     
     // Save to localStorage
     localStorage.setItem("mosaic-color-palette", palette.id);
