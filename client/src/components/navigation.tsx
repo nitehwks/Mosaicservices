@@ -49,7 +49,7 @@ export default function Navigation() {
                 </Link>
               ))}
               <Button asChild className="bg-accent hover:bg-yellow-500 text-white">
-                <a href="tel:(555) 123-4567">
+                <a href="tel:(612) 501-4158">
                   <Phone className="mr-2 h-4 w-4" />
                   Call Now
                 </a>
@@ -82,7 +82,7 @@ export default function Navigation() {
                     </Link>
                   ))}
                   <Button asChild className="bg-accent hover:bg-yellow-500 text-white mt-4">
-                    <a href="tel:(555) 123-4567">
+                    <a href="tel:(612) 501-4158">
                       <Phone className="mr-2 h-4 w-4" />
                       Call Now
                     </a>
