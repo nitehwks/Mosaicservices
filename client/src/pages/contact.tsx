@@ -244,8 +244,8 @@ export default function ContactPage() {
                     </div>
                     <div>
                       <p className="font-medium text-dark-slate">Phone</p>
-                      <a href="tel:(555) 123-4567" className="text-primary hover:text-blue-700 transition-colors">
-                        (555) 123-4567
+                      <a href="tel:(612) 501-4158" className="text-primary hover:text-blue-700 transition-colors">
+                        (612) 501-4158
                       </a>
                     </div>
                   </div>
@@ -336,9 +336,9 @@ export default function ContactPage() {
                   Need immediate assistance with water damage or structural issues?
                 </p>
                 <Button asChild className="bg-red-500 hover:bg-red-600 text-white">
-                  <a href="tel:(555) 911-HELP">
+                  <a href="tel:(612) 501-4158">
                     <Phone className="mr-2 h-4 w-4" />
-                    Emergency: (555) 911-HELP
+                    Emergency: (612) 501-4158
                   </a>
                 </Button>
               </CardContent>

@@ -72,7 +72,7 @@ export default function Footer() {
             <div className="space-y-2 text-gray-300">
               <p className="flex items-center">
                 <Phone className="mr-2 h-4 w-4" />
-                (555) 123-4567
+                (612) 501-4158
               </p>
               <p className="flex items-center">
                 <Mail className="mr-2 h-4 w-4" />
