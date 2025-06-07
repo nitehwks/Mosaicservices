@@ -195,6 +195,68 @@
   transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
 }
 
+/* Force theme application with important rules */
+.bg-primary,
+.bg-blue-600,
+button:has(.text-white),
+.hero-bg {
+  background-color: hsl(var(--primary)) !important;
+}
+
+.text-primary {
+  color: hsl(var(--primary)) !important;
+}
+
+.bg-accent,
+.bg-yellow-500 {
+  background-color: hsl(var(--accent)) !important;
+}
+
+.text-accent {
+  color: hsl(var(--accent)) !important;
+}
+
+.hover\:bg-primary:hover,
+.hover\:bg-blue-700:hover {
+  background-color: hsl(var(--primary)) !important;
+}
+
+.hover\:text-primary:hover {
+  color: hsl(var(--primary)) !important;
+}
+
+.hover\:bg-yellow-500:hover {
+  background-color: hsl(var(--accent)) !important;
+}
+
+.border-primary {
+  border-color: hsl(var(--primary)) !important;
+}
+
+/* Target specific button classes */
+button[class*="bg-accent"],
+.bg-accent {
+  background-color: hsl(var(--accent)) !important;
+}
+
+/* Update navigation links */
+nav a[class*="text-primary"] {
+  color: hsl(var(--primary)) !important;
+}
+
+/* Update card components */
+.bg-neutral {
+  background-color: var(--neutral) !important;
+}
+
+.text-dark-slate {
+  color: var(--dark-slate) !important;
+}
+
+.bg-dark-slate {
+  background-color: var(--dark-slate) !important;
+}
+
 /* Theme-specific overrides */
 [data-theme="forest"] {
   --primary: 142 76% 36%;

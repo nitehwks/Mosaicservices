@@ -94,28 +94,35 @@ export function ThemeSwitcher() {
   const applyColorPalette = (palette: ColorPalette) => {
     const root = document.documentElement;
     
-    // Apply CSS custom properties with HSL format for Tailwind compatibility
+    console.log('Applying palette:', palette.name);
+    
+    // Extract HSL values without hsl() wrapper for Tailwind compatibility
     const hslPrimary = palette.primary.replace('hsl(', '').replace(')', '');
     const hslSecondary = palette.secondary.replace('hsl(', '').replace(')', '');
     const hslAccent = palette.accent.replace('hsl(', '').replace(')', '');
     
+    // Apply CSS custom properties
     root.style.setProperty('--primary', hslPrimary);
     root.style.setProperty('--secondary', hslSecondary);
     root.style.setProperty('--accent', hslAccent);
     root.style.setProperty('--dark-slate', palette.darkSlate);
     root.style.setProperty('--neutral', palette.neutral);
     
-    // Update Tailwind color classes by adding data attribute
+    // Apply direct style overrides for immediate effect
+    root.style.setProperty('--primary-rgb', palette.primary);
+    root.style.setProperty('--secondary-rgb', palette.secondary);
+    root.style.setProperty('--accent-rgb', palette.accent);
+    
+    // Update data attribute for CSS selectors
     root.setAttribute('data-theme', palette.id);
     
-    // Add visual feedback with a brief flash effect
-    root.style.setProperty('--theme-transition', '0.5s ease-in-out');
+    // Force a style recalculation
+    root.offsetHeight;
     
     // Save to localStorage
     localStorage.setItem("mosaic-color-palette", palette.id);
     
-    // Trigger a custom event for other components to listen to
-    window.dispatchEvent(new CustomEvent('themeChanged', { detail: palette }));
+    console.log('Theme applied successfully');
   };
 
   const handlePaletteChange = (palette: ColorPalette) => {
@@ -132,10 +139,11 @@ export function ThemeSwitcher() {
         <Button
           variant="outline"
           size="sm"
-          className="flex items-center gap-2 bg-white/90 backdrop-blur-sm border-gray-300 hover:bg-white hover:border-primary transition-all duration-300"
+          className="flex items-center gap-2 bg-white/90 backdrop-blur-sm border-gray-300 hover:bg-white transition-all duration-300"
+          style={{ borderColor: currentPaletteData.primary }}
         >
           <Palette className="h-4 w-4" style={{ color: currentPaletteData.primary }} />
-          <span className="hidden sm:inline">Colors</span>
+          <span className="hidden sm:inline" style={{ color: currentPaletteData.primary }}>Colors</span>
         </Button>
       </PopoverTrigger>
       
@@ -144,6 +152,15 @@ export function ThemeSwitcher() {
           <div className="text-center">
             <h3 className="font-semibold text-lg">Choose Color Palette</h3>
             <p className="text-sm text-gray-600">Customize the website's appearance</p>
+            {/* Theme indicator */}
+            <div className="mt-2 p-3 rounded-lg border" style={{ 
+              backgroundColor: currentPaletteData.primary, 
+              color: 'white',
+              borderColor: currentPaletteData.accent 
+            }}>
+              <div className="text-sm font-medium">Current: {currentPaletteData.name}</div>
+              <div className="text-xs opacity-90">{currentPaletteData.description}</div>
+            </div>
           </div>
           
           <div className="grid gap-3">
