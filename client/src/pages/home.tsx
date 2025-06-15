@@ -7,20 +7,6 @@ import logoImage from "@assets/a0a7a0d0-5f4b-4638-9b96-7a463277ab4e_174929060896
 export default function HomePage() {
   return (
     <>
-      {/* Test div to confirm background works */}
-      <div style={{
-        position: 'fixed',
-        top: '10px',
-        right: '10px',
-        width: '100px',
-        height: '100px',
-        backgroundImage: 'url(/images/background.png)',
-        backgroundSize: 'cover',
-        border: '2px solid white',
-        borderRadius: '8px',
-        zIndex: 1000
-      }}></div>
-      
       {/* Hero Section */}
       <section className="relative py-16 lg:py-24">
         <div className="absolute inset-0 bg-white/95 backdrop-blur-sm"></div>

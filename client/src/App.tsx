@@ -34,7 +34,7 @@ function App() {
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
-        <div className="min-h-screen flex flex-col background-wrapper">
+        <div className="min-h-screen flex flex-col">
           <Navigation />
           <main className="flex-1">
             <Router />
