@@ -81,10 +81,10 @@ export default function Navigation() {
                       {item.name}
                     </Link>
                   ))}
-                  <Button asChild className="bg-accent hover:bg-yellow-500 text-white mt-4">
+                  <Button asChild className="bg-blue-600 hover:bg-blue-700 text-white mt-4 rounded-md">
                     <a href="tel:(612) 501-4158">
                       <Phone className="mr-2 h-4 w-4" />
-                      Call Now
+                      (612) 501-4158
                     </a>
                   </Button>
                 </div>
