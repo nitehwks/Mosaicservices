@@ -1,10 +1,54 @@
-import type { Express } from "express";
+import express, { type Express } from "express";
 import { createServer, type Server } from "http";
+import multer from "multer";
+import path from "path";
+import fs from "fs";
 import { storage } from "./storage";
 import { insertContactSubmissionSchema, insertGalleryProjectSchema } from "@shared/schema";
 import { z } from "zod";
 
+// Configure multer for file uploads
+const uploadsDir = path.join(process.cwd(), 'uploads');
+if (!fs.existsSync(uploadsDir)) {
+  fs.mkdirSync(uploadsDir, { recursive: true });
+}
+
+const storage_config = multer.diskStorage({
+  destination: (req, file, cb) => {
+    cb(null, uploadsDir);
+  },
+  filename: (req, file, cb) => {
+    const uniqueSuffix = Date.now() + '-' + Math.round(Math.random() * 1E9);
+    cb(null, file.fieldname + '-' + uniqueSuffix + path.extname(file.originalname));
+  }
+});
+
+const upload = multer({ 
+  storage: storage_config,
+  limits: {
+    fileSize: 10 * 1024 * 1024, // 10MB limit
+  },
+  fileFilter: (req, file, cb) => {
+    if (file.fieldname === 'video') {
+      if (file.mimetype.startsWith('video/')) {
+        cb(null, true);
+      } else {
+        cb(new Error('Only video files are allowed for video uploads'));
+      }
+    } else {
+      if (file.mimetype.startsWith('image/')) {
+        cb(null, true);
+      } else {
+        cb(new Error('Only image files are allowed'));
+      }
+    }
+  }
+});
+
 export async function registerRoutes(app: Express): Promise<Server> {
+  // Serve uploaded files statically
+  app.use('/uploads', express.static(uploadsDir));
+  app.use('/attached_assets', express.static(path.join(process.cwd(), 'attached_assets')));
   // Contact form submission
   app.post("/api/contact", async (req, res) => {
     try {
@@ -80,6 +124,57 @@ export async function registerRoutes(app: Express): Promise<Server> {
           message: "Failed to create gallery project" 
         });
       }
+    }
+  });
+
+  // Admin file upload endpoint
+  app.post("/api/admin/upload-project", upload.fields([
+    { name: 'beforeImage', maxCount: 1 },
+    { name: 'afterImage', maxCount: 1 },
+    { name: 'video', maxCount: 1 }
+  ]), async (req, res) => {
+    try {
+      const { title, description, category } = req.body;
+      const files = req.files as { [fieldname: string]: Express.Multer.File[] };
+
+      if (!title || !description || !category) {
+        return res.status(400).json({
+          success: false,
+          message: "Title, description, and category are required"
+        });
+      }
+
+      if (!files.beforeImage || !files.afterImage) {
+        return res.status(400).json({
+          success: false,
+          message: "Both before and after images are required"
+        });
+      }
+
+      const beforeImageUrl = `/uploads/${files.beforeImage[0].filename}`;
+      const afterImageUrl = `/uploads/${files.afterImage[0].filename}`;
+
+      const projectData = {
+        title,
+        description,
+        category,
+        beforeImageUrl,
+        afterImageUrl
+      };
+
+      const project = await storage.createGalleryProject(projectData);
+      
+      res.json({ 
+        success: true, 
+        project,
+        message: "Project uploaded successfully"
+      });
+    } catch (error) {
+      console.error('Upload error:', error);
+      res.status(500).json({
+        success: false,
+        message: "Failed to upload project"
+      });
     }
   });
 
