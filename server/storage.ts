@@ -109,15 +109,15 @@ export class MemStorage implements IStorage {
         title: "Kitchen Cabinet Repair & Refinishing",
         description: "Complete cabinet door repair, sanding, and professional refinishing with new hardware installation.",
         category: "repairs",
-        beforeImageUrl: "/attached_assets/IMG_0384_1749272789870.jpeg",
-        afterImageUrl: "/attached_assets/a0a7a0d0-5f4b-4638-9b96-7a463277ab4e_1749272789869.jpeg"
+        beforeImageUrl: "/images/IMG_0384_1749272789870.jpeg",
+        afterImageUrl: "/images/a0a7a0d0-5f4b-4638-9b96-7a463277ab4e_1749272789869.jpeg"
       },
       {
         title: "Bathroom Fixture Installation",
         description: "Professional bathroom fixture installation with tile work and finishing touches.",
         category: "installation",
-        beforeImageUrl: "/attached_assets/f33538b5-6e57-4ca1-9c54-39fbddbbbf88_1749272789870.jpeg",
-        afterImageUrl: "/attached_assets/a0a7a0d0-5f4b-4638-9b96-7a463277ab4e_1749290608963.jpeg"
+        beforeImageUrl: "/images/f33538b5-6e57-4ca1-9c54-39fbddbbbf88_1749272789870.jpeg",
+        afterImageUrl: "/images/a0a7a0d0-5f4b-4638-9b96-7a463277ab4e_1749290608963.jpeg"
       }
     ];
 
