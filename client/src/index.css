@@ -2,6 +2,15 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Background image utility - must come after tailwind */
+.bg-stone-entrance {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.3)), url('/images/background.png') !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  background-attachment: fixed !important;
+}
+
 :root {
   --background: hsl(0, 0%, 100%);
   --foreground: hsl(30, 41%, 12%);
@@ -61,11 +70,14 @@
     @apply font-sans antialiased text-foreground;
     font-family: 'Inter', sans-serif;
     min-height: 100vh;
-    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.3)), url('/images/background.png');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
+  }
+  
+  html {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.3)), url('/images/background.png') !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
   }
 }
 
