@@ -28,16 +28,18 @@ function Router() {
 }
 
 function App() {
+  // Debug the image URL
+  console.log('Background image URL:', backgroundImage);
+  
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <div 
           className="min-h-screen flex flex-col"
           style={{
-            background: `linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.3)), url(${backgroundImage})`,
+            backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.3)), url("${backgroundImage}")`,
             backgroundSize: 'cover',
             backgroundPosition: 'center',
-            backgroundAttachment: 'fixed',
             backgroundRepeat: 'no-repeat'
           }}
         >
