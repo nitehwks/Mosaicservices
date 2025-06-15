@@ -106,46 +106,18 @@ export class MemStorage implements IStorage {
   private seedGalleryProjects() {
     const projects: InsertGalleryProject[] = [
       {
-        title: "Drywall Repair and Painting",
-        description: "Professional drywall repair with seamless patching and matching paint finish.",
+        title: "Kitchen Cabinet Repair & Refinishing",
+        description: "Complete cabinet door repair, sanding, and professional refinishing with new hardware installation.",
         category: "repairs",
-        beforeImageUrl: "@assets/IMG_0384_1749272789870.jpeg",
-        afterImageUrl: "@assets/a0a7a0d0-5f4b-4638-9b96-7a463277ab4e_1749272789869.jpeg"
+        beforeImageUrl: "/attached_assets/IMG_0384_1749272789870.jpeg",
+        afterImageUrl: "/attached_assets/a0a7a0d0-5f4b-4638-9b96-7a463277ab4e_1749272789869.jpeg"
       },
       {
-        title: "Interior Paint Refresh",
-        description: "Complete interior painting with premium paint and professional finish.",
-        category: "painting",
-        beforeImageUrl: "@assets/f33538b5-6e57-4ca1-9c54-39fbddbbbf88_1749272789870.jpeg",
-        afterImageUrl: "@assets/IMG_0384_1749272789870.jpeg"
-      },
-      {
-        title: "Flooring Installation",
-        description: "Professional flooring installation with precise cuts and seamless transitions.",
-        category: "flooring",
-        beforeImageUrl: "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300",
-        afterImageUrl: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
-      },
-      {
-        title: "Kitchen Cabinet Installation",
-        description: "Custom cabinet installation with precise measurements and professional hardware mounting.",
+        title: "Bathroom Fixture Installation",
+        description: "Professional bathroom fixture installation with tile work and finishing touches.",
         category: "installation",
-        beforeImageUrl: "https://images.unsplash.com/photo-1565182999561-18d7dc61c393?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300",
-        afterImageUrl: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
-      },
-      {
-        title: "Bathroom Remodel",
-        description: "Complete bathroom renovation with modern fixtures and professional tile work.",
-        category: "remodeling",
-        beforeImageUrl: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300",
-        afterImageUrl: "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
-      },
-      {
-        title: "Fan and Fixture Installation",
-        description: "Professional ceiling fan installation with proper electrical connections and balancing.",
-        category: "installation",
-        beforeImageUrl: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300",
-        afterImageUrl: "https://images.unsplash.com/photo-1513694203232-719a280e022f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300"
+        beforeImageUrl: "/attached_assets/f33538b5-6e57-4ca1-9c54-39fbddbbbf88_1749272789870.jpeg",
+        afterImageUrl: "/attached_assets/a0a7a0d0-5f4b-4638-9b96-7a463277ab4e_1749290608963.jpeg"
       }
     ];
 
