@@ -64,7 +64,7 @@
   }
   
   .background-wrapper {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.3)), url('/attached_assets/6896ED6E-1D57-42AC-96EF-C8C22A37C40F_1750024271693.PNG');
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.3)), url('/images/background.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
