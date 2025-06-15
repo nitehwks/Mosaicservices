@@ -151,8 +151,9 @@ export default function AdminPage() {
   // Login form for non-authenticated users
   if (!isAuthenticated) {
     return (
-      <div className="min-h-screen bg-gray-50 flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-md w-full space-y-8">
+      <div className="relative min-h-screen flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+        <div className="absolute inset-0 bg-gray-50/95 backdrop-blur-sm"></div>
+        <div className="relative max-w-md w-full space-y-8">
           <Card>
             <CardHeader>
               <CardTitle className="text-center text-2xl font-bold text-gray-900">
@@ -185,8 +186,9 @@ export default function AdminPage() {
 
   // Admin dashboard
   return (
-    <div className="min-h-screen bg-gray-50 py-8">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div className="relative min-h-screen py-8">
+      <div className="absolute inset-0 bg-gray-50/95 backdrop-blur-sm"></div>
+      <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mb-8">
           <div className="flex justify-between items-center">
             <h1 className="text-3xl font-bold text-gray-900">Admin Dashboard</h1>
