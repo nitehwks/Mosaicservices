@@ -8,8 +8,9 @@ export default function HomePage() {
   return (
     <>
       {/* Hero Section */}
-      <section className="relative bg-white py-16 lg:py-24">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="relative py-16 lg:py-24">
+        <div className="absolute inset-0 bg-white/95 backdrop-blur-sm"></div>
+        <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             {/* Left Content */}
             <div>
@@ -76,8 +77,9 @@ export default function HomePage() {
       </section>
 
       {/* Services Section */}
-      <section className="py-16 bg-gray-50">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="relative py-16">
+        <div className="absolute inset-0 bg-gray-50/95 backdrop-blur-sm"></div>
+        <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">Our Handyman Services</h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
@@ -154,8 +156,9 @@ export default function HomePage() {
       </section>
 
       {/* Contact CTA Section */}
-      <section className="py-16 bg-blue-600">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="relative py-16">
+        <div className="absolute inset-0 bg-blue-600/95 backdrop-blur-sm"></div>
+        <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h2 className="text-3xl lg:text-4xl font-bold text-white mb-4">
               Ready to Get Started on Your Project?
@@ -177,8 +180,9 @@ export default function HomePage() {
       </section>
 
       {/* Service Areas */}
-      <section className="py-12 bg-white">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="relative py-12">
+        <div className="absolute inset-0 bg-white/95 backdrop-blur-sm"></div>
+        <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h3 className="text-2xl font-bold text-gray-900 mb-4">Serving the Twin Cities Metro Area</h3>
             <p className="text-lg text-gray-600 mb-6">
