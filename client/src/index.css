@@ -2,41 +2,13 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Clean styling for gradient background */
+/* Clean professional styling */
 body {
-  background: transparent !important;
+  background: white !important;
 }
 
 html {
-  background: transparent !important;
-}
-
-/* Form elements with light styling */
-input, textarea, select {
-  background-color: rgba(255, 255, 255, 0.8) !important;
-}
-
-/* Clean text styling for gradient background */
-.text-gray-700 {
-  color: hsl(220, 10%, 30%) !important;
-}
-
-.text-gray-800 {
-  color: hsl(220, 10%, 20%) !important;
-}
-
-.text-gray-900 {
-  color: hsl(220, 10%, 10%) !important;
-}
-
-/* Content areas with clean contrast */
-h1, h2, h3, h4, h5, h6 {
-  color: hsl(220, 10%, 10%) !important;
-  font-weight: 700;
-}
-
-p, span, div {
-  color: hsl(220, 10%, 25%) !important;
+  background: white !important;
 }
 
 :root {

@@ -108,17 +108,16 @@ export default function TestimonialPage() {
   }
 
   return (
-    <section className="relative py-20">
-      <div className="absolute inset-0 bg-stone-100/20"></div>
-      <div className="relative max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="bg-white py-20">
+      <div className="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h1 className="text-4xl md:text-5xl font-bold text-dark-slate mb-4">Share Your Experience</h1>
-          <p className="text-xl text-secondary">
+          <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Share Your Experience</h1>
+          <p className="text-xl text-gray-600">
             We'd love to hear about your experience with Mosaic Services LLC. Your feedback helps us improve and helps other customers make informed decisions.
           </p>
         </div>
 
-        <Card className="bg-stone-50/80 backdrop-blur-sm shadow-xl">
+        <Card className="bg-white shadow-lg border border-gray-200">
           <CardContent className="p-8">
             <Form {...form}>
               <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">

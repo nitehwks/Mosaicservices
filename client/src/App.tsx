@@ -31,17 +31,8 @@ function App() {
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
-        <div className="min-h-screen flex flex-col relative">
-          {/* Gradient Background Layer */}
-          <div 
-            className="fixed inset-0 z-0"
-            style={{
-              background: 'linear-gradient(to right, #f0f0f0, #d9e6ff)'
-            }}
-          ></div>
-          
-          {/* Content layer above background */}
-          <div className="relative z-20 flex flex-col min-h-screen">
+        <div className="min-h-screen flex flex-col bg-white">
+          <div className="flex flex-col min-h-screen">
             <Navigation />
             <main className="flex-1">
               <Router />
