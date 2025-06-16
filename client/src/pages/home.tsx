@@ -18,6 +18,7 @@ import {
   Users
 } from "lucide-react";
 import TestimonialCarousel from "@/components/testimonial-carousel";
+import logoImage from "@assets/a0a7a0d0-5f4b-4638-9b96-7a463277ab4e_1749290608963.jpeg";
 
 export default function HomePage() {
   return (
@@ -26,6 +27,13 @@ export default function HomePage() {
       <section className="mosaic-hero">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
+            <div className="mb-8">
+              <img 
+                src={logoImage} 
+                alt="Mosaic Services LLC Logo" 
+                className="h-24 w-auto mx-auto mb-6 rounded-lg shadow-lg"
+              />
+            </div>
             <h1 className="text-4xl md:text-6xl font-bold text-yellow-300 mb-6">
               Professional Handyman Services
             </h1>
