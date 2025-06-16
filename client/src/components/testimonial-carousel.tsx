@@ -61,9 +61,9 @@ export default function TestimonialCarousel() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <div className="animate-pulse">
-              <div className="h-8 bg-gray-200 rounded w-1/3 mx-auto mb-4"></div>
-              <div className="h-4 bg-gray-200 rounded w-1/2 mx-auto mb-8"></div>
-              <div className="h-32 bg-gray-200 rounded"></div>
+              <div className="h-8 bg-stone-200 rounded w-1/3 mx-auto mb-4"></div>
+              <div className="h-4 bg-stone-200 rounded w-1/2 mx-auto mb-8"></div>
+              <div className="h-32 bg-stone-200 rounded"></div>
             </div>
           </div>
         </div>
@@ -167,7 +167,7 @@ export default function TestimonialCarousel() {
                   className={`w-3 h-3 rounded-full transition-colors duration-200 ${
                     index === currentIndex 
                       ? "bg-blue-600" 
-                      : "bg-gray-300 hover:bg-gray-400"
+                      : "bg-stone-300 hover:bg-stone-400"
                   }`}
                   onClick={() => goToSlide(index)}
                   aria-label={`Go to testimonial ${index + 1}`}

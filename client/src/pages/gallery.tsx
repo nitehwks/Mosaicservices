@@ -65,7 +65,7 @@ export default function GalleryPage() {
               className={`px-6 py-2 rounded-full font-medium transition-colors ${
                 activeCategory === category.id
                   ? "bg-primary text-white hover:bg-blue-700"
-                  : "bg-gray-200 text-dark-slate hover:bg-gray-300"
+                  : "bg-stone-200 text-dark-slate hover:bg-stone-300"
               }`}
             >
               {category.label}
@@ -231,7 +231,7 @@ function ProjectCard({ project }: { project: GalleryProject }) {
         
         {/* Floating action button that appears on hover */}
         <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 opacity-0 group-hover:opacity-100 transition-all duration-500 scale-75 group-hover:scale-100 z-20">
-          <Button size="sm" className="!bg-green-600 hover:!bg-green-700 !text-white shadow-xl border-2 border-white font-semibold">
+          <Button size="sm" className="!bg-green-600 hover:!bg-green-700 !text-white shadow-xl border-2 border-stone-200 font-semibold">
             View Transformation
           </Button>
         </div>
