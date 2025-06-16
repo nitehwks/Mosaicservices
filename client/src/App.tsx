@@ -45,8 +45,8 @@ function App() {
               backgroundRepeat: 'no-repeat'
             }}
           ></div>
-          {/* Dark overlay for text readability */}
-          <div className="fixed inset-0 z-10 bg-black/30"></div>
+          {/* Light overlay for text readability */}
+          <div className="fixed inset-0 z-10 bg-black/10"></div>
           
           {/* Content layer above background */}
           <div className="relative z-20 flex flex-col min-h-screen">
