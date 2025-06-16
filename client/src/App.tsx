@@ -11,8 +11,6 @@ import Gallery from "@/pages/gallery";
 import Contact from "@/pages/contact";
 import Admin from "@/pages/admin";
 import NotFound from "@/pages/not-found";
-// Background image path
-const backgroundImage = "/attached_assets/6896ED6E-1D57-42AC-96EF-C8C22A37C40F_1750024271693.PNG";
 
 function Router() {
   return (
@@ -31,7 +29,16 @@ function App() {
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
-        <div className="min-h-screen flex flex-col bg-stone-entrance">
+        <div 
+          className="min-h-screen flex flex-col bg-stone-entrance"
+          style={{
+            backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.2)), url(${backgroundImg})`,
+            backgroundSize: 'cover',
+            backgroundPosition: 'center',
+            backgroundRepeat: 'no-repeat',
+            backgroundAttachment: 'fixed'
+          }}
+        >
           <Navigation />
           <main className="flex-1">
             <Router />
