@@ -29,21 +29,28 @@ function App() {
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
-        <div 
-          className="min-h-screen flex flex-col"
-          style={{
-            backgroundImage: 'linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.2)), url("/background.png")',
-            backgroundSize: 'cover',
-            backgroundPosition: 'center',
-            backgroundRepeat: 'no-repeat',
-            backgroundAttachment: 'fixed'
-          }}
-        >
-          <Navigation />
-          <main className="flex-1">
-            <Router />
-          </main>
-          <Footer />
+        <div className="min-h-screen flex flex-col relative">
+          {/* Background Image Layer */}
+          <div 
+            className="fixed inset-0 z-0"
+            style={{
+              backgroundImage: 'url("/stone-entrance.png")',
+              backgroundSize: 'cover',
+              backgroundPosition: 'center',
+              backgroundRepeat: 'no-repeat'
+            }}
+          ></div>
+          {/* Dark overlay for text readability */}
+          <div className="fixed inset-0 z-10 bg-black/30"></div>
+          
+          {/* Content layer above background */}
+          <div className="relative z-20 flex flex-col min-h-screen">
+            <Navigation />
+            <main className="flex-1">
+              <Router />
+            </main>
+            <Footer />
+          </div>
         </div>
         <Toaster />
       </TooltipProvider>
