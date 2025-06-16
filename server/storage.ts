@@ -190,6 +190,9 @@ export class MemStorage implements IStorage {
       const newTestimonial: Testimonial = {
         ...testimonial,
         id,
+        clientLocation: testimonial.clientLocation || null,
+        projectType: testimonial.projectType || null,
+        isActive: testimonial.isActive ?? true,
         createdAt: new Date()
       };
       this.testimonials.set(id, newTestimonial);
@@ -267,6 +270,9 @@ export class MemStorage implements IStorage {
     const newTestimonial: Testimonial = {
       ...testimonial,
       id,
+      clientLocation: testimonial.clientLocation || null,
+      projectType: testimonial.projectType || null,
+      isActive: testimonial.isActive ?? true,
       createdAt: new Date()
     };
     this.testimonials.set(id, newTestimonial);
