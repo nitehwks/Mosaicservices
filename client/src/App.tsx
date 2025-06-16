@@ -31,6 +31,11 @@ function App() {
       <TooltipProvider>
         <div className="min-h-screen flex flex-col relative">
           {/* Background Image Layer */}
+          <img 
+            src="/stone-entrance.png"
+            alt="Stone entrance background"
+            className="fixed inset-0 z-0 w-full h-full object-cover"
+          />
           <div 
             className="fixed inset-0 z-0"
             style={{
