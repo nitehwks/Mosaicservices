@@ -76,7 +76,7 @@ export default function ContactPage() {
 
         <div className="grid lg:grid-cols-2 gap-12">
           {/* Contact Form */}
-          <Card className="bg-neutral shadow-lg">
+          <Card className="bg-stone-50 shadow-lg">
             <CardContent className="p-8">
               <h2 className="text-2xl font-semibold text-dark-slate mb-6">Request Your Free Quote</h2>
               <Form {...form}>
@@ -91,7 +91,7 @@ export default function ContactPage() {
                           <FormControl>
                             <Input
                               {...field}
-                              className="bg-white border-gray-300 focus:ring-2 focus:ring-primary focus:border-primary"
+                              className="bg-stone-50 border-gray-300 focus:ring-2 focus:ring-primary focus:border-primary"
                             />
                           </FormControl>
                           <FormMessage />
@@ -107,7 +107,7 @@ export default function ContactPage() {
                           <FormControl>
                             <Input
                               {...field}
-                              className="bg-white border-gray-300 focus:ring-2 focus:ring-primary focus:border-primary"
+                              className="bg-stone-50 border-gray-300 focus:ring-2 focus:ring-primary focus:border-primary"
                             />
                           </FormControl>
                           <FormMessage />
@@ -126,7 +126,7 @@ export default function ContactPage() {
                           <Input
                             type="email"
                             {...field}
-                            className="bg-white border-gray-300 focus:ring-2 focus:ring-primary focus:border-primary"
+                            className="bg-stone-50 border-gray-300 focus:ring-2 focus:ring-primary focus:border-primary"
                           />
                         </FormControl>
                         <FormMessage />
@@ -144,7 +144,7 @@ export default function ContactPage() {
                           <Input
                             type="tel"
                             {...field}
-                            className="bg-white border-gray-300 focus:ring-2 focus:ring-primary focus:border-primary"
+                            className="bg-stone-50 border-gray-300 focus:ring-2 focus:ring-primary focus:border-primary"
                           />
                         </FormControl>
                         <FormMessage />
@@ -160,7 +160,7 @@ export default function ContactPage() {
                         <FormLabel className="text-dark-slate">Service Interest</FormLabel>
                         <Select onValueChange={field.onChange} defaultValue={field.value}>
                           <FormControl>
-                            <SelectTrigger className="bg-white border-gray-300 focus:ring-2 focus:ring-primary focus:border-primary">
+                            <SelectTrigger className="bg-stone-50 border-gray-300 focus:ring-2 focus:ring-primary focus:border-primary">
                               <SelectValue placeholder="Select a service" />
                             </SelectTrigger>
                           </FormControl>
@@ -185,7 +185,7 @@ export default function ContactPage() {
                         <FormLabel className="text-dark-slate">Estimated Budget</FormLabel>
                         <Select onValueChange={field.onChange} defaultValue={field.value}>
                           <FormControl>
-                            <SelectTrigger className="bg-white border-gray-300 focus:ring-2 focus:ring-primary focus:border-primary">
+                            <SelectTrigger className="bg-stone-50 border-gray-300 focus:ring-2 focus:ring-primary focus:border-primary">
                               <SelectValue placeholder="Select budget range" />
                             </SelectTrigger>
                           </FormControl>

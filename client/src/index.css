@@ -22,7 +22,7 @@ body {
 }
 
 :root {
-  /* Stone entrance colors - warm beiges and browns */
+  /* Stone entrance colors - warm beiges and browns, no white */
   --background: hsl(35, 25%, 88%);
   --foreground: hsl(25, 15%, 15%);
   --muted: hsl(38, 20%, 85%);
