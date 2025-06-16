@@ -26,7 +26,7 @@ export default function HomePage() {
       <section className="mosaic-hero">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
-            <h1 className="text-4xl md:text-6xl font-bold mosaic-text-slate mb-6">
+            <h1 className="text-4xl md:text-6xl font-bold text-yellow-300 mb-6">
               Professional Handyman Services
             </h1>
             <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
@@ -35,12 +35,12 @@ export default function HomePage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button className="mosaic-button-primary px-8 py-3 text-lg">
-                <Link href="/contact" className="text-white no-underline">
+                <Link href="/contact" className="text-yellow-100 no-underline">
                   Get Free Estimate
                 </Link>
               </button>
               <button className="mosaic-button-secondary px-8 py-3 text-lg">
-                <a href="tel:(612) 501-4158" className="text-white no-underline">
+                <a href="tel:(612) 501-4158" className="text-blue-100 no-underline">
                   Call (612) 501-4158
                 </a>
               </button>
@@ -133,8 +133,8 @@ export default function HomePage() {
       <section className="py-16" style={{background: 'linear-gradient(135deg, rgba(16, 185, 129, 0.2) 0%, rgba(245, 158, 11, 0.2) 50%, rgba(99, 102, 241, 0.2) 100%)'}}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Why Choose Mosaic Services LLC?</h2>
-            <p className="text-lg text-white/90 max-w-2xl mx-auto">
+            <h2 className="text-3xl md:text-4xl font-bold text-yellow-300 mb-4">Why Choose Mosaic Services LLC?</h2>
+            <p className="text-lg text-cyan-200 max-w-2xl mx-auto">
               We're committed to providing exceptional handyman services with professional results every time.
             </p>
           </div>
@@ -142,34 +142,34 @@ export default function HomePage() {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             <div className="text-center bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20">
               <div className="w-20 h-20 bg-gradient-to-br from-blue-500 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-6">
-                <Shield className="h-10 w-10 text-white" />
+                <Shield className="h-10 w-10 text-yellow-200" />
               </div>
-              <h3 className="text-xl font-semibold text-white mb-3">Licensed & Insured</h3>
-              <p className="text-white/80">Fully licensed and insured for your complete peace of mind and protection.</p>
+              <h3 className="text-xl font-semibold text-blue-200 mb-3">Licensed & Insured</h3>
+              <p className="text-blue-100">Fully licensed and insured for your complete peace of mind and protection.</p>
             </div>
 
             <div className="text-center bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20">
               <div className="w-20 h-20 bg-gradient-to-br from-emerald-500 to-emerald-600 rounded-full flex items-center justify-center mx-auto mb-6">
-                <Clock className="h-10 w-10 text-white" />
+                <Clock className="h-10 w-10 text-yellow-200" />
               </div>
-              <h3 className="text-xl font-semibold text-white mb-3">15+ Years Experience</h3>
-              <p className="text-white/80">Over a decade of professional experience in home improvement and repairs.</p>
+              <h3 className="text-xl font-semibold text-emerald-200 mb-3">15+ Years Experience</h3>
+              <p className="text-emerald-100">Over a decade of professional experience in home improvement and repairs.</p>
             </div>
 
             <div className="text-center bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20">
               <div className="w-20 h-20 bg-gradient-to-br from-amber-500 to-amber-600 rounded-full flex items-center justify-center mx-auto mb-6">
-                <Award className="h-10 w-10 text-white" />
+                <Award className="h-10 w-10 text-blue-200" />
               </div>
-              <h3 className="text-xl font-semibold text-white mb-3">Quality Guaranteed</h3>
-              <p className="text-white/80">100% satisfaction guarantee on all work - we stand behind our craftsmanship.</p>
+              <h3 className="text-xl font-semibold text-amber-200 mb-3">Quality Guaranteed</h3>
+              <p className="text-amber-100">100% satisfaction guarantee on all work - we stand behind our craftsmanship.</p>
             </div>
 
             <div className="text-center bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20">
               <div className="w-20 h-20 bg-gradient-to-br from-purple-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-6">
-                <Users className="h-10 w-10 text-white" />
+                <Users className="h-10 w-10 text-yellow-200" />
               </div>
-              <h3 className="text-xl font-semibold text-white mb-3">Local & Trusted</h3>
-              <p className="text-white/80">Family-owned business proudly serving the Twin Cities metropolitan area.</p>
+              <h3 className="text-xl font-semibold text-purple-200 mb-3">Local & Trusted</h3>
+              <p className="text-purple-100">Family-owned business proudly serving the Twin Cities metropolitan area.</p>
             </div>
           </div>
         </div>
