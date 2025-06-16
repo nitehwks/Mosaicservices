@@ -57,7 +57,7 @@ export default function TestimonialCarousel() {
 
   if (isLoading) {
     return (
-      <div className="bg-white/95 backdrop-blur-sm py-16">
+      <div className="bg-stone-100/25 backdrop-blur-sm py-16">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <div className="animate-pulse">
@@ -76,7 +76,7 @@ export default function TestimonialCarousel() {
   }
 
   return (
-    <section className="bg-white/95 backdrop-blur-sm py-16">
+    <section className="bg-stone-100/25 backdrop-blur-sm py-16">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
@@ -142,7 +142,7 @@ export default function TestimonialCarousel() {
               <Button
                 variant="outline"
                 size="sm"
-                className="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white/90 backdrop-blur-sm border-gray-300 hover:bg-white z-10"
+                className="absolute left-4 top-1/2 transform -translate-y-1/2 bg-stone-200/80 backdrop-blur-sm border-stone-300 hover:bg-stone-300 z-10"
                 onClick={goToPrevious}
               >
                 <ChevronLeft className="h-4 w-4" />
@@ -150,7 +150,7 @@ export default function TestimonialCarousel() {
               <Button
                 variant="outline"
                 size="sm"
-                className="absolute right-4 top-1/2 transform -translate-y-1/2 bg-white/90 backdrop-blur-sm border-gray-300 hover:bg-white z-10"
+                className="absolute right-4 top-1/2 transform -translate-y-1/2 bg-stone-200/80 backdrop-blur-sm border-stone-300 hover:bg-stone-300 z-10"
                 onClick={goToNext}
               >
                 <ChevronRight className="h-4 w-4" />

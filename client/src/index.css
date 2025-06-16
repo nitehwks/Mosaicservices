@@ -78,18 +78,25 @@ body {
     @apply border-border;
   }
 
-  body {
-    @apply font-sans antialiased text-foreground;
-    font-family: 'Inter', sans-serif;
-    min-height: 100vh;
-  }
-  
-  html, body {
+  html {
+    background-color: hsl(35, 25%, 88%) !important;
     background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.2)), url('/images/background.png') !important;
     background-size: cover !important;
     background-position: center !important;
     background-repeat: no-repeat !important;
     background-attachment: fixed !important;
+  }
+
+  body {
+    @apply font-sans antialiased text-foreground;
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    background-color: transparent !important;
+    background-image: inherit !important;
+    background-size: inherit !important;
+    background-position: inherit !important;
+    background-repeat: inherit !important;
+    background-attachment: inherit !important;
   }
 }
 
