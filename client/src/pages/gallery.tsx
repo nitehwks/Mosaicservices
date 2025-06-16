@@ -246,7 +246,7 @@ function ProjectCard({ project }: { project: GalleryProject }) {
           <h3 className="text-xl font-semibold text-dark-slate mb-2 group-hover:text-primary transition-colors duration-300">
             {project.title}
           </h3>
-          <p className="text-secondary group-hover:text-gray-600 transition-colors duration-300 line-clamp-2">
+          <p className="text-secondary group-hover:text-gray-800 transition-colors duration-300 line-clamp-2">
             {project.description}
           </p>
           

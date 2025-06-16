@@ -47,28 +47,28 @@ export default function HomePage() {
                   <Shield className="h-6 w-6 text-blue-600 mt-1 mr-3 flex-shrink-0" />
                   <div>
                     <h4 className="font-semibold text-gray-900">Licensed & Insured</h4>
-                    <p className="text-gray-600">Fully licensed contractor with comprehensive insurance coverage</p>
+                    <p className="text-gray-800">Fully licensed contractor with comprehensive insurance coverage</p>
                   </div>
                 </div>
                 <div className="flex items-start">
                   <Clock className="h-6 w-6 text-blue-600 mt-1 mr-3 flex-shrink-0" />
                   <div>
                     <h4 className="font-semibold text-gray-900">Same-Day Service</h4>
-                    <p className="text-gray-600">Most repairs completed in a single visit</p>
+                    <p className="text-gray-800">Most repairs completed in a single visit</p>
                   </div>
                 </div>
                 <div className="flex items-start">
                   <Award className="h-6 w-6 text-blue-600 mt-1 mr-3 flex-shrink-0" />
                   <div>
                     <h4 className="font-semibold text-gray-900">10+ Years Experience</h4>
-                    <p className="text-gray-600">Trusted by homeowners throughout the Twin Cities</p>
+                    <p className="text-gray-800">Trusted by homeowners throughout the Twin Cities</p>
                   </div>
                 </div>
                 <div className="flex items-start">
                   <ThumbsUp className="h-6 w-6 text-blue-600 mt-1 mr-3 flex-shrink-0" />
                   <div>
                     <h4 className="font-semibold text-gray-900">Satisfaction Guaranteed</h4>
-                    <p className="text-gray-600">We stand behind our work with a quality guarantee</p>
+                    <p className="text-gray-800">We stand behind our work with a quality guarantee</p>
                   </div>
                 </div>
               </div>
@@ -97,7 +97,7 @@ export default function HomePage() {
                   <Home className="text-stone-700 h-6 w-6" />
                 </div>
                 <h3 className="text-xl font-bold text-gray-900 mb-3">General Repairs</h3>
-                <p className="text-gray-600 mb-4 text-sm leading-relaxed">
+                <p className="text-gray-800 mb-4 text-sm leading-relaxed">
                   • Drywall repair & patching<br/>
                   • Door & window adjustments<br/>
                   • Furniture assembly<br/>
@@ -139,7 +139,7 @@ export default function HomePage() {
                   <Bath className="text-stone-700 h-6 w-6" />
                 </div>
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Installation & Remodeling</h3>
-                <p className="text-gray-600 mb-4 text-sm leading-relaxed">
+                <p className="text-gray-800 mb-4 text-sm leading-relaxed">
                   • Ceiling fan installation<br/>
                   • Cabinet & vanity install<br/>
                   • Bathroom remodeling<br/>
@@ -189,15 +189,15 @@ export default function HomePage() {
             <p className="text-lg text-gray-800 mb-6">
               Providing reliable handyman services throughout Minneapolis, St. Paul, and surrounding communities
             </p>
-            <div className="flex flex-wrap justify-center gap-4 text-sm text-gray-600">
-              <span className="bg-gray-100 px-3 py-1 rounded">Minneapolis</span>
-              <span className="bg-gray-100 px-3 py-1 rounded">St. Paul</span>
-              <span className="bg-gray-100 px-3 py-1 rounded">Bloomington</span>
-              <span className="bg-gray-100 px-3 py-1 rounded">Plymouth</span>
-              <span className="bg-gray-100 px-3 py-1 rounded">Minnetonka</span>
-              <span className="bg-gray-100 px-3 py-1 rounded">Edina</span>
-              <span className="bg-gray-100 px-3 py-1 rounded">Burnsville</span>
-              <span className="bg-gray-100 px-3 py-1 rounded">Eagan</span>
+            <div className="flex flex-wrap justify-center gap-4 text-sm text-gray-800">
+              <span className="bg-stone-200 px-3 py-1 rounded">Minneapolis</span>
+              <span className="bg-stone-200 px-3 py-1 rounded">St. Paul</span>
+              <span className="bg-stone-200 px-3 py-1 rounded">Bloomington</span>
+              <span className="bg-stone-200 px-3 py-1 rounded">Plymouth</span>
+              <span className="bg-stone-200 px-3 py-1 rounded">Minnetonka</span>
+              <span className="bg-stone-200 px-3 py-1 rounded">Edina</span>
+              <span className="bg-stone-200 px-3 py-1 rounded">Burnsville</span>
+              <span className="bg-stone-200 px-3 py-1 rounded">Eagan</span>
             </div>
           </div>
         </div>
