@@ -181,7 +181,7 @@ export default function ContactPage() {
                     render={({ field }) => (
                       <FormItem>
                         <FormLabel className="text-dark-slate">Service Interest</FormLabel>
-                        <Select onValueChange={field.onChange} defaultValue={field.value}>
+                        <Select onValueChange={field.onChange} defaultValue={field.value || ""}>
                           <FormControl>
                             <SelectTrigger className="bg-stone-50 border-gray-300 focus:ring-2 focus:ring-primary focus:border-primary">
                               <SelectValue placeholder="Select a service" />
@@ -206,7 +206,7 @@ export default function ContactPage() {
                     render={({ field }) => (
                       <FormItem>
                         <FormLabel className="text-dark-slate">Estimated Budget</FormLabel>
-                        <Select onValueChange={field.onChange} defaultValue={field.value}>
+                        <Select onValueChange={field.onChange} defaultValue={field.value || ""}>
                           <FormControl>
                             <SelectTrigger className="bg-stone-50 border-gray-300 focus:ring-2 focus:ring-primary focus:border-primary">
                               <SelectValue placeholder="Select budget range" />
@@ -232,7 +232,11 @@ export default function ContactPage() {
                         <FormLabel className="text-dark-slate">Project Details</FormLabel>
                         <FormControl>
                           <Textarea
-                            {...field}
+                            onChange={field.onChange}
+                            onBlur={field.onBlur}
+                            name={field.name}
+                            ref={field.ref}
+                            value={field.value || ""}
                             rows={4}
                             placeholder="Tell us about your project..."
                             className="bg-stone-50 border-stone-300 focus:ring-2 focus:ring-stone-600 focus:border-stone-600 resize-none"

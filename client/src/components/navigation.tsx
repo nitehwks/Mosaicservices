@@ -13,6 +13,7 @@ export default function Navigation() {
     { name: "Services", href: "/services" },
     { name: "Gallery", href: "/gallery" },
     { name: "Contact", href: "/contact" },
+    { name: "Reviews", href: "/testimonial" },
   ];
 
   const isActive = (href: string) => {
