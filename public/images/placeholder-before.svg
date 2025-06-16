@@ -1,0 +1,8 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#d4c5b0"/>
+  <rect x="50" y="50" width="300" height="200" fill="#b8a082" rx="8"/>
+  <circle cx="120" cy="120" r="20" fill="#a08968"/>
+  <rect x="80" y="180" width="240" height="8" fill="#a08968" rx="4"/>
+  <rect x="80" y="200" width="180" height="8" fill="#a08968" rx="4"/>
+  <text x="200" y="260" text-anchor="middle" fill="#8b7355" font-family="Arial" font-size="14" font-weight="600">BEFORE RENOVATION</text>
+</svg>
