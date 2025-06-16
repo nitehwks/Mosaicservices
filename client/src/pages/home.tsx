@@ -1,7 +1,7 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { Utensils, Bath, Home, Award, Shield, Clock, ThumbsUp, ArrowRight } from "lucide-react";
+import { Utensils, Bath, Home, Award, Shield, Clock, ThumbsUp, ArrowRight, Star, Phone } from "lucide-react";
 import logoImage from "@assets/a0a7a0d0-5f4b-4638-9b96-7a463277ab4e_1749290608963.jpeg";
 import TestimonialCarousel from "@/components/testimonial-carousel";
 
@@ -199,6 +199,33 @@ export default function HomePage() {
               <span className="bg-stone-200 px-3 py-1 rounded">Burnsville</span>
               <span className="bg-stone-200 px-3 py-1 rounded">Eagan</span>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Share Your Experience Section */}
+      <section className="relative py-16 bg-stone-100/30">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h2 className="text-3xl md:text-4xl font-bold text-dark-slate mb-6">
+            Share Your Experience
+          </h2>
+          <p className="text-xl text-secondary mb-8 max-w-2xl mx-auto">
+            Help other homeowners by sharing your experience with Mosaic Services LLC. 
+            Your feedback helps us improve and helps others make informed decisions.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Button asChild size="lg" className="bg-primary hover:bg-blue-700 text-white">
+              <Link href="/testimonial">
+                <Star className="mr-2 h-5 w-5" />
+                Write a Review
+              </Link>
+            </Button>
+            <Button asChild size="lg" variant="outline" className="border-2 border-primary text-primary hover:bg-primary hover:text-white">
+              <Link href="/contact">
+                <Phone className="mr-2 h-5 w-5" />
+                Request Quote
+              </Link>
+            </Button>
           </div>
         </div>
       </section>
