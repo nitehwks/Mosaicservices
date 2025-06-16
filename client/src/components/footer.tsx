@@ -76,7 +76,7 @@ export default function Footer() {
               </p>
               <p className="flex items-center">
                 <Mail className="mr-2 h-4 w-4" />
-                nate@mosaicservicesllc.com
+nate@mosaicservicesllc.com
               </p>
               <p className="flex items-center">
                 <MapPin className="mr-2 h-4 w-4" />
