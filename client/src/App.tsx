@@ -32,10 +32,11 @@ function App() {
         <div 
           className="min-h-screen flex flex-col"
           style={{
-            backgroundImage: 'url("/background.png")',
+            backgroundImage: 'linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.2)), url("/background.png")',
             backgroundSize: 'cover',
             backgroundPosition: 'center',
-            backgroundRepeat: 'no-repeat'
+            backgroundRepeat: 'no-repeat',
+            backgroundAttachment: 'fixed'
           }}
         >
           <Navigation />
