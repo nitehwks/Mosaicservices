@@ -215,7 +215,7 @@ export default function HomePage() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 bg-blue-600">
+      <section className="py-16 mosaic-gradient-section">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
             Ready to Get Started?
@@ -225,18 +225,18 @@ export default function HomePage() {
             We're here to help bring your vision to life.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button asChild size="lg" className="bg-white text-blue-600 hover:bg-gray-100 px-8 py-3">
-              <Link href="/contact">
+            <button className="bg-white text-blue-600 hover:bg-gray-100 px-8 py-3 rounded-lg font-semibold transition-all duration-300 hover:transform hover:-translate-y-1">
+              <Link href="/contact" className="flex items-center justify-center text-blue-600 no-underline">
                 <Phone className="mr-2 h-5 w-5" />
                 Get Free Estimate
               </Link>
-            </Button>
-            <Button asChild size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-blue-600 px-8 py-3">
-              <Link href="/testimonial">
+            </button>
+            <button className="border-2 border-white text-white hover:bg-white hover:text-blue-600 px-8 py-3 rounded-lg font-semibold transition-all duration-300 hover:transform hover:-translate-y-1">
+              <Link href="/testimonial" className="flex items-center justify-center text-white no-underline hover:text-blue-600">
                 <Star className="mr-2 h-5 w-5" />
                 Read Reviews
               </Link>
-            </Button>
+            </button>
           </div>
         </div>
       </section>
