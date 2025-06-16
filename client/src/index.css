@@ -14,7 +14,7 @@
 
 /* Force background on body and html for better coverage */
 body {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.50), rgba(0, 0, 0, 0.41)), url('/images/background.png') !important;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.10)), url('/images/background.png') !important;
   background-size: cover !important;
   background-position: center !important;
   background-repeat: no-repeat !important;
@@ -53,36 +53,36 @@ button:not([class*="bg-"]) {
 
 /* Enhanced text contrast for better readability */
 .text-gray-700 {
-  color: white !important;
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+  color: hsl(25, 15%, 15%) !important;
+  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
 }
 
 .text-gray-800 {
-  color: white !important;
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+  color: hsl(25, 15%, 10%) !important;
+  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
 }
 
 .text-gray-900 {
-  color: white !important;
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+  color: hsl(25, 15%, 5%) !important;
+  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
 }
 
 /* Content areas with better contrast */
 h1, h2, h3, h4, h5, h6 {
-  color: white !important;
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9);
+  color: hsl(25, 15%, 5%) !important;
+  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.9);
   font-weight: 700;
 }
 
 p, span, div {
-  color: hsl(0, 0%, 95%) !important;
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+  color: hsl(25, 15%, 15%) !important;
+  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.6);
 }
 
 /* Navigation and button text */
 nav a, button {
-  color: white !important;
-  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+  color: hsl(25, 15%, 10%) !important;
+  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.6);
 }
 
 :root {
