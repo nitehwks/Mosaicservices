@@ -26,7 +26,7 @@ body {
   --background: hsl(35, 25%, 88%);
   --foreground: hsl(25, 15%, 15%);
   --muted: hsl(38, 20%, 85%);
-  --muted-foreground: hsl(30, 15%, 45%);
+  --muted-foreground: hsl(30, 20%, 35%);
   --popover: hsl(40, 25%, 92%);
   --popover-foreground: hsl(25, 15%, 15%);
   --card: hsl(40, 25%, 92%);

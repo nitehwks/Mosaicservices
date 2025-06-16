@@ -82,7 +82,7 @@ export default function TestimonialCarousel() {
           <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
             What Our Clients Say
           </h2>
-          <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+          <p className="text-lg text-gray-800 max-w-2xl mx-auto">
             Real feedback from satisfied customers who trust Mosaic Services for their home improvement needs.
           </p>
         </div>
@@ -108,7 +108,7 @@ export default function TestimonialCarousel() {
                         </div>
 
                         {/* Testimonial Text */}
-                        <blockquote className="text-xl lg:text-2xl text-gray-700 leading-relaxed mb-8 font-medium">
+                        <blockquote className="text-xl lg:text-2xl text-gray-800 leading-relaxed mb-8 font-medium">
                           "{testimonial.testimonialText}"
                         </blockquote>
 
@@ -118,7 +118,7 @@ export default function TestimonialCarousel() {
                             {testimonial.clientName}
                           </div>
                           {testimonial.clientLocation && (
-                            <div className="text-gray-600 mb-2">
+                            <div className="text-gray-800 mb-2">
                               {testimonial.clientLocation}
                             </div>
                           )}
@@ -180,7 +180,7 @@ export default function TestimonialCarousel() {
           {testimonials.length > 1 && (
             <div className="text-center mt-4">
               <button
-                className="text-sm text-gray-500 hover:text-gray-700 transition-colors"
+                className="text-sm text-gray-700 hover:text-gray-900 transition-colors"
                 onClick={() => setIsAutoPlaying(!isAutoPlaying)}
               >
                 {isAutoPlaying ? "Pause auto-play" : "Resume auto-play"}

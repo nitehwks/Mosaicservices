@@ -83,7 +83,7 @@ export default function HomePage() {
         <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">Our Handyman Services</h2>
-            <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+            <p className="text-lg text-gray-800 max-w-3xl mx-auto">
               We provide comprehensive home repair and improvement services throughout the Minneapolis metro area. 
               No job is too small - from minor fixes to major renovations.
             </p>
@@ -118,7 +118,7 @@ export default function HomePage() {
                   <Utensils className="text-stone-700 h-6 w-6" />
                 </div>
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Painting & Flooring</h3>
-                <p className="text-gray-600 mb-4 text-sm leading-relaxed">
+                <p className="text-gray-800 mb-4 text-sm leading-relaxed">
                   • Interior & exterior painting<br/>
                   • Vinyl & laminate flooring<br/>
                   • Tile installation & repair<br/>
@@ -186,7 +186,7 @@ export default function HomePage() {
         <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h3 className="text-2xl font-bold text-gray-900 mb-4">Serving the Twin Cities Metro Area</h3>
-            <p className="text-lg text-gray-600 mb-6">
+            <p className="text-lg text-gray-800 mb-6">
               Providing reliable handyman services throughout Minneapolis, St. Paul, and surrounding communities
             </p>
             <div className="flex flex-wrap justify-center gap-4 text-sm text-gray-600">
