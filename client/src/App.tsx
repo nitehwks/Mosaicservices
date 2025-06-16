@@ -31,8 +31,21 @@ function App() {
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
-        <div className="min-h-screen flex flex-col bg-white">
-          <div className="flex flex-col min-h-screen">
+        <div className="min-h-screen flex flex-col relative">
+          {/* Background Image Layer with 10% opacity */}
+          <div 
+            className="fixed inset-0 z-0"
+            style={{
+              backgroundImage: 'url("/stone-entrance.png")',
+              backgroundSize: 'cover',
+              backgroundPosition: 'center',
+              backgroundRepeat: 'no-repeat',
+              opacity: 0.1
+            }}
+          ></div>
+          
+          {/* Content layer above background */}
+          <div className="relative z-10 flex flex-col min-h-screen">
             <Navigation />
             <main className="flex-1">
               <Router />

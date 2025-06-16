@@ -179,36 +179,36 @@ export default function HomePage() {
       <section className="py-16" style={{background: 'linear-gradient(135deg, rgba(59, 130, 246, 0.3) 0%, rgba(147, 51, 234, 0.3) 50%, rgba(236, 72, 153, 0.3) 100%)'}}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Service Areas</h2>
-            <p className="text-lg text-white/90 max-w-2xl mx-auto">
+            <h2 className="text-3xl md:text-4xl font-bold text-yellow-300 mb-4">Service Areas</h2>
+            <p className="text-lg text-pink-200 max-w-2xl mx-auto">
               Providing reliable handyman services throughout Minneapolis, St. Paul, and surrounding communities.
             </p>
           </div>
           
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
             <div className="bg-gradient-to-br from-blue-500/80 to-cyan-500/80 backdrop-blur-sm p-4 rounded-lg border border-white/20">
-              <span className="font-medium text-white">Minneapolis</span>
+              <span className="font-medium text-yellow-200">Minneapolis</span>
             </div>
             <div className="bg-gradient-to-br from-emerald-500/80 to-teal-500/80 backdrop-blur-sm p-4 rounded-lg border border-white/20">
-              <span className="font-medium text-white">St. Paul</span>
+              <span className="font-medium text-blue-200">St. Paul</span>
             </div>
             <div className="bg-gradient-to-br from-amber-500/80 to-orange-500/80 backdrop-blur-sm p-4 rounded-lg border border-white/20">
-              <span className="font-medium text-white">Bloomington</span>
+              <span className="font-medium text-purple-200">Bloomington</span>
             </div>
             <div className="bg-gradient-to-br from-purple-500/80 to-indigo-500/80 backdrop-blur-sm p-4 rounded-lg border border-white/20">
-              <span className="font-medium text-white">Plymouth</span>
+              <span className="font-medium text-yellow-200">Plymouth</span>
             </div>
             <div className="bg-gradient-to-br from-pink-500/80 to-rose-500/80 backdrop-blur-sm p-4 rounded-lg border border-white/20">
-              <span className="font-medium text-white">Minnetonka</span>
+              <span className="font-medium text-cyan-200">Minnetonka</span>
             </div>
             <div className="bg-gradient-to-br from-cyan-500/80 to-blue-500/80 backdrop-blur-sm p-4 rounded-lg border border-white/20">
-              <span className="font-medium text-white">Edina</span>
+              <span className="font-medium text-orange-200">Edina</span>
             </div>
             <div className="bg-gradient-to-br from-lime-500/80 to-green-500/80 backdrop-blur-sm p-4 rounded-lg border border-white/20">
-              <span className="font-medium text-white">Burnsville</span>
+              <span className="font-medium text-pink-200">Burnsville</span>
             </div>
             <div className="bg-gradient-to-br from-red-500/80 to-pink-500/80 backdrop-blur-sm p-4 rounded-lg border border-white/20">
-              <span className="font-medium text-white">Eagan</span>
+              <span className="font-medium text-yellow-200">Eagan</span>
             </div>
           </div>
         </div>
@@ -217,22 +217,22 @@ export default function HomePage() {
       {/* CTA Section */}
       <section className="py-16 mosaic-gradient-section">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
+          <h2 className="text-3xl md:text-4xl font-bold text-yellow-300 mb-6">
             Ready to Get Started?
           </h2>
-          <p className="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
+          <p className="text-xl text-cyan-200 mb-8 max-w-2xl mx-auto">
             Contact us today for a free estimate on your next home improvement project. 
             We're here to help bring your vision to life.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <button className="bg-white text-blue-600 hover:bg-gray-100 px-8 py-3 rounded-lg font-semibold transition-all duration-300 hover:transform hover:-translate-y-1">
-              <Link href="/contact" className="flex items-center justify-center text-blue-600 no-underline">
+            <button className="bg-yellow-300 text-blue-800 hover:bg-yellow-200 px-8 py-3 rounded-lg font-semibold transition-all duration-300 hover:transform hover:-translate-y-1">
+              <Link href="/contact" className="flex items-center justify-center text-blue-800 no-underline">
                 <Phone className="mr-2 h-5 w-5" />
                 Get Free Estimate
               </Link>
             </button>
-            <button className="border-2 border-white text-white hover:bg-white hover:text-blue-600 px-8 py-3 rounded-lg font-semibold transition-all duration-300 hover:transform hover:-translate-y-1">
-              <Link href="/testimonial" className="flex items-center justify-center text-white no-underline hover:text-blue-600">
+            <button className="border-2 border-cyan-300 text-cyan-200 hover:bg-cyan-300 hover:text-blue-800 px-8 py-3 rounded-lg font-semibold transition-all duration-300 hover:transform hover:-translate-y-1">
+              <Link href="/testimonial" className="flex items-center justify-center text-cyan-200 no-underline hover:text-blue-800">
                 <Star className="mr-2 h-5 w-5" />
                 Read Reviews
               </Link>
