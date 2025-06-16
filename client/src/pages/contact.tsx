@@ -212,7 +212,7 @@ export default function ContactPage() {
                             {...field}
                             rows={4}
                             placeholder="Tell us about your project..."
-                            className="bg-white border-gray-300 focus:ring-2 focus:ring-primary focus:border-primary resize-none"
+                            className="bg-stone-50 border-stone-300 focus:ring-2 focus:ring-stone-600 focus:border-stone-600 resize-none"
                           />
                         </FormControl>
                         <FormMessage />
@@ -235,7 +235,7 @@ export default function ContactPage() {
           {/* Contact Information */}
           <div className="space-y-8">
             {/* Business Info */}
-            <Card className="bg-neutral shadow-lg">
+            <Card className="bg-stone-50 shadow-lg">
               <CardContent className="p-8">
                 <h2 className="text-2xl font-semibold text-dark-slate mb-6">Contact Information</h2>
                 <div className="space-y-4">

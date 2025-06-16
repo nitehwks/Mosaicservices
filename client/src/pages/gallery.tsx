@@ -80,7 +80,7 @@ export default function GalleryPage() {
                 <Skeleton className="h-10 w-64 mx-auto mb-8" />
                 <div className="grid md:grid-cols-2 gap-8">
                   {[1, 2].map((item) => (
-                    <Card key={item} className="bg-neutral shadow-lg">
+                    <Card key={item} className="bg-stone-50 shadow-lg">
                       <div className="grid grid-cols-2">
                         <Skeleton className="h-48 rounded-l-lg" />
                         <Skeleton className="h-48 rounded-r-lg" />
@@ -178,7 +178,7 @@ export default function GalleryPage() {
             )}
 
             {/* Contact Section */}
-            <div className="mt-16 bg-gray-50 rounded-xl p-8 text-center">
+            <div className="mt-16 bg-stone-100 rounded-xl p-8 text-center">
               <h3 className="text-2xl font-semibold text-dark-slate mb-4">Want to see more projects?</h3>
               <p className="text-secondary mb-6">
                 We're constantly completing new projects and would love to show you more of our work.
@@ -196,7 +196,7 @@ export default function GalleryPage() {
 
 function ProjectCard({ project }: { project: GalleryProject }) {
   return (
-    <Card className="group gallery-item bg-neutral shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-3 cursor-pointer">
+    <Card className="group gallery-item bg-stone-50 shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-3 cursor-pointer">
       <div className="grid grid-cols-2 relative overflow-hidden">
         {/* Before Image */}
         <div className="relative overflow-hidden gallery-shimmer">
@@ -227,7 +227,7 @@ function ProjectCard({ project }: { project: GalleryProject }) {
         </div>
 
         {/* Center divider line that glows on hover */}
-        <div className="absolute left-1/2 top-0 bottom-0 w-px bg-white/50 transform -translate-x-px group-hover:bg-accent group-hover:shadow-accent group-hover:shadow-sm transition-all duration-300"></div>
+        <div className="absolute left-1/2 top-0 bottom-0 w-px bg-stone-300 transform -translate-x-px group-hover:bg-stone-600 group-hover:shadow-stone-600 group-hover:shadow-sm transition-all duration-300"></div>
         
         {/* Floating action button that appears on hover */}
         <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 opacity-0 group-hover:opacity-100 transition-all duration-500 scale-75 group-hover:scale-100 z-20">
@@ -241,7 +241,7 @@ function ProjectCard({ project }: { project: GalleryProject }) {
         <div className="absolute top-0 right-0 w-0 h-0 border-l-[30px] border-l-transparent border-t-[30px] border-t-green-500/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
       </div>
       
-      <CardContent className="p-6 bg-white group-hover:bg-gradient-to-r group-hover:from-gray-50 group-hover:to-white transition-all duration-300">
+      <CardContent className="p-6 bg-stone-50 group-hover:bg-gradient-to-r group-hover:from-stone-100 group-hover:to-stone-50 transition-all duration-300">
         <div className="transform group-hover:translate-y-[-2px] transition-transform duration-300">
           <h3 className="text-xl font-semibold text-dark-slate mb-2 group-hover:text-primary transition-colors duration-300">
             {project.title}
