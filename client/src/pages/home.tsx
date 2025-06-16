@@ -130,85 +130,85 @@ export default function HomePage() {
       </section>
 
       {/* Why Choose Us */}
-      <section className="py-16 bg-white">
+      <section className="py-16" style={{background: 'linear-gradient(135deg, rgba(16, 185, 129, 0.2) 0%, rgba(245, 158, 11, 0.2) 50%, rgba(99, 102, 241, 0.2) 100%)'}}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Why Choose Mosaic Services LLC?</h2>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Why Choose Mosaic Services LLC?</h2>
+            <p className="text-lg text-white/90 max-w-2xl mx-auto">
               We're committed to providing exceptional handyman services with professional results every time.
             </p>
           </div>
           
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            <div className="text-center">
-              <div className="w-20 h-20 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6">
-                <Shield className="h-10 w-10 text-blue-600" />
+            <div className="text-center bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20">
+              <div className="w-20 h-20 bg-gradient-to-br from-blue-500 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                <Shield className="h-10 w-10 text-white" />
               </div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-3">Licensed & Insured</h3>
-              <p className="text-gray-600">Fully licensed and insured for your complete peace of mind and protection.</p>
+              <h3 className="text-xl font-semibold text-white mb-3">Licensed & Insured</h3>
+              <p className="text-white/80">Fully licensed and insured for your complete peace of mind and protection.</p>
             </div>
 
-            <div className="text-center">
-              <div className="w-20 h-20 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6">
-                <Clock className="h-10 w-10 text-blue-600" />
+            <div className="text-center bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20">
+              <div className="w-20 h-20 bg-gradient-to-br from-emerald-500 to-emerald-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                <Clock className="h-10 w-10 text-white" />
               </div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-3">15+ Years Experience</h3>
-              <p className="text-gray-600">Over a decade of professional experience in home improvement and repairs.</p>
+              <h3 className="text-xl font-semibold text-white mb-3">15+ Years Experience</h3>
+              <p className="text-white/80">Over a decade of professional experience in home improvement and repairs.</p>
             </div>
 
-            <div className="text-center">
-              <div className="w-20 h-20 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6">
-                <Award className="h-10 w-10 text-blue-600" />
+            <div className="text-center bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20">
+              <div className="w-20 h-20 bg-gradient-to-br from-amber-500 to-amber-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                <Award className="h-10 w-10 text-white" />
               </div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-3">Quality Guaranteed</h3>
-              <p className="text-gray-600">100% satisfaction guarantee on all work - we stand behind our craftsmanship.</p>
+              <h3 className="text-xl font-semibold text-white mb-3">Quality Guaranteed</h3>
+              <p className="text-white/80">100% satisfaction guarantee on all work - we stand behind our craftsmanship.</p>
             </div>
 
-            <div className="text-center">
-              <div className="w-20 h-20 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-6">
-                <Users className="h-10 w-10 text-blue-600" />
+            <div className="text-center bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20">
+              <div className="w-20 h-20 bg-gradient-to-br from-purple-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                <Users className="h-10 w-10 text-white" />
               </div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-3">Local & Trusted</h3>
-              <p className="text-gray-600">Family-owned business proudly serving the Twin Cities metropolitan area.</p>
+              <h3 className="text-xl font-semibold text-white mb-3">Local & Trusted</h3>
+              <p className="text-white/80">Family-owned business proudly serving the Twin Cities metropolitan area.</p>
             </div>
           </div>
         </div>
       </section>
 
       {/* Service Areas */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-16" style={{background: 'linear-gradient(135deg, rgba(59, 130, 246, 0.3) 0%, rgba(147, 51, 234, 0.3) 50%, rgba(236, 72, 153, 0.3) 100%)'}}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Service Areas</h2>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Service Areas</h2>
+            <p className="text-lg text-white/90 max-w-2xl mx-auto">
               Providing reliable handyman services throughout Minneapolis, St. Paul, and surrounding communities.
             </p>
           </div>
           
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
-            <div className="bg-white p-4 rounded-lg shadow-sm">
-              <span className="font-medium text-gray-900">Minneapolis</span>
+            <div className="bg-gradient-to-br from-blue-500/80 to-cyan-500/80 backdrop-blur-sm p-4 rounded-lg border border-white/20">
+              <span className="font-medium text-white">Minneapolis</span>
             </div>
-            <div className="bg-white p-4 rounded-lg shadow-sm">
-              <span className="font-medium text-gray-900">St. Paul</span>
+            <div className="bg-gradient-to-br from-emerald-500/80 to-teal-500/80 backdrop-blur-sm p-4 rounded-lg border border-white/20">
+              <span className="font-medium text-white">St. Paul</span>
             </div>
-            <div className="bg-white p-4 rounded-lg shadow-sm">
-              <span className="font-medium text-gray-900">Bloomington</span>
+            <div className="bg-gradient-to-br from-amber-500/80 to-orange-500/80 backdrop-blur-sm p-4 rounded-lg border border-white/20">
+              <span className="font-medium text-white">Bloomington</span>
             </div>
-            <div className="bg-white p-4 rounded-lg shadow-sm">
-              <span className="font-medium text-gray-900">Plymouth</span>
+            <div className="bg-gradient-to-br from-purple-500/80 to-indigo-500/80 backdrop-blur-sm p-4 rounded-lg border border-white/20">
+              <span className="font-medium text-white">Plymouth</span>
             </div>
-            <div className="bg-white p-4 rounded-lg shadow-sm">
-              <span className="font-medium text-gray-900">Minnetonka</span>
+            <div className="bg-gradient-to-br from-pink-500/80 to-rose-500/80 backdrop-blur-sm p-4 rounded-lg border border-white/20">
+              <span className="font-medium text-white">Minnetonka</span>
             </div>
-            <div className="bg-white p-4 rounded-lg shadow-sm">
-              <span className="font-medium text-gray-900">Edina</span>
+            <div className="bg-gradient-to-br from-cyan-500/80 to-blue-500/80 backdrop-blur-sm p-4 rounded-lg border border-white/20">
+              <span className="font-medium text-white">Edina</span>
             </div>
-            <div className="bg-white p-4 rounded-lg shadow-sm">
-              <span className="font-medium text-gray-900">Burnsville</span>
+            <div className="bg-gradient-to-br from-lime-500/80 to-green-500/80 backdrop-blur-sm p-4 rounded-lg border border-white/20">
+              <span className="font-medium text-white">Burnsville</span>
             </div>
-            <div className="bg-white p-4 rounded-lg shadow-sm">
-              <span className="font-medium text-gray-900">Eagan</span>
+            <div className="bg-gradient-to-br from-red-500/80 to-pink-500/80 backdrop-blur-sm p-4 rounded-lg border border-white/20">
+              <span className="font-medium text-white">Eagan</span>
             </div>
           </div>
         </div>
