@@ -45,8 +45,8 @@ function App() {
               backgroundRepeat: 'no-repeat'
             }}
           ></div>
-          {/* Stone-colored overlay for text readability */}
-          <div className="fixed inset-0 z-10" style={{backgroundColor: 'hsl(35, 25%, 88%, 0.1)'}}></div>
+          {/* Minimal overlay for text readability */}
+          <div className="fixed inset-0 z-10 bg-black/2"></div>
           
           {/* Content layer above background */}
           <div className="relative z-20 flex flex-col min-h-screen">
