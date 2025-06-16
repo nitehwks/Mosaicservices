@@ -23,10 +23,10 @@ export default function HomePage() {
   return (
     <>
       {/* Hero Section */}
-      <section className="relative bg-white py-20">
+      <section className="mosaic-hero">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
-            <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
+            <h1 className="text-4xl md:text-6xl font-bold mosaic-text-slate mb-6">
               Professional Handyman Services
             </h1>
             <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">
@@ -34,109 +34,97 @@ export default function HomePage() {
               From small repairs to complete renovations, we do it all with quality craftsmanship.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button asChild size="lg" className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3">
-                <Link href="/contact">
+              <button className="mosaic-button-primary px-8 py-3 text-lg">
+                <Link href="/contact" className="text-white no-underline">
                   Get Free Estimate
                 </Link>
-              </Button>
-              <Button asChild size="lg" variant="outline" className="border-2 border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white px-8 py-3">
-                <a href="tel:(612) 501-4158">
+              </button>
+              <button className="mosaic-button-secondary px-8 py-3 text-lg">
+                <a href="tel:(612) 501-4158" className="text-white no-underline">
                   Call (612) 501-4158
                 </a>
-              </Button>
+              </button>
             </div>
           </div>
         </div>
       </section>
 
       {/* Services Overview */}
-      <section className="py-16 bg-gray-50">
+      <section className="mosaic-section">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Our Services</h2>
+            <h2 className="text-3xl md:text-4xl font-bold mosaic-text-slate mb-4">Our Services</h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
               Complete handyman services for residential and commercial properties throughout the Twin Cities area.
             </p>
           </div>
           
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <Card className="group hover:shadow-lg transition-all duration-300 border-0 bg-white">
-              <CardContent className="p-8 text-center">
-                <div className="w-16 h-16 bg-blue-100 rounded-lg flex items-center justify-center mx-auto mb-6 group-hover:bg-blue-600 transition-colors">
-                  <Wrench className="h-8 w-8 text-blue-600 group-hover:text-white" />
-                </div>
-                <h3 className="text-xl font-semibold text-gray-900 mb-3">General Repairs</h3>
-                <p className="text-gray-600 mb-4">Fix leaky faucets, squeaky doors, loose handles, and other common household problems.</p>
-                <Button asChild variant="link" className="text-blue-600 p-0">
-                  <Link href="/services">Learn More <ArrowRight className="ml-1 h-4 w-4" /></Link>
-                </Button>
-              </CardContent>
-            </Card>
+            <div className="mosaic-card service-card-1 group p-8 text-center">
+              <div className="icon-container w-16 h-16 rounded-lg flex items-center justify-center mx-auto mb-6 transition-all duration-300">
+                <Wrench className="h-8 w-8 mosaic-icon-blue transition-colors duration-300" />
+              </div>
+              <h3 className="text-xl font-semibold mosaic-text-slate mb-3">General Repairs</h3>
+              <p className="text-gray-600 mb-4">Fix leaky faucets, squeaky doors, loose handles, and other common household problems.</p>
+              <Link href="/services" className="text-mosaic-blue hover:text-mosaic-teal font-medium">
+                Learn More <ArrowRight className="ml-1 h-4 w-4 inline" />
+              </Link>
+            </div>
 
-            <Card className="group hover:shadow-lg transition-all duration-300 border-0 bg-white">
-              <CardContent className="p-8 text-center">
-                <div className="w-16 h-16 bg-blue-100 rounded-lg flex items-center justify-center mx-auto mb-6 group-hover:bg-blue-600 transition-colors">
-                  <Paintbrush className="h-8 w-8 text-blue-600 group-hover:text-white" />
-                </div>
-                <h3 className="text-xl font-semibold text-gray-900 mb-3">Painting Services</h3>
-                <p className="text-gray-600 mb-4">Interior and exterior painting, staining, and finishing for a fresh new look.</p>
-                <Button asChild variant="link" className="text-blue-600 p-0">
-                  <Link href="/services">Learn More <ArrowRight className="ml-1 h-4 w-4" /></Link>
-                </Button>
-              </CardContent>
-            </Card>
+            <div className="mosaic-card service-card-2 group p-8 text-center">
+              <div className="icon-container w-16 h-16 rounded-lg flex items-center justify-center mx-auto mb-6 transition-all duration-300">
+                <Paintbrush className="h-8 w-8 mosaic-icon-teal transition-colors duration-300" />
+              </div>
+              <h3 className="text-xl font-semibold mosaic-text-slate mb-3">Painting Services</h3>
+              <p className="text-gray-600 mb-4">Interior and exterior painting, staining, and finishing for a fresh new look.</p>
+              <Link href="/services" className="text-mosaic-teal hover:text-mosaic-blue font-medium">
+                Learn More <ArrowRight className="ml-1 h-4 w-4 inline" />
+              </Link>
+            </div>
 
-            <Card className="group hover:shadow-lg transition-all duration-300 border-0 bg-white">
-              <CardContent className="p-8 text-center">
-                <div className="w-16 h-16 bg-blue-100 rounded-lg flex items-center justify-center mx-auto mb-6 group-hover:bg-blue-600 transition-colors">
-                  <Home className="h-8 w-8 text-blue-600 group-hover:text-white" />
-                </div>
-                <h3 className="text-xl font-semibold text-gray-900 mb-3">Home Improvements</h3>
-                <p className="text-gray-600 mb-4">Kitchen updates, bathroom renovations, flooring installation, and more.</p>
-                <Button asChild variant="link" className="text-blue-600 p-0">
-                  <Link href="/services">Learn More <ArrowRight className="ml-1 h-4 w-4" /></Link>
-                </Button>
-              </CardContent>
-            </Card>
+            <div className="mosaic-card service-card-3 group p-8 text-center">
+              <div className="icon-container w-16 h-16 rounded-lg flex items-center justify-center mx-auto mb-6 transition-all duration-300">
+                <Home className="h-8 w-8 mosaic-icon-amber transition-colors duration-300" />
+              </div>
+              <h3 className="text-xl font-semibold mosaic-text-slate mb-3">Home Improvements</h3>
+              <p className="text-gray-600 mb-4">Kitchen updates, bathroom renovations, flooring installation, and more.</p>
+              <Link href="/services" className="text-mosaic-amber hover:text-mosaic-blue font-medium">
+                Learn More <ArrowRight className="ml-1 h-4 w-4 inline" />
+              </Link>
+            </div>
 
-            <Card className="group hover:shadow-lg transition-all duration-300 border-0 bg-white">
-              <CardContent className="p-8 text-center">
-                <div className="w-16 h-16 bg-blue-100 rounded-lg flex items-center justify-center mx-auto mb-6 group-hover:bg-blue-600 transition-colors">
-                  <Zap className="h-8 w-8 text-blue-600 group-hover:text-white" />
-                </div>
-                <h3 className="text-xl font-semibold text-gray-900 mb-3">Electrical Work</h3>
-                <p className="text-gray-600 mb-4">Light fixture installation, outlet repair, ceiling fan installation, and electrical troubleshooting.</p>
-                <Button asChild variant="link" className="text-blue-600 p-0">
-                  <Link href="/services">Learn More <ArrowRight className="ml-1 h-4 w-4" /></Link>
-                </Button>
-              </CardContent>
-            </Card>
+            <div className="mosaic-card service-card-4 group p-8 text-center">
+              <div className="icon-container w-16 h-16 rounded-lg flex items-center justify-center mx-auto mb-6 transition-all duration-300">
+                <Zap className="h-8 w-8 text-indigo-600 transition-colors duration-300" />
+              </div>
+              <h3 className="text-xl font-semibold mosaic-text-slate mb-3">Electrical Work</h3>
+              <p className="text-gray-600 mb-4">Light fixture installation, outlet repair, ceiling fan installation, and electrical troubleshooting.</p>
+              <Link href="/services" className="text-indigo-600 hover:text-mosaic-blue font-medium">
+                Learn More <ArrowRight className="ml-1 h-4 w-4 inline" />
+              </Link>
+            </div>
 
-            <Card className="group hover:shadow-lg transition-all duration-300 border-0 bg-white">
-              <CardContent className="p-8 text-center">
-                <div className="w-16 h-16 bg-blue-100 rounded-lg flex items-center justify-center mx-auto mb-6 group-hover:bg-blue-600 transition-colors">
-                  <Droplets className="h-8 w-8 text-blue-600 group-hover:text-white" />
-                </div>
-                <h3 className="text-xl font-semibold text-gray-900 mb-3">Plumbing Services</h3>
-                <p className="text-gray-600 mb-4">Faucet repair, toilet installation, pipe fixes, and minor plumbing maintenance.</p>
-                <Button asChild variant="link" className="text-blue-600 p-0">
-                  <Link href="/services">Learn More <ArrowRight className="ml-1 h-4 w-4" /></Link>
-                </Button>
-              </CardContent>
-            </Card>
+            <div className="mosaic-card service-card-5 group p-8 text-center">
+              <div className="icon-container w-16 h-16 rounded-lg flex items-center justify-center mx-auto mb-6 transition-all duration-300">
+                <Droplets className="h-8 w-8 text-emerald-600 transition-colors duration-300" />
+              </div>
+              <h3 className="text-xl font-semibold mosaic-text-slate mb-3">Plumbing Services</h3>
+              <p className="text-gray-600 mb-4">Faucet repair, toilet installation, pipe fixes, and minor plumbing maintenance.</p>
+              <Link href="/services" className="text-emerald-600 hover:text-mosaic-teal font-medium">
+                Learn More <ArrowRight className="ml-1 h-4 w-4 inline" />
+              </Link>
+            </div>
 
-            <Card className="group hover:shadow-lg transition-all duration-300 border-0 bg-white">
-              <CardContent className="p-8 text-center">
-                <div className="w-16 h-16 bg-blue-100 rounded-lg flex items-center justify-center mx-auto mb-6 group-hover:bg-blue-600 transition-colors">
-                  <Hammer className="h-8 w-8 text-blue-600 group-hover:text-white" />
-                </div>
-                <h3 className="text-xl font-semibold text-gray-900 mb-3">Carpentry & Installation</h3>
-                <p className="text-gray-600 mb-4">Custom shelving, trim work, door installation, and general carpentry projects.</p>
-                <Button asChild variant="link" className="text-blue-600 p-0">
-                  <Link href="/services">Learn More <ArrowRight className="ml-1 h-4 w-4" /></Link>
-                </Button>
-              </CardContent>
-            </Card>
+            <div className="mosaic-card service-card-6 group p-8 text-center">
+              <div className="icon-container w-16 h-16 rounded-lg flex items-center justify-center mx-auto mb-6 transition-all duration-300">
+                <Hammer className="h-8 w-8 text-orange-600 transition-colors duration-300" />
+              </div>
+              <h3 className="text-xl font-semibold mosaic-text-slate mb-3">Carpentry & Installation</h3>
+              <p className="text-gray-600 mb-4">Custom shelving, trim work, door installation, and general carpentry projects.</p>
+              <Link href="/services" className="text-orange-600 hover:text-mosaic-amber font-medium">
+                Learn More <ArrowRight className="ml-1 h-4 w-4 inline" />
+              </Link>
+            </div>
           </div>
         </div>
       </section>
