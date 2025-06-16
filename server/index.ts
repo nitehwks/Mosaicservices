@@ -8,6 +8,8 @@ app.use(express.urlencoded({ extended: false }));
 
 // Serve static files from client/public directory
 app.use(express.static('client/public'));
+// Serve static files from public directory (for background images)
+app.use(express.static('public'));
 
 app.use((req, res, next) => {
   const start = Date.now();
