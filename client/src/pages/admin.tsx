@@ -152,7 +152,7 @@ export default function AdminPage() {
   if (!isAuthenticated) {
     return (
       <div className="relative min-h-screen flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
-        <div className="absolute inset-0 bg-gray-50/95 backdrop-blur-sm"></div>
+        <div className="absolute inset-0" style={{backgroundColor: 'hsl(40, 25%, 92%, 0.85)'}}></div>
         <div className="relative max-w-md w-full space-y-8">
           <Card>
             <CardHeader>
@@ -187,7 +187,7 @@ export default function AdminPage() {
   // Admin dashboard
   return (
     <div className="relative min-h-screen py-8">
-      <div className="absolute inset-0 bg-gray-50/95 backdrop-blur-sm"></div>
+      <div className="absolute inset-0" style={{backgroundColor: 'hsl(40, 25%, 92%, 0.85)'}}></div>
       <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mb-8">
           <div className="flex justify-between items-center">
