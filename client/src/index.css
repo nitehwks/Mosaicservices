@@ -2,110 +2,64 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Background image utility - must come after tailwind */
-.bg-stone-entrance {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.2)), url('/images/background.png') !important;
-  background-size: cover !important;
-  background-position: center !important;
-  background-repeat: no-repeat !important;
-  background-attachment: fixed !important;
-  min-height: 100vh !important;
-}
-
-/* Force background on body and html for better coverage */
+/* Clean styling for gradient background */
 body {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.55)), url('/images/background.png') !important;
-  background-size: cover !important;
-  background-position: center !important;
-  background-repeat: no-repeat !important;
-  background-attachment: fixed !important;
-  background-color: hsl(35, 25%, 85%) !important;
+  background: transparent !important;
 }
 
-/* Eliminate all white backgrounds globally */
-* {
-  box-sizing: border-box;
-}
-
-*:not(img):not(svg):not([style*="background"]) {
-  background-color: transparent !important;
-}
-
-/* Override any default browser white backgrounds */
 html {
-  background-color: hsl(35, 25%, 85%) !important;
+  background: transparent !important;
 }
 
-/* Specific overrides for common white background elements */
-div, section, main, article, aside, header, footer, nav {
-  background-color: transparent !important;
-}
-
-/* Form elements with stone colors */
+/* Form elements with light styling */
 input, textarea, select {
-  background-color: hsl(40, 25%, 88%) !important;
+  background-color: rgba(255, 255, 255, 0.8) !important;
 }
 
-/* Button overrides */
-button:not([class*="bg-"]) {
-  background-color: hsl(35, 25%, 85%) !important;
-}
-
-/* Enhanced text contrast for better readability */
+/* Clean text styling for gradient background */
 .text-gray-700 {
-  color: hsl(25, 15%, 15%) !important;
-  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+  color: hsl(220, 10%, 30%) !important;
 }
 
 .text-gray-800 {
-  color: hsl(25, 15%, 10%) !important;
-  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+  color: hsl(220, 10%, 20%) !important;
 }
 
 .text-gray-900 {
-  color: hsl(25, 15%, 5%) !important;
-  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+  color: hsl(220, 10%, 10%) !important;
 }
 
-/* Content areas with better contrast */
+/* Content areas with clean contrast */
 h1, h2, h3, h4, h5, h6 {
-  color: hsl(25, 15%, 5%) !important;
-  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.9);
+  color: hsl(220, 10%, 10%) !important;
   font-weight: 700;
 }
 
 p, span, div {
-  color: hsl(25, 15%, 15%) !important;
-  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.6);
-}
-
-/* Navigation and button text */
-nav a, button {
-  color: hsl(25, 15%, 10%) !important;
-  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.6);
+  color: hsl(220, 10%, 25%) !important;
 }
 
 :root {
-  /* Stone entrance colors - warm beiges and browns, no white */
-  --background: hsl(35, 25%, 85%);
-  --foreground: hsl(25, 15%, 10%);
-  --muted: hsl(38, 20%, 80%);
-  --muted-foreground: hsl(25, 15%, 20%);
-  --popover: hsl(40, 25%, 88%);
-  --popover-foreground: hsl(25, 15%, 10%);
-  --card: hsl(40, 25%, 88%);
-  --card-foreground: hsl(25, 15%, 10%);
-  --border: hsl(35, 15%, 75%);
-  --input: hsl(40, 20%, 85%);
-  --primary: hsl(30, 30%, 35%);
-  --primary-foreground: hsl(45, 30%, 95%);
-  --secondary: hsl(38, 20%, 78%);
-  --secondary-foreground: hsl(25, 15%, 15%);
-  --accent: hsl(45, 40%, 65%);
-  --accent-foreground: hsl(25, 15%, 15%);
+  /* Clean modern colors for gradient background */
+  --background: hsl(0, 0%, 100%);
+  --foreground: hsl(220, 10%, 10%);
+  --muted: hsl(210, 40%, 98%);
+  --muted-foreground: hsl(215, 16%, 47%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(220, 10%, 10%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(220, 10%, 10%);
+  --border: hsl(214, 32%, 91%);
+  --input: hsl(214, 32%, 91%);
+  --primary: hsl(217, 91%, 60%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(210, 40%, 96%);
+  --secondary-foreground: hsl(220, 10%, 15%);
+  --accent: hsl(210, 40%, 96%);
+  --accent-foreground: hsl(220, 10%, 15%);
   --destructive: hsl(0, 84%, 60%);
-  --destructive-foreground: hsl(45, 30%, 95%);
-  --ring: hsl(30, 30%, 35%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --ring: hsl(217, 91%, 60%);
   --radius: 0.5rem;
   
   /* Custom stone colors */

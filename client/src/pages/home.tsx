@@ -10,7 +10,7 @@ export default function HomePage() {
     <>
       {/* Hero Section */}
       <section className="relative py-16 lg:py-24">
-        <div className="absolute inset-0 bg-stone-200/30"></div>
+        <div className="absolute inset-0 bg-white/10"></div>
         <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 z-10">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             {/* Left Content */}
@@ -190,14 +190,14 @@ export default function HomePage() {
               Providing reliable handyman services throughout Minneapolis, St. Paul, and surrounding communities
             </p>
             <div className="flex flex-wrap justify-center gap-4 text-sm text-gray-800">
-              <span className="bg-stone-200 px-3 py-1 rounded">Minneapolis</span>
-              <span className="bg-stone-200 px-3 py-1 rounded">St. Paul</span>
-              <span className="bg-stone-200 px-3 py-1 rounded">Bloomington</span>
-              <span className="bg-stone-200 px-3 py-1 rounded">Plymouth</span>
-              <span className="bg-stone-200 px-3 py-1 rounded">Minnetonka</span>
-              <span className="bg-stone-200 px-3 py-1 rounded">Edina</span>
-              <span className="bg-stone-200 px-3 py-1 rounded">Burnsville</span>
-              <span className="bg-stone-200 px-3 py-1 rounded">Eagan</span>
+              <span className="bg-white/70 px-3 py-1 rounded">Minneapolis</span>
+              <span className="bg-white/70 px-3 py-1 rounded">St. Paul</span>
+              <span className="bg-white/70 px-3 py-1 rounded">Bloomington</span>
+              <span className="bg-white/70 px-3 py-1 rounded">Plymouth</span>
+              <span className="bg-white/70 px-3 py-1 rounded">Minnetonka</span>
+              <span className="bg-white/70 px-3 py-1 rounded">Edina</span>
+              <span className="bg-white/70 px-3 py-1 rounded">Burnsville</span>
+              <span className="bg-white/70 px-3 py-1 rounded">Eagan</span>
             </div>
           </div>
         </div>

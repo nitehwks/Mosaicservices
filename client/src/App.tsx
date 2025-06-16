@@ -32,23 +32,13 @@ function App() {
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <div className="min-h-screen flex flex-col relative">
-          {/* Background Image Layer */}
-          <img 
-            src="/stone-entrance.png"
-            alt="Stone entrance background"
-            className="fixed inset-0 z-0 w-full h-full object-cover"
-          />
+          {/* Gradient Background Layer */}
           <div 
             className="fixed inset-0 z-0"
             style={{
-              backgroundImage: 'url("/stone-entrance.png")',
-              backgroundSize: 'cover',
-              backgroundPosition: 'center',
-              backgroundRepeat: 'no-repeat'
+              background: 'linear-gradient(to right, #f0f0f0, #d9e6ff)'
             }}
           ></div>
-          {/* Minimal overlay for text readability */}
-          <div className="fixed inset-0 z-10 bg-black/2"></div>
           
           {/* Content layer above background */}
           <div className="relative z-20 flex flex-col min-h-screen">
