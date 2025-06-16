@@ -1,0 +1,42 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#d4c5b0"/>
+  
+  <!-- Ceiling fan illustration -->
+  <g transform="translate(300,150)">
+    <circle cx="100" cy="100" r="15" fill="#6b5635"/>
+    <!-- Fan blades -->
+    <ellipse cx="100" cy="50" rx="80" ry="15" fill="#8b7355"/>
+    <ellipse cx="150" cy="125" rx="80" ry="15" fill="#8b7355" transform="rotate(72 100 100)"/>
+    <ellipse cx="50" cy="125" rx="80" ry="15" fill="#8b7355" transform="rotate(144 100 100)"/>
+    <ellipse cx="75" cy="75" rx="80" ry="15" fill="#8b7355" transform="rotate(216 100 100)"/>
+    <ellipse cx="125" cy="75" rx="80" ry="15" fill="#8b7355" transform="rotate(288 100 100)"/>
+  </g>
+  
+  <!-- Cabinet illustration -->
+  <g transform="translate(150,350)">
+    <rect x="0" y="0" width="120" height="80" fill="#c4b299" stroke="#8b7355" stroke-width="3"/>
+    <rect x="10" y="10" width="45" height="60" fill="#b8a082"/>
+    <rect x="65" y="10" width="45" height="60" fill="#b8a082"/>
+    <circle cx="25" cy="40" r="3" fill="#6b5635"/>
+    <circle cx="95" cy="40" r="3" fill="#6b5635"/>
+  </g>
+  
+  <!-- TV mount illustration -->
+  <g transform="translate(450,320)">
+    <rect x="0" y="0" width="200" height="120" fill="#6b5635" rx="10"/>
+    <rect x="15" y="15" width="170" height="90" fill="#2d2d2d"/>
+    <rect x="85" y="105" width="30" height="15" fill="#8b7355"/>
+    <rect x="80" y="120" width="40" height="5" fill="#8b7355"/>
+  </g>
+  
+  <!-- Tools -->
+  <g transform="translate(100,200)">
+    <rect x="0" y="0" width="8" height="60" fill="#8b7355"/>
+    <rect x="15" y="10" width="8" height="50" fill="#8b7355"/>
+    <circle cx="4" cy="65" r="8" fill="#6b5635"/>
+    <circle cx="19" cy="65" r="8" fill="#6b5635"/>
+  </g>
+  
+  <text x="400" y="520" text-anchor="middle" fill="#8b7355" font-family="Arial" font-size="32" font-weight="bold">INSTALLATION</text>
+  <text x="400" y="560" text-anchor="middle" fill="#8b7355" font-family="Arial" font-size="24">& SPECIALIZED SERVICES</text>
+</svg>

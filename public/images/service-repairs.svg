@@ -1,0 +1,31 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#d4c5b0"/>
+  
+  <!-- Background pattern -->
+  <rect x="0" y="0" width="800" height="200" fill="#c4b299"/>
+  <rect x="0" y="400" width="800" height="200" fill="#c4b299"/>
+  
+  <!-- Tools illustration -->
+  <g transform="translate(250,150)">
+    <!-- Hammer -->
+    <rect x="50" y="180" width="20" height="150" fill="#8b7355" rx="10"/>
+    <rect x="30" y="160" width="60" height="40" fill="#6b5635" rx="8"/>
+    
+    <!-- Wrench -->
+    <rect x="150" y="200" width="15" height="120" fill="#8b7355" rx="7"/>
+    <circle cx="157" cy="190" r="25" fill="#6b5635"/>
+    <circle cx="157" cy="190" r="15" fill="#d4c5b0"/>
+    
+    <!-- Screwdriver -->
+    <rect x="220" y="170" width="12" height="140" fill="#8b7355" rx="6"/>
+    <rect x="218" y="160" width="16" height="20" fill="#6b5635" rx="8"/>
+    
+    <!-- Level -->
+    <rect x="280" y="220" width="120" height="25" fill="#6b5635" rx="12"/>
+    <circle cx="340" cy="232" r="8" fill="#22c55e"/>
+  </g>
+  
+  <!-- Title text -->
+  <text x="400" y="480" text-anchor="middle" fill="#8b7355" font-family="Arial" font-size="32" font-weight="bold">GENERAL REPAIRS</text>
+  <text x="400" y="520" text-anchor="middle" fill="#8b7355" font-family="Arial" font-size="24">& MAINTENANCE</text>
+</svg>

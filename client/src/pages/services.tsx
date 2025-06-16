@@ -54,7 +54,7 @@ export default function ServicesPage() {
             </div>
             <div>
               <img
-                src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
+                src="/images/service-repairs.svg"
                 alt="General home repairs"
                 className="rounded-xl shadow-lg w-full h-auto"
               />
@@ -102,7 +102,7 @@ export default function ServicesPage() {
             </div>
             <div className="lg:order-1">
               <img
-                src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
+                src="/images/service-painting.svg"
                 alt="Professional painting and flooring"
                 className="rounded-xl shadow-lg w-full h-auto"
               />
@@ -150,7 +150,7 @@ export default function ServicesPage() {
             </div>
             <div>
               <img
-                src="https://images.unsplash.com/photo-1504148455328-c376907d081c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600"
+                src="/images/service-installation.svg"
                 alt="Professional installation services"
                 className="rounded-xl shadow-lg w-full h-auto"
               />
