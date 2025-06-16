@@ -31,16 +31,7 @@ function App() {
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
-        <div 
-          className="min-h-screen flex flex-col"
-          style={{
-            backgroundImage: 'linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.2)), url(/images/background.png)',
-            backgroundSize: 'cover',
-            backgroundPosition: 'center',
-            backgroundRepeat: 'no-repeat',
-            backgroundAttachment: 'fixed'
-          }}
-        >
+        <div className="min-h-screen flex flex-col bg-stone-entrance">
           <Navigation />
           <main className="flex-1">
             <Router />

@@ -149,6 +149,53 @@ export class MemStorage implements IStorage {
     });
   }
 
+  private seedTestimonials() {
+    const testimonialData: InsertTestimonial[] = [
+      {
+        clientName: "Sarah Johnson",
+        clientLocation: "Minneapolis, MN",
+        testimonialText: "Mosaic Services transformed our outdated kitchen cabinets into something beautiful. The attention to detail was incredible and they finished ahead of schedule. Highly recommend!",
+        rating: 5,
+        projectType: "Kitchen Cabinet Refinishing",
+        isActive: true
+      },
+      {
+        clientName: "Mike Rodriguez",
+        clientLocation: "St. Paul, MN",
+        testimonialText: "Professional, reliable, and affordable. They fixed our bathroom fixtures and the quality of work exceeded our expectations. Will definitely call them again.",
+        rating: 5,
+        projectType: "Bathroom Fixture Installation",
+        isActive: true
+      },
+      {
+        clientName: "Jennifer Chen",
+        clientLocation: "Bloomington, MN",
+        testimonialText: "Fast response time and excellent craftsmanship. They repaired our drywall damage and you can't even tell there was ever an issue. Great value for the price.",
+        rating: 5,
+        projectType: "Drywall Repair",
+        isActive: true
+      },
+      {
+        clientName: "Robert Thompson",
+        clientLocation: "Eden Prairie, MN",
+        testimonialText: "I've used several handyman services over the years, but Mosaic Services is by far the best. They're honest, skilled, and take pride in their work.",
+        rating: 5,
+        projectType: "General Repairs",
+        isActive: true
+      }
+    ];
+
+    testimonialData.forEach(testimonial => {
+      const id = this.currentTestimonialId++;
+      const newTestimonial: Testimonial = {
+        ...testimonial,
+        id,
+        createdAt: new Date()
+      };
+      this.testimonials.set(id, newTestimonial);
+    });
+  }
+
   async getUser(id: number): Promise<User | undefined> {
     return this.users.get(id);
   }
@@ -207,6 +254,23 @@ export class MemStorage implements IStorage {
     };
     this.galleryProjects.set(id, galleryProject);
     return galleryProject;
+  }
+
+  async getTestimonials(): Promise<Testimonial[]> {
+    return Array.from(this.testimonials.values())
+      .filter(t => t.isActive)
+      .sort((a, b) => b.createdAt.getTime() - a.createdAt.getTime());
+  }
+
+  async createTestimonial(testimonial: InsertTestimonial): Promise<Testimonial> {
+    const id = this.currentTestimonialId++;
+    const newTestimonial: Testimonial = {
+      ...testimonial,
+      id,
+      createdAt: new Date()
+    };
+    this.testimonials.set(id, newTestimonial);
+    return newTestimonial;
   }
 }
 

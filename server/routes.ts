@@ -4,7 +4,7 @@ import multer from "multer";
 import path from "path";
 import fs from "fs";
 import { storage } from "./storage";
-import { insertContactSubmissionSchema, insertGalleryProjectSchema } from "@shared/schema";
+import { insertContactSubmissionSchema, insertGalleryProjectSchema, insertTestimonialSchema } from "@shared/schema";
 import { z } from "zod";
 
 // Configure multer for file uploads
