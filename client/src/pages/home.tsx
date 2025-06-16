@@ -40,7 +40,7 @@ export default function HomePage() {
             </div>
             
             {/* Right Content - Key Features */}
-            <div className="bg-gray-50 p-8 rounded-lg">
+            <div className="bg-stone-100 p-8 rounded-lg">
               <h3 className="text-2xl font-bold text-gray-900 mb-6">Why Choose Mosaic Services?</h3>
               <div className="space-y-4">
                 <div className="flex items-start">
@@ -79,7 +79,7 @@ export default function HomePage() {
 
       {/* Services Section */}
       <section className="relative py-16">
-        <div className="absolute inset-0 bg-gray-50/95 backdrop-blur-sm"></div>
+        <div className="absolute inset-0 bg-stone-200/20"></div>
         <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">Our Handyman Services</h2>
@@ -91,10 +91,10 @@ export default function HomePage() {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {/* General Repairs */}
-            <Card className="bg-white border border-gray-200 hover:shadow-lg transition-shadow duration-300">
+            <Card className="bg-stone-50 border border-stone-200 hover:shadow-lg transition-shadow duration-300">
               <CardContent className="p-6">
-                <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
-                  <Home className="text-blue-600 h-6 w-6" />
+                <div className="w-12 h-12 bg-stone-200 rounded-lg flex items-center justify-center mb-4">
+                  <Home className="text-stone-700 h-6 w-6" />
                 </div>
                 <h3 className="text-xl font-bold text-gray-900 mb-3">General Repairs</h3>
                 <p className="text-gray-600 mb-4 text-sm leading-relaxed">
@@ -112,10 +112,10 @@ export default function HomePage() {
             </Card>
 
             {/* Painting & Flooring */}
-            <Card className="bg-white border border-gray-200 hover:shadow-lg transition-shadow duration-300">
+            <Card className="bg-stone-50 border border-stone-200 hover:shadow-lg transition-shadow duration-300">
               <CardContent className="p-6">
-                <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
-                  <Utensils className="text-blue-600 h-6 w-6" />
+                <div className="w-12 h-12 bg-stone-200 rounded-lg flex items-center justify-center mb-4">
+                  <Utensils className="text-stone-700 h-6 w-6" />
                 </div>
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Painting & Flooring</h3>
                 <p className="text-gray-600 mb-4 text-sm leading-relaxed">
@@ -133,10 +133,10 @@ export default function HomePage() {
             </Card>
 
             {/* Installation & Remodeling */}
-            <Card className="bg-white border border-gray-200 hover:shadow-lg transition-shadow duration-300">
+            <Card className="bg-stone-50 border border-stone-200 hover:shadow-lg transition-shadow duration-300">
               <CardContent className="p-6">
-                <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
-                  <Bath className="text-blue-600 h-6 w-6" />
+                <div className="w-12 h-12 bg-stone-200 rounded-lg flex items-center justify-center mb-4">
+                  <Bath className="text-stone-700 h-6 w-6" />
                 </div>
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Installation & Remodeling</h3>
                 <p className="text-gray-600 mb-4 text-sm leading-relaxed">
@@ -169,10 +169,10 @@ export default function HomePage() {
               with professional service and quality workmanship.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button asChild size="lg" className="bg-white text-blue-600 hover:bg-gray-100 text-lg px-8 py-4 rounded-md">
+              <Button asChild size="lg" className="bg-stone-100 text-stone-800 hover:bg-stone-200 text-lg px-8 py-4 rounded-md">
                 <Link href="/contact">Get Free Estimate</Link>
               </Button>
-              <Button asChild variant="outline" size="lg" className="border-2 border-white text-white hover:bg-white hover:text-blue-600 text-lg px-8 py-4 rounded-md">
+              <Button asChild variant="outline" size="lg" className="border-2 border-stone-100 text-white hover:bg-stone-100 hover:text-stone-800 text-lg px-8 py-4 rounded-md">
                 <Link href="/gallery">View Our Portfolio</Link>
               </Button>
             </div>
