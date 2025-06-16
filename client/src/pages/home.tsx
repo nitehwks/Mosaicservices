@@ -10,7 +10,7 @@ export default function HomePage() {
     <>
       {/* Hero Section */}
       <section className="relative py-16 lg:py-24">
-        <div className="absolute inset-0 bg-white/95 backdrop-blur-sm"></div>
+        <div className="absolute inset-0 bg-white/20 backdrop-blur-sm"></div>
         <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             {/* Left Content */}
