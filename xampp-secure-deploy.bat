@@ -435,6 +435,23 @@ echo     INDEX idx_featured ^(featured^),
 echo     INDEX idx_created_at ^(created_at^)
 echo ^) ENGINE=InnoDB;
 echo.
+echo -- Client testimonials table
+echo CREATE TABLE IF NOT EXISTS testimonials ^(
+echo     id INT AUTO_INCREMENT PRIMARY KEY,
+echo     client_name VARCHAR^(100^) NOT NULL,
+echo     client_location VARCHAR^(100^),
+echo     testimonial_text TEXT NOT NULL,
+echo     rating INT NOT NULL CHECK ^(rating BETWEEN 1 AND 5^),
+echo     project_type VARCHAR^(100^),
+echo     is_active BOOLEAN DEFAULT TRUE,
+echo     source ENUM^('manual', 'google', 'facebook'^) DEFAULT 'manual',
+echo     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+echo     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+echo     INDEX idx_active ^(is_active^),
+echo     INDEX idx_rating ^(rating^),
+echo     INDEX idx_source ^(source^)
+echo ^) ENGINE=InnoDB;
+echo.
 echo -- Insert secure admin user ^(password: mosaic2024admin^)
 echo INSERT INTO users ^(username, password_hash^) VALUES 
 echo ^('admin', '$2y$12$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi'^) 

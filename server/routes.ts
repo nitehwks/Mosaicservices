@@ -5,6 +5,7 @@ import path from "path";
 import fs from "fs";
 import { storage } from "./storage";
 import { insertContactSubmissionSchema, insertGalleryProjectSchema, insertTestimonialSchema } from "@shared/schema";
+import { googleReviewsService } from "./googleReviews";
 import { z } from "zod";
 
 // Configure multer for file uploads
@@ -213,6 +214,33 @@ export async function registerRoutes(app: Express): Promise<Server> {
     }
   });
 
+  // Sync Google Reviews endpoint
+  app.post("/api/admin/sync-reviews", async (req, res) => {
+    try {
+      await googleReviewsService.syncReviewsToDatabase();
+      res.json({ 
+        success: true, 
+        message: "Google reviews synced successfully" 
+      });
+    } catch (error) {
+      res.status(500).json({ 
+        success: false, 
+        message: "Failed to sync Google reviews" 
+      });
+    }
+  });
+
   const httpServer = createServer(app);
+  
+  // Set up periodic Google Reviews sync (every 24 hours)
+  setInterval(async () => {
+    try {
+      await googleReviewsService.syncReviewsToDatabase();
+      console.log('Automatic Google reviews sync completed');
+    } catch (error) {
+      console.error('Automatic Google reviews sync failed:', error);
+    }
+  }, 24 * 60 * 60 * 1000); // 24 hours
+
   return httpServer;
 }
