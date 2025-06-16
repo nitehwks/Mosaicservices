@@ -9,6 +9,7 @@ import Home from "@/pages/home";
 import Services from "@/pages/services";
 import Gallery from "@/pages/gallery";
 import Contact from "@/pages/contact";
+import Testimonial from "@/pages/testimonial";
 import Admin from "@/pages/admin";
 import NotFound from "@/pages/not-found";
 

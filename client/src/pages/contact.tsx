@@ -11,7 +11,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { useToast } from "@/hooks/use-toast";
 import { apiRequest } from "@/lib/queryClient";
-import { insertContactSubmissionSchema } from "@shared/schema";
+import { insertContactSubmissionSchema, insertTestimonialSchema } from "@shared/schema";
 import { Phone, Mail, MapPin, Clock, CheckCircle, AlertTriangle } from "lucide-react";
 
 const formSchema = insertContactSubmissionSchema.extend({
@@ -23,8 +23,19 @@ const formSchema = insertContactSubmissionSchema.extend({
 
 type FormData = z.infer<typeof formSchema>;
 
+const testimonialSchema = insertTestimonialSchema.extend({
+  clientName: z.string().min(1, "Name is required"),
+  clientLocation: z.string().min(1, "Location is required"),
+  testimonialText: z.string().min(10, "Please provide a detailed testimonial"),
+  rating: z.number().min(1).max(5),
+  projectType: z.string().min(1, "Project type is required"),
+});
+
+type TestimonialData = z.infer<typeof testimonialSchema>;
+
 export default function ContactPage() {
   const { toast } = useToast();
+  const [activeTab, setActiveTab] = useState<"contact" | "testimonial">("contact");
 
   const form = useForm<FormData>({
     resolver: zodResolver(formSchema),
@@ -36,6 +47,18 @@ export default function ContactPage() {
       service: "",
       budget: "",
       message: "",
+    },
+  });
+
+  const testimonialForm = useForm<TestimonialData>({
+    resolver: zodResolver(testimonialSchema),
+    defaultValues: {
+      clientName: "",
+      clientLocation: "",
+      testimonialText: "",
+      rating: 5,
+      projectType: "",
+      isActive: true,
     },
   });
 
