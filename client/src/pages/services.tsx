@@ -5,7 +5,7 @@ import { Check, Wrench, Paintbrush, Hammer, Settings } from "lucide-react";
 export default function ServicesPage() {
   return (
     <section className="relative py-20">
-      <div className="absolute inset-0 bg-white/95 backdrop-blur-sm"></div>
+      <div className="absolute inset-0" style={{backgroundColor: 'hsl(40, 25%, 92%, 0.85)'}}></div>
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h1 className="text-4xl md:text-5xl font-bold text-dark-slate mb-4">Our Handyman Services</h1>

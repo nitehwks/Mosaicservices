@@ -10,7 +10,7 @@ export default function HomePage() {
     <>
       {/* Hero Section */}
       <section className="relative py-16 lg:py-24">
-        <div className="absolute inset-0 bg-white/30"></div>
+        <div className="absolute inset-0" style={{backgroundColor: 'hsl(40, 25%, 92%, 0.8)'}}></div>
         <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 z-10">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             {/* Left Content */}
@@ -158,7 +158,7 @@ export default function HomePage() {
 
       {/* Contact CTA Section */}
       <section className="relative py-16">
-        <div className="absolute inset-0 bg-blue-600/60"></div>
+        <div className="absolute inset-0" style={{backgroundColor: 'hsl(30, 30%, 35%, 0.85)'}}></div>
         <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h2 className="text-3xl lg:text-4xl font-bold text-white mb-4">
@@ -182,7 +182,7 @@ export default function HomePage() {
 
       {/* Service Areas */}
       <section className="relative py-12">
-        <div className="absolute inset-0 bg-white/40"></div>
+        <div className="absolute inset-0" style={{backgroundColor: 'hsl(38, 20%, 85%, 0.7)'}}></div>
         <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h3 className="text-2xl font-bold text-gray-900 mb-4">Serving the Twin Cities Metro Area</h3>

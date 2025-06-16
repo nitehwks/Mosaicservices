@@ -22,31 +22,33 @@ body {
 }
 
 :root {
-  --background: hsl(0, 0%, 100%);
-  --foreground: hsl(30, 41%, 12%);
-  --muted: hsl(248, 10%, 96%);
-  --muted-foreground: hsl(210, 13%, 45%);
-  --popover: hsl(0, 0%, 100%);
-  --popover-foreground: hsl(30, 41%, 12%);
-  --card: hsl(0, 0%, 100%);
-  --card-foreground: hsl(30, 41%, 12%);
-  --border: hsl(210, 16%, 82%);
-  --input: hsl(210, 16%, 82%);
-  --primary: hsl(207, 90%, 54%);
-  --primary-foreground: hsl(211, 100%, 99%);
-  --secondary: hsl(248, 10%, 96%);
-  --secondary-foreground: hsl(24, 10%, 10%);
-  --accent: hsl(45, 95%, 48%);
-  --accent-foreground: hsl(210, 20%, 98%);
+  /* Stone entrance colors - warm beiges and browns */
+  --background: hsl(35, 25%, 88%);
+  --foreground: hsl(25, 15%, 15%);
+  --muted: hsl(38, 20%, 85%);
+  --muted-foreground: hsl(30, 15%, 45%);
+  --popover: hsl(40, 25%, 92%);
+  --popover-foreground: hsl(25, 15%, 15%);
+  --card: hsl(40, 25%, 92%);
+  --card-foreground: hsl(25, 15%, 15%);
+  --border: hsl(35, 15%, 75%);
+  --input: hsl(40, 20%, 85%);
+  --primary: hsl(30, 30%, 35%);
+  --primary-foreground: hsl(45, 30%, 95%);
+  --secondary: hsl(38, 20%, 78%);
+  --secondary-foreground: hsl(25, 15%, 15%);
+  --accent: hsl(45, 40%, 65%);
+  --accent-foreground: hsl(25, 15%, 15%);
   --destructive: hsl(0, 84%, 60%);
-  --destructive-foreground: hsl(60, 9%, 98%);
-  --ring: hsl(207, 90%, 54%);
+  --destructive-foreground: hsl(45, 30%, 95%);
+  --ring: hsl(30, 30%, 35%);
   --radius: 0.5rem;
   
-  /* Custom colors matching design */
-  --neutral: hsl(248, 24%, 97%);
-  --dark-slate: hsl(210, 24%, 16%);
-  --secondary-text: hsl(215, 16%, 47%);
+  /* Custom stone colors */
+  --stone-light: hsl(40, 25%, 92%);
+  --stone-medium: hsl(35, 20%, 75%);
+  --stone-dark: hsl(30, 25%, 35%);
+  --warm-light: hsl(45, 35%, 85%);
 }
 
 .dark {
