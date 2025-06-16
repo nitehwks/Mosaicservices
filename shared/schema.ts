@@ -31,6 +31,17 @@ export const galleryProjects = pgTable("gallery_projects", {
   createdAt: timestamp("created_at").defaultNow().notNull(),
 });
 
+export const testimonials = pgTable("testimonials", {
+  id: serial("id").primaryKey(),
+  clientName: text("client_name").notNull(),
+  clientLocation: text("client_location"),
+  testimonialText: text("testimonial_text").notNull(),
+  rating: integer("rating").notNull(), // 1-5 star rating
+  projectType: text("project_type"),
+  isActive: boolean("is_active").default(true),
+  createdAt: timestamp("created_at").defaultNow().notNull(),
+});
+
 export const insertUserSchema = createInsertSchema(users).pick({
   username: true,
   password: true,
@@ -46,9 +57,16 @@ export const insertGalleryProjectSchema = createInsertSchema(galleryProjects).om
   createdAt: true,
 });
 
+export const insertTestimonialSchema = createInsertSchema(testimonials).omit({
+  id: true,
+  createdAt: true,
+});
+
 export type InsertUser = z.infer<typeof insertUserSchema>;
 export type User = typeof users.$inferSelect;
 export type ContactSubmission = typeof contactSubmissions.$inferSelect;
 export type InsertContactSubmission = z.infer<typeof insertContactSubmissionSchema>;
 export type GalleryProject = typeof galleryProjects.$inferSelect;
 export type InsertGalleryProject = z.infer<typeof insertGalleryProjectSchema>;
+export type Testimonial = typeof testimonials.$inferSelect;
+export type InsertTestimonial = z.infer<typeof insertTestimonialSchema>;

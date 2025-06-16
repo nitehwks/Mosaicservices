@@ -2,12 +2,15 @@ import {
   users, 
   contactSubmissions,
   galleryProjects,
+  testimonials,
   type User, 
   type InsertUser,
   type ContactSubmission,
   type InsertContactSubmission,
   type GalleryProject,
-  type InsertGalleryProject
+  type InsertGalleryProject,
+  type Testimonial,
+  type InsertTestimonial
 } from "@shared/schema";
 import { db } from "./db";
 import { eq } from "drizzle-orm";
@@ -23,6 +26,9 @@ export interface IStorage {
   getGalleryProjects(): Promise<GalleryProject[]>;
   getGalleryProjectsByCategory(category: string): Promise<GalleryProject[]>;
   createGalleryProject(project: InsertGalleryProject): Promise<GalleryProject>;
+  
+  getTestimonials(): Promise<Testimonial[]>;
+  createTestimonial(testimonial: InsertTestimonial): Promise<Testimonial>;
 }
 
 export class DatabaseStorage implements IStorage {
@@ -81,26 +87,43 @@ export class DatabaseStorage implements IStorage {
       .returning();
     return galleryProject;
   }
+
+  async getTestimonials(): Promise<Testimonial[]> {
+    return await db.select().from(testimonials).where(eq(testimonials.isActive, true)).orderBy(testimonials.createdAt);
+  }
+
+  async createTestimonial(testimonial: InsertTestimonial): Promise<Testimonial> {
+    const [newTestimonial] = await db
+      .insert(testimonials)
+      .values(testimonial)
+      .returning();
+    return newTestimonial;
+  }
 }
 
 export class MemStorage implements IStorage {
   private users: Map<number, User>;
   private contactSubmissions: Map<number, ContactSubmission>;
   private galleryProjects: Map<number, GalleryProject>;
+  private testimonials: Map<number, Testimonial>;
   private currentUserId: number;
   private currentContactId: number;
   private currentGalleryId: number;
+  private currentTestimonialId: number;
 
   constructor() {
     this.users = new Map();
     this.contactSubmissions = new Map();
     this.galleryProjects = new Map();
+    this.testimonials = new Map();
     this.currentUserId = 1;
     this.currentContactId = 1;
     this.currentGalleryId = 1;
+    this.currentTestimonialId = 1;
     
     // Seed some initial gallery projects
     this.seedGalleryProjects();
+    this.seedTestimonials();
   }
 
   private seedGalleryProjects() {
