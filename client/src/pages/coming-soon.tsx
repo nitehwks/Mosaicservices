@@ -1,6 +1,5 @@
-import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { Phone, Mail, Star } from "lucide-react";
+import { Phone, Mail } from "lucide-react";
 import logoImage from "@assets/a0a7a0d0-5f4b-4638-9b96-7a463277ab4e_1749290608963.jpeg";
 
 export default function ComingSoonPage() {
@@ -40,7 +39,7 @@ export default function ComingSoonPage() {
           </Button>
         </div>
         
-        <div className="bg-gradient-to-br from-blue-500/20 to-purple-500/20 backdrop-blur-sm p-6 rounded-lg border border-white/20 mb-8">
+        <div className="bg-gradient-to-br from-blue-500/20 to-purple-500/20 backdrop-blur-sm p-6 rounded-lg border border-white/20">
           <h2 className="text-2xl font-bold text-pink-200 mb-4">
             Professional Handyman Services
           </h2>
@@ -48,13 +47,6 @@ export default function ComingSoonPage() {
             Serving Minneapolis, St. Paul, and surrounding areas with reliable, quality craftsmanship.
           </p>
         </div>
-        
-        <Link href="/preview">
-          <Button className="bg-purple-500/80 text-white hover:bg-purple-600/80 px-6 py-2 rounded-lg font-medium">
-            <Star className="mr-2 h-4 w-4" />
-            Preview Website
-          </Button>
-        </Link>
       </div>
     </div>
   );
