@@ -50,6 +50,9 @@ export async function registerRoutes(app: Express): Promise<Server> {
   // Serve uploaded files statically
   app.use('/uploads', express.static(uploadsDir));
   app.use('/attached_assets', express.static(path.join(process.cwd(), 'attached_assets')));
+  
+  // Redirect root domain to coming soon (handled by client-side routing)
+  // The Vite dev server will handle serving the React app
   // Contact form submission
   app.post("/api/contact", async (req, res) => {
     try {

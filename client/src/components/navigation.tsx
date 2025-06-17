@@ -9,11 +9,11 @@ export default function Navigation() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const navigation = [
-    { name: "Home", href: "/" },
-    { name: "Services", href: "/services" },
-    { name: "Gallery", href: "/gallery" },
-    { name: "Contact", href: "/contact" },
-    { name: "Reviews", href: "/testimonial" },
+    { name: "Home", href: "/preview" },
+    { name: "Services", href: "/preview/services" },
+    { name: "Gallery", href: "/preview/gallery" },
+    { name: "Contact", href: "/preview/contact" },
+    { name: "Reviews", href: "/preview/testimonial" },
   ];
 
   const isActive = (href: string) => {
@@ -26,7 +26,7 @@ export default function Navigation() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           <div className="flex items-center">
-            <Link href="/" className="flex-shrink-0">
+            <Link href="/preview" className="flex-shrink-0">
               <h1 className="text-2xl font-bold text-white">
                 Mosaic Services <span className="text-yellow-200">LLC</span>
               </h1>

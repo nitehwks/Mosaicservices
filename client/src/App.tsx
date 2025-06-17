@@ -6,6 +6,8 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import Navigation from "@/components/navigation";
 import Footer from "@/components/footer";
 import Home from "@/pages/home";
+import ComingSoon from "@/pages/coming-soon";
+import PreviewHome from "@/pages/preview-home";
 import Services from "@/pages/services";
 import Gallery from "@/pages/gallery";
 import Contact from "@/pages/contact";
@@ -16,11 +18,13 @@ import NotFound from "@/pages/not-found";
 function Router() {
   return (
     <Switch>
-      <Route path="/" component={Home} />
-      <Route path="/services" component={Services} />
-      <Route path="/gallery" component={Gallery} />
-      <Route path="/contact" component={Contact} />
-      <Route path="/testimonial" component={Testimonial} />
+      <Route path="/" component={ComingSoon} />
+      <Route path="/preview" component={PreviewHome} />
+      <Route path="/preview/services" component={Services} />
+      <Route path="/preview/gallery" component={Gallery} />
+      <Route path="/preview/contact" component={Contact} />
+      <Route path="/preview/testimonial" component={Testimonial} />
+      <Route path="/preview/admin" component={Admin} />
       <Route path="/admin" component={Admin} />
       <Route component={NotFound} />
     </Switch>
