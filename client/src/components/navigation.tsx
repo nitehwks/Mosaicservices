@@ -39,7 +39,7 @@ export default function Navigation() {
                 <h1 className="text-xl font-bold text-gray-900">
                   Mosaic Services
                 </h1>
-                <p className="text-sm text-gray-600">Professional Handyman</p>
+                <p className="text-sm text-gray-700">Professional Handyman</p>
               </div>
             </Link>
           </div>
@@ -54,7 +54,7 @@ export default function Navigation() {
                   className={`px-3 py-2 text-sm font-medium transition-colors ${
                     isActive(item.href)
                       ? "text-blue-700 border-b-2 border-blue-700"
-                      : "text-gray-700 hover:text-blue-700"
+                      : "text-gray-800 hover:text-blue-700"
                   }`}
                 >
                   {item.name}
@@ -74,7 +74,7 @@ export default function Navigation() {
             <Sheet open={mobileMenuOpen} onOpenChange={setMobileMenuOpen}>
               <SheetTrigger asChild>
                 <Button variant="ghost" size="icon">
-                  <Menu className="h-6 w-6 text-gray-700" />
+                  <Menu className="h-6 w-6 text-gray-800" />
                 </Button>
               </SheetTrigger>
               <SheetContent side="right" className="w-[300px] sm:w-[400px]">
@@ -86,7 +86,7 @@ export default function Navigation() {
                       className={`block px-3 py-2 font-medium text-lg ${
                         isActive(item.href)
                           ? "text-blue-700"
-                          : "text-gray-700 hover:text-blue-700"
+                          : "text-gray-800 hover:text-blue-700"
                       }`}
                       onClick={() => setMobileMenuOpen(false)}
                     >

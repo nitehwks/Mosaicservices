@@ -138,7 +138,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Why Choose Mosaic Services LLC?</h2>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+            <p className="text-lg text-gray-700 max-w-2xl mx-auto">
               We're committed to providing exceptional home improvement services with professional results every time.
             </p>
           </div>
@@ -149,7 +149,7 @@ export default function HomePage() {
                 <Shield className="h-8 w-8 text-white" />
               </div>
               <h3 className="text-lg font-semibold text-gray-900 mb-3">Licensed & Insured</h3>
-              <p className="text-gray-600 text-sm">Fully licensed and insured for your complete peace of mind and protection.</p>
+              <p className="text-gray-700 text-sm">Fully licensed and insured for your complete peace of mind and protection.</p>
             </div>
 
             <div className="text-center bg-white rounded-xl p-6 shadow-sm border border-gray-200">
@@ -157,7 +157,7 @@ export default function HomePage() {
                 <Clock className="h-8 w-8 text-white" />
               </div>
               <h3 className="text-lg font-semibold text-gray-900 mb-3">15+ Years Experience</h3>
-              <p className="text-gray-600 text-sm">Over a decade of professional experience in home improvement and repairs.</p>
+              <p className="text-gray-700 text-sm">Over a decade of professional experience in home improvement and repairs.</p>
             </div>
 
             <div className="text-center bg-white rounded-xl p-6 shadow-sm border border-gray-200">
@@ -165,7 +165,7 @@ export default function HomePage() {
                 <Award className="h-8 w-8 text-white" />
               </div>
               <h3 className="text-lg font-semibold text-gray-900 mb-3">Quality Guaranteed</h3>
-              <p className="text-gray-600 text-sm">100% satisfaction guarantee on all work - we stand behind our craftsmanship.</p>
+              <p className="text-gray-700 text-sm">100% satisfaction guarantee on all work - we stand behind our craftsmanship.</p>
             </div>
 
             <div className="text-center bg-white rounded-xl p-6 shadow-sm border border-gray-200">
@@ -173,7 +173,7 @@ export default function HomePage() {
                 <Users className="h-8 w-8 text-white" />
               </div>
               <h3 className="text-lg font-semibold text-gray-900 mb-3">Local & Trusted</h3>
-              <p className="text-gray-600 text-sm">Family-owned business proudly serving the Twin Cities metropolitan area.</p>
+              <p className="text-gray-700 text-sm">Family-owned business proudly serving the Twin Cities metropolitan area.</p>
             </div>
           </div>
         </div>
