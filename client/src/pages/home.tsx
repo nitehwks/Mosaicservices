@@ -185,34 +185,16 @@ export default function HomePage() {
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold mb-4 text-white">Service Areas</h2>
             <p className="text-lg max-w-2xl mx-auto text-white">
-              Providing reliable home improvement services throughout Minneapolis, St. Paul, and surrounding communities.
+              Providing reliable home improvement services throughout the Twin Cities metro area and surrounding communities.
             </p>
           </div>
           
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
-            <div className="bg-white/10 backdrop-blur-sm p-4 rounded-lg border border-white/20">
-              <span className="font-medium text-white">Minneapolis</span>
+          <div className="flex justify-center gap-8">
+            <div className="bg-white/10 backdrop-blur-sm p-6 rounded-lg border border-white/20 text-center">
+              <span className="font-medium text-white text-lg">Twin Cities Metro Area</span>
             </div>
-            <div className="bg-white/10 backdrop-blur-sm p-4 rounded-lg border border-white/20">
-              <span className="font-medium text-white">St. Paul</span>
-            </div>
-            <div className="bg-white/10 backdrop-blur-sm p-4 rounded-lg border border-white/20">
-              <span className="font-medium text-white">Bloomington</span>
-            </div>
-            <div className="bg-white/10 backdrop-blur-sm p-4 rounded-lg border border-white/20">
-              <span className="font-medium text-white">Plymouth</span>
-            </div>
-            <div className="bg-white/10 backdrop-blur-sm p-4 rounded-lg border border-white/20">
-              <span className="font-medium text-white">Minnetonka</span>
-            </div>
-            <div className="bg-white/10 backdrop-blur-sm p-4 rounded-lg border border-white/20">
-              <span className="font-medium text-white">Edina</span>
-            </div>
-            <div className="bg-white/10 backdrop-blur-sm p-4 rounded-lg border border-white/20">
-              <span className="font-medium text-white">Burnsville</span>
-            </div>
-            <div className="bg-white/10 backdrop-blur-sm p-4 rounded-lg border border-white/20">
-              <span className="font-medium text-white">Eagan</span>
+            <div className="bg-white/10 backdrop-blur-sm p-6 rounded-lg border border-white/20 text-center">
+              <span className="font-medium text-white text-lg">Surrounding Communities</span>
             </div>
           </div>
         </div>
