@@ -156,8 +156,8 @@ export default function HomePage() {
               <div className="w-16 h-16 bg-orange-500 rounded-full flex items-center justify-center mx-auto mb-4">
                 <Clock className="h-8 w-8 text-white" />
               </div>
-              <h3 className="text-lg font-semibold text-gray-900 mb-3">15+ Years Experience</h3>
-              <p className="text-gray-700 text-sm">Over a decade of professional experience in home improvement and repairs.</p>
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">10+ Years Experience</h3>
+              <p className="text-gray-700 text-sm">A decade of professional experience in home improvement and repairs.</p>
             </div>
 
             <div className="text-center bg-white rounded-xl p-6 shadow-sm border border-gray-200">
