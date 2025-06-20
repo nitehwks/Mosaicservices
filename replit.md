@@ -1,0 +1,36 @@
+# Mosaic Services LLC - Handyman Website
+
+## Project Overview
+Professional handyman services website for Mosaic Services LLC, serving the Twin Cities metropolitan area. The website showcases general repairs, painting, home improvements, electrical work, plumbing, and carpentry services.
+
+## Recent Changes
+- **Dec 20, 2024**: Redesigned website using House Pro Home Improvement as model
+- **Dec 20, 2024**: Updated navigation to match House Pro categories (Bath, Kitchen, Handyman)
+- **Dec 20, 2024**: Implemented professional blue/orange color scheme
+- **Dec 20, 2024**: Restructured homepage with main service categories layout
+- **Dec 20, 2024**: Added clean, professional styling and removed colorful mosaic theme
+
+## User Preferences
+- Use House Pro Home Improvement website as design model for improved professional appearance
+- Focus on clean, professional layout and navigation
+- Maintain Twin Cities service area focus
+
+## Project Architecture
+- **Frontend**: React with Wouter routing, Tailwind CSS styling, shadcn/ui components
+- **Backend**: Express.js server with TypeScript
+- **Database**: PostgreSQL with Drizzle ORM
+- **Storage**: Database storage for projects, testimonials, contact submissions
+- **Features**: Admin panel, gallery, testimonials, contact forms
+
+## Current Pages
+- Home: Hero section, services overview, why choose us, service areas, testimonials
+- Services: Detailed service descriptions
+- Gallery: Project showcase with before/after images
+- Contact: Contact form and business information
+- Testimonial: Customer review submission form
+- Admin: Project upload and management
+
+## Next Steps
+- Redesign layout based on House Pro Home Improvement model
+- Improve navigation and overall visual design
+- Enhance professional appearance and user experience

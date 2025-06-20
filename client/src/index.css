@@ -2,199 +2,126 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Mosaic-inspired colorful styling */
+/* Professional House Pro inspired styling */
 body {
-  background: linear-gradient(135deg, 
-    hsl(210, 85%, 45%) 0%, 
-    hsl(180, 65%, 45%) 25%, 
-    hsl(35, 85%, 55%) 50%, 
-    hsl(210, 85%, 45%) 75%, 
-    hsl(180, 65%, 45%) 100%);
+  background: hsl(0, 0%, 100%);
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   min-height: 100vh;
 }
 
 html {
-  background: linear-gradient(135deg, 
-    hsl(210, 85%, 45%) 0%, 
-    hsl(180, 65%, 45%) 25%, 
-    hsl(35, 85%, 55%) 50%, 
-    hsl(210, 85%, 45%) 75%, 
-    hsl(180, 65%, 45%) 100%);
+  background: hsl(0, 0%, 100%);
 }
 
 :root {
-  /* Mosaic-inspired color palette */
-  --background: hsl(210, 20%, 98%);
-  --foreground: hsl(210, 15%, 15%);
+  /* Professional color palette */
+  --background: hsl(0, 0%, 100%);
+  --foreground: hsl(222, 15%, 15%);
   --card: hsl(0, 0%, 100%);
-  --card-foreground: hsl(210, 15%, 15%);
+  --card-foreground: hsl(222, 15%, 15%);
   --popover: hsl(0, 0%, 100%);
-  --popover-foreground: hsl(210, 15%, 15%);
-  --primary: hsl(210, 85%, 45%);
+  --popover-foreground: hsl(222, 15%, 15%);
+  --primary: hsl(197, 92%, 30%);
   --primary-foreground: hsl(0, 0%, 100%);
   --secondary: hsl(210, 20%, 95%);
-  --secondary-foreground: hsl(210, 15%, 25%);
+  --secondary-foreground: hsl(222, 15%, 25%);
   --muted: hsl(210, 20%, 96%);
-  --muted-foreground: hsl(210, 10%, 50%);
-  --accent: hsl(35, 45%, 55%);
+  --muted-foreground: hsl(215, 13%, 50%);
+  --accent: hsl(25, 95%, 53%);
   --accent-foreground: hsl(0, 0%, 100%);
   --destructive: hsl(0, 75%, 55%);
   --destructive-foreground: hsl(0, 0%, 100%);
-  --border: hsl(210, 20%, 88%);
-  --input: hsl(210, 20%, 96%);
-  --ring: hsl(210, 85%, 45%);
+  --border: hsl(214, 32%, 91%);
+  --input: hsl(214, 32%, 91%);
+  --ring: hsl(197, 92%, 30%);
   --radius: 0.5rem;
   
-  /* Mosaic tile colors */
-  --mosaic-blue: hsl(210, 85%, 45%);
-  --mosaic-teal: hsl(180, 65%, 45%);
-  --mosaic-amber: hsl(35, 85%, 55%);
-  --mosaic-stone: hsl(25, 15%, 75%);
-  --mosaic-slate: hsl(210, 15%, 25%);
-  --mosaic-cream: hsl(45, 25%, 95%);
+  /* Brand colors */
+  --brand-blue: hsl(197, 92%, 30%);
+  --brand-orange: hsl(25, 95%, 53%);
+  --brand-gray: hsl(215, 13%, 50%);
+  --brand-light: hsl(210, 20%, 96%);
 }
 
-/* Mosaic-inspired component styles */
-.mosaic-card {
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(248, 250, 252, 0.9) 100%);
-  backdrop-filter: blur(10px);
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15), 
-              0 4px 16px rgba(0, 0, 0, 0.1),
-              0 0 0 1px rgba(255, 255, 255, 0.2);
-  border: 1px solid rgba(255, 255, 255, 0.3);
-  border-radius: 1rem;
-  transition: all 0.3s ease;
-}
-
-.mosaic-card:hover {
-  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 
-              0 4px 6px -2px rgba(0, 0, 0, 0.05),
-              0 0 0 1px rgba(59, 130, 246, 0.1);
-  transform: translateY(-2px);
-}
-
-.mosaic-section {
-  position: relative;
-  padding: 4rem 0;
-  background: linear-gradient(135deg, 
-    rgba(59, 130, 246, 0.15) 0%, 
-    rgba(20, 184, 166, 0.15) 25%, 
-    rgba(245, 158, 11, 0.15) 50%, 
-    rgba(99, 102, 241, 0.15) 75%, 
-    rgba(16, 185, 129, 0.15) 100%);
-  backdrop-filter: blur(5px);
-}
-
-.mosaic-hero {
-  position: relative;
+/* Professional component styles */
+.hero-section {
+  background: linear-gradient(135deg, hsl(197, 92%, 30%) 0%, hsl(197, 82%, 25%) 100%);
   padding: 5rem 0;
-  background: linear-gradient(135deg, 
-    rgba(255, 255, 255, 0.2) 0%, 
-    rgba(248, 250, 252, 0.15) 100%),
-    url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
-  backdrop-filter: blur(10px);
+  color: white;
 }
 
-.mosaic-button-primary {
-  background: linear-gradient(135deg, var(--mosaic-blue) 0%, hsl(210, 85%, 35%) 100%);
+.service-card {
+  background: white;
+  border: 1px solid hsl(214, 32%, 91%);
+  border-radius: 0.75rem;
+  padding: 2rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.service-card:hover {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 
+              0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  transform: translateY(-2px);
+  border-color: hsl(197, 92%, 30%);
+}
+
+.section-padding {
+  padding: 4rem 0;
+}
+
+.section-alt {
+  background: hsl(210, 20%, 98%);
+}
+
+.btn-primary {
+  background: hsl(197, 92%, 30%);
   color: white;
-  font-weight: 600;
   padding: 0.75rem 1.5rem;
   border-radius: 0.5rem;
-  transition: all 0.3s ease;
-  box-shadow: 0 4px 6px -1px rgba(59, 130, 246, 0.3);
-  border: none;
-  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
 }
 
-.mosaic-button-primary:hover {
-  box-shadow: 0 6px 12px -2px rgba(59, 130, 246, 0.4);
+.btn-primary:hover {
+  background: hsl(197, 82%, 25%);
   transform: translateY(-1px);
 }
 
-.mosaic-button-secondary {
-  background: linear-gradient(135deg, var(--mosaic-amber) 0%, hsl(35, 85%, 45%) 100%);
+.btn-secondary {
+  background: hsl(25, 95%, 53%);
   color: white;
-  font-weight: 600;
   padding: 0.75rem 1.5rem;
   border-radius: 0.5rem;
-  transition: all 0.3s ease;
-  box-shadow: 0 4px 6px -1px rgba(245, 158, 11, 0.3);
-  border: none;
-  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
 }
 
-.mosaic-button-secondary:hover {
-  box-shadow: 0 6px 12px -2px rgba(245, 158, 11, 0.4);
+.btn-secondary:hover {
+  background: hsl(25, 85%, 48%);
   transform: translateY(-1px);
 }
 
-.mosaic-icon-blue {
-  color: var(--mosaic-blue);
-}
-
-.mosaic-icon-teal {
-  color: var(--mosaic-teal);
-}
-
-.mosaic-icon-amber {
-  color: var(--mosaic-amber);
-}
-
-.mosaic-text-slate {
-  color: var(--mosaic-slate);
-}
-
-.mosaic-bg-cream {
-  background-color: var(--mosaic-cream);
-}
-
-.mosaic-gradient-section {
-  background: linear-gradient(135deg, 
-    var(--mosaic-blue) 0%, 
-    var(--mosaic-teal) 50%, 
-    var(--mosaic-blue) 100%);
-}
-
-/* Navigation enhancement */
-.mosaic-nav {
-  background: linear-gradient(135deg, 
-    rgba(59, 130, 246, 0.9) 0%, 
-    rgba(20, 184, 166, 0.9) 50%, 
-    rgba(245, 158, 11, 0.9) 100%);
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
-}
-
-/* Service cards with vibrant mosaic colors */
-.service-card-1 {
-  background: linear-gradient(135deg, rgba(59, 130, 246, 0.2) 0%, rgba(147, 197, 253, 0.1) 100%);
-}
-
-.service-card-1 .icon-container {
-  background: linear-gradient(135deg, var(--mosaic-blue) 0%, #60a5fa 100%);
-}
-
-.service-card-1 .icon-container svg {
+/* Feature highlight sections */
+.feature-section {
+  background: linear-gradient(135deg, hsl(197, 92%, 30%) 0%, hsl(197, 82%, 25%) 100%);
   color: white;
+  padding: 4rem 0;
 }
 
-.service-card-2 {
-  background: linear-gradient(135deg, rgba(20, 184, 166, 0.2) 0%, rgba(153, 246, 228, 0.1) 100%);
-}
-
-.service-card-2 .icon-container {
-  background: linear-gradient(135deg, var(--mosaic-teal) 0%, #5eead4 100%);
-}
-
-.service-card-2 .icon-container svg {
+.cta-section {
+  background: hsl(25, 95%, 53%);
   color: white;
-}
-
-.service-card-3 {
-  background: linear-gradient(135deg, rgba(245, 158, 11, 0.2) 0%, rgba(251, 191, 36, 0.1) 100%);
+  padding: 3rem 0;
+  text-align: center;
 }
 
 .service-card-3 .icon-container {
