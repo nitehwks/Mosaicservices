@@ -57,11 +57,11 @@ export default function HomePage() {
       </section>
 
       {/* Main Service Categories - House Pro Style */}
-      <section className="section-padding">
+      <section className="section-padding bg-gray-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Our Specialties</h2>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Our Specialties</h2>
+            <p className="text-lg text-white max-w-2xl mx-auto opacity-90">
               Professional bathroom, kitchen remodeling & handyman services throughout the Twin Cities area.
             </p>
           </div>
@@ -72,8 +72,8 @@ export default function HomePage() {
               <div className="w-20 h-20 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-6">
                 <Bath className="h-10 w-10 text-white" />
               </div>
-              <h3 className="text-2xl font-bold text-gray-900 mb-4">Bathroom Remodeling</h3>
-              <p className="text-gray-600 mb-6">Complete bathroom renovations from design to finish. Modern fixtures, tile work, and expert installation.</p>
+              <h3 className="text-2xl font-bold text-white mb-4">Bathroom Remodeling</h3>
+              <p className="text-white mb-6 opacity-90">Complete bathroom renovations from design to finish. Modern fixtures, tile work, and expert installation.</p>
               <Link href="/services" className="btn-primary">
                 View Bathroom Services
               </Link>
@@ -84,8 +84,8 @@ export default function HomePage() {
               <div className="w-20 h-20 bg-orange-500 rounded-full flex items-center justify-center mx-auto mb-6">
                 <ChefHat className="h-10 w-10 text-white" />
               </div>
-              <h3 className="text-2xl font-bold text-gray-900 mb-4">Kitchen Remodeling</h3>
-              <p className="text-gray-600 mb-6">Transform your kitchen with custom cabinets, countertops, backsplashes, and appliance installation.</p>
+              <h3 className="text-2xl font-bold text-white mb-4">Kitchen Remodeling</h3>
+              <p className="text-white mb-6 opacity-90">Transform your kitchen with custom cabinets, countertops, backsplashes, and appliance installation.</p>
               <Link href="/services" className="btn-primary">
                 View Kitchen Services
               </Link>
@@ -96,8 +96,8 @@ export default function HomePage() {
               <div className="w-20 h-20 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-6">
                 <Wrench className="h-10 w-10 text-white" />
               </div>
-              <h3 className="text-2xl font-bold text-gray-900 mb-4">Handyman Services</h3>
-              <p className="text-gray-600 mb-6">Professional repair services, maintenance, painting, electrical, plumbing, and carpentry work.</p>
+              <h3 className="text-2xl font-bold text-white mb-4">Handyman Services</h3>
+              <p className="text-white mb-6 opacity-90">Professional repair services, maintenance, painting, electrical, plumbing, and carpentry work.</p>
               <Link href="/services" className="btn-primary">
                 View Handyman Services
               </Link>
@@ -106,28 +106,28 @@ export default function HomePage() {
 
           {/* Additional Services Grid */}
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <div className="text-center p-6 bg-gray-50 rounded-lg">
-              <Paintbrush className="h-8 w-8 text-blue-600 mx-auto mb-3" />
-              <h4 className="font-semibold text-gray-900 mb-2">Painting</h4>
-              <p className="text-sm text-gray-600">Interior & exterior painting</p>
+            <div className="text-center p-6 bg-gray-800 rounded-lg">
+              <Paintbrush className="h-8 w-8 text-blue-400 mx-auto mb-3" />
+              <h4 className="font-semibold text-white mb-2">Painting</h4>
+              <p className="text-sm text-white opacity-80">Interior & exterior painting</p>
             </div>
             
-            <div className="text-center p-6 bg-gray-50 rounded-lg">
-              <Zap className="h-8 w-8 text-orange-500 mx-auto mb-3" />
-              <h4 className="font-semibold text-gray-900 mb-2">Electrical</h4>
-              <p className="text-sm text-gray-600">Fixtures & outlet installation</p>
+            <div className="text-center p-6 bg-gray-800 rounded-lg">
+              <Zap className="h-8 w-8 text-orange-400 mx-auto mb-3" />
+              <h4 className="font-semibold text-white mb-2">Electrical</h4>
+              <p className="text-sm text-white opacity-80">Fixtures & outlet installation</p>
             </div>
             
-            <div className="text-center p-6 bg-gray-50 rounded-lg">
-              <Droplets className="h-8 w-8 text-green-600 mx-auto mb-3" />
-              <h4 className="font-semibold text-gray-900 mb-2">Plumbing</h4>
-              <p className="text-sm text-gray-600">Repairs & installations</p>
+            <div className="text-center p-6 bg-gray-800 rounded-lg">
+              <Droplets className="h-8 w-8 text-green-400 mx-auto mb-3" />
+              <h4 className="font-semibold text-white mb-2">Plumbing</h4>
+              <p className="text-sm text-white opacity-80">Repairs & installations</p>
             </div>
             
-            <div className="text-center p-6 bg-gray-50 rounded-lg">
-              <Hammer className="h-8 w-8 text-purple-600 mx-auto mb-3" />
-              <h4 className="font-semibold text-gray-900 mb-2">Carpentry</h4>
-              <p className="text-sm text-gray-600">Custom woodwork & repairs</p>
+            <div className="text-center p-6 bg-gray-800 rounded-lg">
+              <Hammer className="h-8 w-8 text-purple-400 mx-auto mb-3" />
+              <h4 className="font-semibold text-white mb-2">Carpentry</h4>
+              <p className="text-sm text-white opacity-80">Custom woodwork & repairs</p>
             </div>
           </div>
         </div>
