@@ -36,10 +36,10 @@ export default function HomePage() {
                 className="h-24 w-auto mx-auto mb-6 rounded-lg shadow-lg"
               />
             </div>
-            <h1 className="text-4xl md:text-6xl font-bold mb-6">
+            <h1 className="text-4xl md:text-6xl font-bold mb-6 text-white">
               Professional Home Improvement Services
             </h1>
-            <p className="text-xl mb-8 max-w-3xl mx-auto opacity-90">
+            <p className="text-xl mb-8 max-w-3xl mx-auto text-white">
               Quality bathroom, kitchen remodeling & handyman services for your home. 
               From small repairs to complete renovations, we do it all with expert craftsmanship.
             </p>
