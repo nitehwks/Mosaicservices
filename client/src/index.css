@@ -75,7 +75,23 @@ html {
 
 /* Professional component styles */
 .hero-section {
-  background: linear-gradient(135deg, hsl(197, 92%, 30%) 0%, hsl(197, 82%, 25%) 100%);
+  background: 
+    linear-gradient(135deg, rgba(22, 120, 157, 0.95) 0%, rgba(18, 96, 125, 0.95) 100%),
+    repeating-linear-gradient(
+      0deg,
+      #f8f9fa 0px,
+      #f8f9fa 20px,
+      #e9ecef 20px,
+      #e9ecef 40px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      #f8f9fa 0px,
+      #f8f9fa 20px,
+      #e9ecef 20px,
+      #e9ecef 40px
+    );
+  background-size: auto, 40px 40px, 40px 40px;
   padding: 5rem 0;
   color: white;
 }
@@ -100,10 +116,41 @@ html {
 
 .section-padding {
   padding: 4rem 0;
+  background: 
+    repeating-linear-gradient(
+      0deg,
+      rgba(248, 249, 250, 0.9) 0px,
+      rgba(248, 249, 250, 0.9) 20px,
+      rgba(233, 236, 239, 0.9) 20px,
+      rgba(233, 236, 239, 0.9) 40px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(248, 249, 250, 0.9) 0px,
+      rgba(248, 249, 250, 0.9) 20px,
+      rgba(233, 236, 239, 0.9) 20px,
+      rgba(233, 236, 239, 0.9) 40px
+    );
+  background-size: 40px 40px, 40px 40px;
 }
 
 .section-alt {
-  background: hsl(210, 20%, 98%);
+  background: 
+    repeating-linear-gradient(
+      0deg,
+      #f8f9fa 0px,
+      #f8f9fa 20px,
+      #e9ecef 20px,
+      #e9ecef 40px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      #f8f9fa 0px,
+      #f8f9fa 20px,
+      #e9ecef 20px,
+      #e9ecef 40px
+    );
+  background-size: 40px 40px;
 }
 
 .btn-primary {
@@ -144,13 +191,45 @@ html {
 
 /* Feature highlight sections */
 .feature-section {
-  background: linear-gradient(135deg, hsl(197, 92%, 30%) 0%, hsl(197, 82%, 25%) 100%);
+  background: 
+    linear-gradient(135deg, rgba(22, 120, 157, 0.9) 0%, rgba(18, 96, 125, 0.9) 100%),
+    repeating-linear-gradient(
+      0deg,
+      #f8f9fa 0px,
+      #f8f9fa 20px,
+      #e9ecef 20px,
+      #e9ecef 40px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      #f8f9fa 0px,
+      #f8f9fa 20px,
+      #e9ecef 20px,
+      #e9ecef 40px
+    );
+  background-size: auto, 40px 40px, 40px 40px;
   color: white;
   padding: 4rem 0;
 }
 
 .cta-section {
-  background: hsl(25, 95%, 53%);
+  background: 
+    linear-gradient(135deg, rgba(245, 101, 34, 0.9) 0%, rgba(220, 91, 31, 0.9) 100%),
+    repeating-linear-gradient(
+      0deg,
+      #f8f9fa 0px,
+      #f8f9fa 20px,
+      #e9ecef 20px,
+      #e9ecef 40px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      #f8f9fa 0px,
+      #f8f9fa 20px,
+      #e9ecef 20px,
+      #e9ecef 40px
+    );
+  background-size: auto, 40px 40px, 40px 40px;
   color: white;
   padding: 3rem 0;
   text-align: center;
