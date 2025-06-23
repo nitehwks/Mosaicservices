@@ -66,6 +66,22 @@ export default function HomePage() {
             </p>
           </div>
           
+          {/* Featured Kitchen Image */}
+          <div className="mb-16">
+            <div className="relative rounded-2xl overflow-hidden shadow-2xl">
+              <img 
+                src="/images/cocina-featured.jpg" 
+                alt="Modern Kitchen Renovation by Mosaic Services" 
+                className="w-full h-96 object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
+              <div className="absolute bottom-6 left-6 text-white">
+                <h3 className="text-2xl font-bold mb-2">Expert Kitchen Renovations</h3>
+                <p className="text-lg opacity-90">Transform your kitchen with our professional craftsmanship and modern designs</p>
+              </div>
+            </div>
+          </div>
+
           <div className="grid md:grid-cols-3 gap-8 mb-12">
             {/* Bathroom Remodeling */}
             <div className="service-card text-center">
