@@ -83,15 +83,15 @@ export default function HomePage() {
           </div>
 
           <div className="grid md:grid-cols-3 gap-8 mb-12">
-            {/* Bathroom Remodeling */}
+            {/* Handyman Services */}
             <div className="service-card text-center">
               <div className="w-20 h-20 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-6">
-                <Bath className="h-10 w-10 text-white" />
+                <Wrench className="h-10 w-10 text-white" />
               </div>
-              <h3 className="text-2xl font-bold text-white mb-4">Bathroom Remodeling</h3>
-              <p className="text-white mb-6 opacity-90">Complete bathroom renovations from design to finish. Modern fixtures, tile work, and expert installation.</p>
+              <h3 className="text-2xl font-bold text-white mb-4">Handyman Services</h3>
+              <p className="text-white mb-6 opacity-90">Professional repair services, maintenance, painting, electrical, plumbing, and carpentry work.</p>
               <Link href="/services" className="btn-primary">
-                View Bathroom Services
+                View Handyman Services
               </Link>
             </div>
 
@@ -107,15 +107,15 @@ export default function HomePage() {
               </Link>
             </div>
 
-            {/* Handyman Services */}
+            {/* Bathroom Remodeling */}
             <div className="service-card text-center">
               <div className="w-20 h-20 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-6">
-                <Wrench className="h-10 w-10 text-white" />
+                <Bath className="h-10 w-10 text-white" />
               </div>
-              <h3 className="text-2xl font-bold text-white mb-4">Handyman Services</h3>
-              <p className="text-white mb-6 opacity-90">Professional repair services, maintenance, painting, electrical, plumbing, and carpentry work.</p>
+              <h3 className="text-2xl font-bold text-white mb-4">Bathroom Remodeling</h3>
+              <p className="text-white mb-6 opacity-90">Complete bathroom renovations from design to finish. Modern fixtures, tile work, and expert installation.</p>
               <Link href="/services" className="btn-primary">
-                View Handyman Services
+                View Bathroom Services
               </Link>
             </div>
           </div>
