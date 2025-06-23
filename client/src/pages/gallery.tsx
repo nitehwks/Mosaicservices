@@ -60,31 +60,21 @@ export default function GalleryPage() {
 function ProjectCard({ project }: { project: GalleryProject }) {
   return (
     <Card className="bg-stone-50 shadow-lg hover:shadow-xl transition-shadow duration-300 border border-stone-200">
-      <div className="grid grid-cols-2 min-h-[200px]">
-        {project.beforeImageUrl && (
-          <div className="relative overflow-hidden rounded-l-lg">
-            <img
-              src={project.beforeImageUrl}
-              alt={`${project.title} - Before`}
-              className="w-full h-full object-cover"
-            />
-            <div className="absolute top-2 left-2">
-              <Badge variant="secondary" className="bg-red-100 text-red-800 text-xs px-2 py-1">
-                Before
-              </Badge>
-            </div>
-          </div>
-        )}
-        {project.afterImageUrl && (
-          <div className="relative overflow-hidden rounded-r-lg">
+      <div className="grid grid-cols-1 min-h-[300px]">
+        {project.afterImageUrl && project.afterImageUrl !== '/images/placeholder-after.svg' && (
+          <div className="relative overflow-hidden rounded-lg">
             <img
               src={project.afterImageUrl}
-              alt={`${project.title} - After`}
+              alt={`${project.title}`}
               className="w-full h-full object-cover"
+              onError={(e) => {
+                console.log('Image failed to load:', project.afterImageUrl);
+                e.currentTarget.style.display = 'none';
+              }}
             />
             <div className="absolute top-2 right-2">
               <Badge variant="secondary" className="bg-green-100 text-green-800 text-xs px-2 py-1">
-                After
+                Completed
               </Badge>
             </div>
           </div>
