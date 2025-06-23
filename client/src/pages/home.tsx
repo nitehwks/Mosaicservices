@@ -90,7 +90,7 @@ export default function HomePage() {
               </div>
               <h3 className="text-2xl font-bold text-white mb-4">Bathroom Remodeling</h3>
               <p className="text-white mb-6 opacity-90">Complete bathroom renovations from design to finish. Modern fixtures, tile work, and expert installation.</p>
-              <Link href="/services" className="btn-primary">
+              <Link href="/bath-services" className="btn-primary">
                 View Bathroom Services
               </Link>
             </div>
@@ -102,7 +102,7 @@ export default function HomePage() {
               </div>
               <h3 className="text-2xl font-bold text-white mb-4">Kitchen Remodeling</h3>
               <p className="text-white mb-6 opacity-90">Transform your kitchen with custom cabinets, countertops, backsplashes, and appliance installation.</p>
-              <Link href="/services" className="btn-primary">
+              <Link href="/kitchen-services" className="btn-primary">
                 View Kitchen Services
               </Link>
             </div>
@@ -114,7 +114,7 @@ export default function HomePage() {
               </div>
               <h3 className="text-2xl font-bold text-white mb-4">Handyman Services</h3>
               <p className="text-white mb-6 opacity-90">Professional repair services, maintenance, painting, electrical, plumbing, and carpentry work.</p>
-              <Link href="/services" className="btn-primary">
+              <Link href="/handyman-services" className="btn-primary">
                 View Handyman Services
               </Link>
             </div>
