@@ -70,7 +70,7 @@ export default function HomePage() {
           <div className="mb-16">
             <div className="relative rounded-2xl overflow-hidden shadow-2xl">
               <img 
-                src="/images/cocina-featured.jpg" 
+                src="/images/cocina-featured-updated.jpg" 
                 alt="Modern Kitchen Renovation by Mosaic Services" 
                 className="w-full h-96 object-cover"
               />
