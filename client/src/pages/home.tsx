@@ -66,6 +66,22 @@ export default function HomePage() {
             </p>
           </div>
           
+          {/* Large Featured Image */}
+          <div className="mb-16">
+            <div className="relative rounded-2xl overflow-hidden shadow-2xl">
+              <img 
+                src="/images/painting-flooring-large.png" 
+                alt="Professional Painting and Flooring Work" 
+                className="w-full h-96 object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+              <div className="absolute bottom-6 left-6 text-white">
+                <h3 className="text-2xl font-bold mb-2">Professional Painting & Flooring</h3>
+                <p className="text-lg opacity-90">Expert craftsmanship for your home improvement projects</p>
+              </div>
+            </div>
+          </div>
+
           <div className="grid md:grid-cols-3 gap-8 mb-12">
             {/* Bathroom Remodeling */}
             <div className="service-card text-center">
