@@ -49,6 +49,12 @@ export default function HomePage() {
       title: "Luxury Shower Installations",
       description: "Elegant walk-in showers with premium stone tiles, glass enclosures, and spa-like features",
       alt: "Luxury Shower Renovation by Mosaic Services"
+    },
+    {
+      image: "/images/rustic-bathroom-featured.jpg",
+      title: "Rustic Bathroom Designs",
+      description: "Cozy cabin-style bathrooms with natural wood ceilings, shiplap walls, and modern amenities",
+      alt: "Rustic Bathroom Renovation by Mosaic Services"
     }
   ];
 
