@@ -70,7 +70,7 @@ html {
   left: 0;
   right: 0;
   bottom: 0;
-  background: linear-gradient(135deg, rgba(22, 120, 157, 0.7) 0%, rgba(18, 96, 125, 0.7) 100%);
+  background: rgba(0, 0, 0, 0.3);
   z-index: 1;
 }
 
