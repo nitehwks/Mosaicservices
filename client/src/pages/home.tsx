@@ -84,7 +84,7 @@ export default function HomePage() {
 
           <div className="grid md:grid-cols-3 gap-8 mb-12">
             {/* Handyman Services */}
-            <div className="service-card text-center">
+            <div id="handyman" className="service-card text-center">
               <div className="w-20 h-20 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-6">
                 <Wrench className="h-10 w-10 text-white" />
               </div>
@@ -96,7 +96,7 @@ export default function HomePage() {
             </div>
 
             {/* Kitchen Remodeling */}
-            <div className="service-card text-center">
+            <div id="kitchen" className="service-card text-center">
               <div className="w-20 h-20 bg-orange-500 rounded-full flex items-center justify-center mx-auto mb-6">
                 <ChefHat className="h-10 w-10 text-white" />
               </div>
@@ -108,7 +108,7 @@ export default function HomePage() {
             </div>
 
             {/* Bathroom Remodeling */}
-            <div className="service-card text-center">
+            <div id="bath" className="service-card text-center">
               <div className="w-20 h-20 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-6">
                 <Bath className="h-10 w-10 text-white" />
               </div>
