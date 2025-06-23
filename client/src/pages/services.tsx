@@ -16,9 +16,9 @@ export default function ServicesPage() {
 
         {/* General Repairs & Maintenance */}
         <div className="mb-20">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
+          <div className="max-w-4xl mx-auto text-center">
             <div>
-              <div className="w-20 h-20 bg-primary rounded-lg flex items-center justify-center mb-6">
+              <div className="w-20 h-20 bg-primary rounded-lg flex items-center justify-center mx-auto mb-6">
                 <Wrench className="text-white h-12 w-12" />
               </div>
               <h2 className="text-3xl font-bold text-dark-slate mb-6">General Repairs & Maintenance</h2>
@@ -26,7 +26,7 @@ export default function ServicesPage() {
                 We specialize in solving household problems that larger contractors often overlook. 
                 Our creative solutions handle all your repair and maintenance needs efficiently.
               </p>
-              <ul className="space-y-3 mb-8">
+              <ul className="space-y-3 mb-8 text-left max-w-lg mx-auto">
                 <li className="flex items-center text-secondary">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
                   Drywall installation and repair
@@ -52,21 +52,15 @@ export default function ServicesPage() {
                 <Link href="/contact">Get Repair Quote</Link>
               </Button>
             </div>
-            <div>
-              <img
-                src="/images/IMG_0384_1749272789870.jpeg"
-                alt="General home repairs"
-                className="rounded-xl shadow-lg w-full h-auto"
-              />
-            </div>
+
           </div>
         </div>
 
         {/* Painting & Flooring */}
         <div className="mb-20">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div className="lg:order-2">
-              <div className="w-20 h-20 bg-primary rounded-lg flex items-center justify-center mb-6">
+          <div className="max-w-4xl mx-auto text-center">
+            <div>
+              <div className="w-20 h-20 bg-primary rounded-lg flex items-center justify-center mx-auto mb-6">
                 <Paintbrush className="text-white h-12 w-12" />
               </div>
               <h2 className="text-3xl font-bold text-dark-slate mb-6">Painting & Flooring</h2>
@@ -74,7 +68,7 @@ export default function ServicesPage() {
                 Transform your spaces with professional painting and flooring services. 
                 We deliver quality finishes that enhance your home's beauty and value.
               </p>
-              <ul className="space-y-3 mb-8">
+              <ul className="space-y-3 mb-8 text-left max-w-lg mx-auto">
                 <li className="flex items-center text-secondary">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
                   Interior and exterior painting
@@ -100,21 +94,15 @@ export default function ServicesPage() {
                 <Link href="/contact">Get Painting Quote</Link>
               </Button>
             </div>
-            <div className="lg:order-1">
-              <img
-                src="/images/a0a7a0d0-5f4b-4638-9b96-7a463277ab4e_1749272789869.jpeg"
-                alt="Professional painting and flooring"
-                className="rounded-xl shadow-lg w-full h-auto"
-              />
-            </div>
+
           </div>
         </div>
 
         {/* Installation & Specialized Services */}
         <div className="mb-20">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
+          <div className="max-w-4xl mx-auto text-center">
             <div>
-              <div className="w-20 h-20 bg-primary rounded-lg flex items-center justify-center mb-6">
+              <div className="w-20 h-20 bg-primary rounded-lg flex items-center justify-center mx-auto mb-6">
                 <Settings className="text-white h-12 w-12" />
               </div>
               <h2 className="text-3xl font-bold text-dark-slate mb-6">Installation & Specialized Services</h2>
@@ -122,7 +110,7 @@ export default function ServicesPage() {
                 Professional installation services and specialized handyman work. From fixtures to 
                 complete remodels, we handle projects of all sizes with precision and care.
               </p>
-              <ul className="space-y-3 mb-8">
+              <ul className="space-y-3 mb-8 text-left max-w-lg mx-auto">
                 <li className="flex items-center text-secondary">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
                   Ceiling fan and light fixture installation
@@ -148,13 +136,7 @@ export default function ServicesPage() {
                 <Link href="/contact">Get Installation Quote</Link>
               </Button>
             </div>
-            <div>
-              <img
-                src="/images/f33538b5-6e57-4ca1-9c54-39fbddbbbf88_1749272789870.jpeg"
-                alt="Professional installation services"
-                className="rounded-xl shadow-lg w-full h-auto"
-              />
-            </div>
+
           </div>
         </div>
       </div>
