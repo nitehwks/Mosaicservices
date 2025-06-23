@@ -26,7 +26,15 @@ export default function HomePage() {
   return (
     <>
       {/* Hero Section */}
-      <section className="hero-section">
+      <section 
+        className="hero-section"
+        style={{
+          backgroundImage: `linear-gradient(135deg, rgba(22, 120, 157, 0.6) 0%, rgba(18, 96, 125, 0.6) 100%), url('/images/kitchen-background.jpg')`,
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          backgroundRepeat: 'no-repeat'
+        }}
+      >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <div className="mb-8">

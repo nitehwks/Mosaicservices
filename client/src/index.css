@@ -45,14 +45,10 @@ html {
 
 /* Professional component styles */
 .hero-section {
-  background: 
-    linear-gradient(135deg, rgba(22, 120, 157, 0.8) 0%, rgba(18, 96, 125, 0.8) 100%),
-    url('/images/kitchen-background.jpg');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
   padding: 5rem 0;
   color: white;
+  min-height: 80vh;
+  position: relative;
 }
 
 .service-card {
