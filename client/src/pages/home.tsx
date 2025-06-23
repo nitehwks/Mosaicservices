@@ -49,12 +49,6 @@ export default function HomePage() {
       title: "Luxury Shower Installations",
       description: "Elegant walk-in showers with premium stone tiles, glass enclosures, and spa-like features",
       alt: "Luxury Shower Renovation by Mosaic Services"
-    },
-    {
-      image: "/images/bathroom-featured.jpg", 
-      title: "Complete Bathroom Remodels",
-      description: "Full bathroom renovations with modern fixtures, custom tile work, and elegant design",
-      alt: "Complete Bathroom Renovation by Mosaic Services"
     }
   ];
 
