@@ -1,6 +1,8 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { useState, useEffect } from "react";
+import { useQuery } from "@tanstack/react-query";
 import { 
   Wrench, 
   Paintbrush, 
@@ -13,6 +15,8 @@ import {
   ArrowRight, 
   Star, 
   Phone,
+  ChevronLeft,
+  ChevronRight,
   Zap,
   Droplets,
   Users,
@@ -23,6 +27,42 @@ import TestimonialCarousel from "@/components/testimonial-carousel";
 import logoImage from "@assets/a0a7a0d0-5f4b-4638-9b96-7a463277ab4e_1749290608963.jpeg";
 
 export default function HomePage() {
+  const { data: testimonials = [] } = useQuery({
+    queryKey: ["/api/testimonials"],
+  });
+
+  const featuredProjects = [
+    {
+      image: "/images/cocina-featured-updated.jpg",
+      title: "Expert Kitchen Renovations",
+      description: "Transform your kitchen with our professional craftsmanship and modern designs",
+      alt: "Modern Kitchen Renovation by Mosaic Services"
+    },
+    {
+      image: "/images/bathroom-featured.jpg", 
+      title: "Beautiful Bathroom Remodels",
+      description: "Create your dream bathroom with custom vanities, modern fixtures, and elegant finishes",
+      alt: "Modern Bathroom Renovation by Mosaic Services"
+    }
+  ];
+
+  const [currentSlide, setCurrentSlide] = useState(0);
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setCurrentSlide((prev) => (prev + 1) % featuredProjects.length);
+    }, 5000);
+    return () => clearInterval(timer);
+  }, [featuredProjects.length]);
+
+  const nextSlide = () => {
+    setCurrentSlide((prev) => (prev + 1) % featuredProjects.length);
+  };
+
+  const prevSlide = () => {
+    setCurrentSlide((prev) => (prev - 1 + featuredProjects.length) % featuredProjects.length);
+  };
+
   return (
     <div style={{ backgroundColor: '#1e3a5f', minHeight: '100vh' }}>
       {/* Hero Section */}
@@ -66,18 +106,47 @@ export default function HomePage() {
             </p>
           </div>
           
-          {/* Featured Kitchen Image */}
+          {/* Featured Projects Slideshow */}
           <div className="mb-16">
             <div className="relative rounded-2xl overflow-hidden shadow-2xl">
-              <img 
-                src="/images/cocina-featured-updated.jpg" 
-                alt="Modern Kitchen Renovation by Mosaic Services" 
-                className="w-full h-96 object-cover"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
-              <div className="absolute bottom-6 left-6 text-white">
-                <h3 className="text-2xl font-bold mb-2">Expert Kitchen Renovations</h3>
-                <p className="text-lg text-white">Transform your kitchen with our professional craftsmanship and modern designs</p>
+              <div className="relative">
+                <img 
+                  src={featuredProjects[currentSlide].image}
+                  alt={featuredProjects[currentSlide].alt}
+                  className="w-full h-96 object-cover transition-opacity duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
+                <div className="absolute bottom-6 left-6 text-white">
+                  <h3 className="text-2xl font-bold mb-2">{featuredProjects[currentSlide].title}</h3>
+                  <p className="text-lg text-white">{featuredProjects[currentSlide].description}</p>
+                </div>
+                
+                {/* Navigation Arrows */}
+                <button 
+                  onClick={prevSlide}
+                  className="absolute left-4 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/70 text-white p-2 rounded-full transition-colors"
+                >
+                  <ChevronLeft className="h-6 w-6" />
+                </button>
+                <button 
+                  onClick={nextSlide}
+                  className="absolute right-4 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/70 text-white p-2 rounded-full transition-colors"
+                >
+                  <ChevronRight className="h-6 w-6" />
+                </button>
+                
+                {/* Slide Indicators */}
+                <div className="absolute bottom-4 right-6 flex space-x-2">
+                  {featuredProjects.map((_, index) => (
+                    <button
+                      key={index}
+                      onClick={() => setCurrentSlide(index)}
+                      className={`w-3 h-3 rounded-full transition-colors ${
+                        index === currentSlide ? 'bg-white' : 'bg-white/50'
+                      }`}
+                    />
+                  ))}
+                </div>
               </div>
             </div>
           </div>
