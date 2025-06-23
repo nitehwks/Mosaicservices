@@ -114,12 +114,12 @@ export default function HomePage() {
           
           {/* Featured Projects Slideshow */}
           <div className="mb-16">
-            <div className="relative rounded-2xl overflow-hidden shadow-2xl">
+            <div className="relative rounded-2xl overflow-hidden shadow-2xl max-w-5xl mx-auto">
               <div className="relative">
                 <img 
                   src={featuredProjects[currentSlide].image}
                   alt={featuredProjects[currentSlide].alt}
-                  className="w-full h-64 object-cover transition-opacity duration-500"
+                  className="w-full h-96 object-cover transition-opacity duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
                 <div className="absolute bottom-6 left-6 text-white">
