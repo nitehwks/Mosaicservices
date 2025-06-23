@@ -33,7 +33,7 @@ export default function HomePage() {
               <img 
                 src={logoImage} 
                 alt="Mosaic Services LLC Logo" 
-                className="h-40 w-auto mx-auto mb-6 rounded-lg shadow-lg"
+                className="h-60 w-auto mx-auto mb-6 rounded-lg shadow-lg"
               />
             </div>
             <h1 className="text-4xl md:text-6xl font-bold mb-6 text-white">
