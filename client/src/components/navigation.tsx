@@ -11,9 +11,9 @@ export default function Navigation() {
 
   const navigation = [
     { name: "Home", href: "/" },
-    { name: "Bath", href: "/#bath" },
-    { name: "Kitchen", href: "/#kitchen" },
-    { name: "Handyman", href: "/#handyman" },
+    { name: "Bath", href: "/bath-services" },
+    { name: "Kitchen", href: "/kitchen-services" },
+    { name: "Handyman", href: "/handyman-services" },
     { name: "Gallery", href: "/gallery" },
     { name: "Reviews", href: "/testimonial" },
     { name: "Contact", href: "/contact" },

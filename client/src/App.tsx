@@ -7,6 +7,9 @@ import Navigation from "@/components/navigation";
 import Footer from "@/components/footer";
 import Home from "@/pages/home";
 import Services from "@/pages/services";
+import BathServices from "@/pages/bath-services";
+import KitchenServices from "@/pages/kitchen-services";
+import HandymanServices from "@/pages/handyman-services";
 import Gallery from "@/pages/gallery";
 import Contact from "@/pages/contact";
 import Testimonial from "@/pages/testimonial";
@@ -18,6 +21,9 @@ function Router() {
     <Switch>
       <Route path="/" component={Home} />
       <Route path="/services" component={Services} />
+      <Route path="/bath-services" component={BathServices} />
+      <Route path="/kitchen-services" component={KitchenServices} />
+      <Route path="/handyman-services" component={HandymanServices} />
       <Route path="/gallery" component={Gallery} />
       <Route path="/contact" component={Contact} />
       <Route path="/testimonial" component={Testimonial} />
