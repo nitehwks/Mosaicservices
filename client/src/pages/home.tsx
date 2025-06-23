@@ -75,9 +75,9 @@ export default function HomePage() {
                 className="w-full h-96 object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
-              <div className="absolute bottom-6 left-6 text-white">
+              <div className="absolute bottom-6 left-6 text-black">
                 <h3 className="text-2xl font-bold mb-2">Expert Kitchen Renovations</h3>
-                <p className="text-lg opacity-90">Transform your kitchen with our professional craftsmanship and modern designs</p>
+                <p className="text-lg">Transform your kitchen with our professional craftsmanship and modern designs</p>
               </div>
             </div>
           </div>
