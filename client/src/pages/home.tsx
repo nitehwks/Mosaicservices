@@ -125,7 +125,11 @@ export default function HomePage() {
                 <img 
                   src={featuredProjects[currentSlide].image}
                   alt={featuredProjects[currentSlide].alt}
-                  className="w-full h-96 object-cover transition-opacity duration-500"
+                  className={`w-full h-96 transition-opacity duration-500 ${
+                    featuredProjects[currentSlide].image.includes('rustic-bathroom') 
+                      ? 'object-cover object-center' 
+                      : 'object-cover'
+                  }`}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
                 <div className="absolute bottom-6 left-6 text-white">
