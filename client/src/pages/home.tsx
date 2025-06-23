@@ -43,6 +43,12 @@ export default function HomePage() {
       title: "Beautiful Bathroom Remodels",
       description: "Create your dream bathroom with custom vanities, modern fixtures, and elegant finishes",
       alt: "Modern Bathroom Renovation by Mosaic Services"
+    },
+    {
+      image: "/images/shower-featured.jpg",
+      title: "Luxury Shower Installations",
+      description: "Elegant walk-in showers with premium stone tiles, glass enclosures, and spa-like features",
+      alt: "Luxury Shower Renovation by Mosaic Services"
     }
   ];
 
