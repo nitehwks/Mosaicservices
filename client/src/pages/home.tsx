@@ -24,7 +24,7 @@ import logoImage from "@assets/a0a7a0d0-5f4b-4638-9b96-7a463277ab4e_174929060896
 
 export default function HomePage() {
   return (
-    <>
+    <div style={{ backgroundColor: '#1e3a5f', minHeight: '100vh' }}>
       {/* Hero Section */}
       <section className="hero-section-with-kitchen-bg">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -224,6 +224,6 @@ export default function HomePage() {
 
       {/* Client Testimonials */}
       <TestimonialCarousel />
-    </>
+    </div>
   );
 }

@@ -14,9 +14,9 @@ html {
 }
 
 :root {
-  /* Professional color palette */
-  --background: hsl(0, 0%, 100%);
-  --foreground: hsl(222, 15%, 15%);
+  /* Professional color palette with navy background */
+  --background: #1e3a5f;
+  --foreground: hsl(0, 0%, 100%);
   --card: hsl(0, 0%, 100%);
   --card-foreground: hsl(222, 15%, 15%);
   --popover: hsl(0, 0%, 100%);
@@ -41,6 +41,7 @@ html {
   --brand-orange: hsl(25, 95%, 53%);
   --brand-gray: hsl(215, 13%, 50%);
   --brand-light: hsl(210, 20%, 96%);
+  --navy-bg: #1e3a5f;
 }
 
 /* Professional component styles */
