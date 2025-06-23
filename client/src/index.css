@@ -51,6 +51,34 @@ html {
   position: relative;
 }
 
+.hero-section-with-kitchen-bg {
+  background-image: url('/images/kitchen-background.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  position: relative;
+  padding: 5rem 0;
+  color: white;
+  min-height: 80vh;
+}
+
+.hero-section-with-kitchen-bg::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(22, 120, 157, 0.7) 0%, rgba(18, 96, 125, 0.7) 100%);
+  z-index: 1;
+}
+
+.hero-section-with-kitchen-bg > * {
+  position: relative;
+  z-index: 2;
+}
+
 .service-card {
   background: rgba(255, 255, 255, 0.1);
   border: 1px solid rgba(255, 255, 255, 0.2);
