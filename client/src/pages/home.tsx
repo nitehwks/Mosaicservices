@@ -60,8 +60,8 @@ export default function HomePage() {
       <section className="section-padding bg-gray-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Our Specialties</h2>
-            <p className="text-lg text-white max-w-2xl mx-auto opacity-90">
+            <h2 className="text-3xl md:text-4xl font-bold text-black mb-4">Our Specialties</h2>
+            <p className="text-lg text-black max-w-2xl mx-auto">
               Professional bathroom, kitchen remodeling & handyman services throughout the Twin Cities area.
             </p>
           </div>
