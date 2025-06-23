@@ -34,6 +34,8 @@ Professional handyman services website for Mosaic Services LLC, serving the Twin
 - Use House Pro Home Improvement website as design model for improved professional appearance
 - Focus on clean, professional layout and navigation
 - Maintain Twin Cities service area focus
+- Direct communication style - implement changes without lengthy explanations
+- Trust user feedback on visual elements and functionality
 
 ## Project Architecture
 - **Frontend**: React with Wouter routing, Tailwind CSS styling, shadcn/ui components
