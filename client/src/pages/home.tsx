@@ -119,7 +119,7 @@ export default function HomePage() {
                 <img 
                   src={featuredProjects[currentSlide].image}
                   alt={featuredProjects[currentSlide].alt}
-                  className="w-full h-80 object-cover transition-opacity duration-500"
+                  className="w-full h-64 object-cover transition-opacity duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
                 <div className="absolute bottom-6 left-6 text-white">
