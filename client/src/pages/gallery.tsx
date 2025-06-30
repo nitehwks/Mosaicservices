@@ -15,7 +15,16 @@ export default function GalleryPage() {
       if (!response.ok) {
         throw new Error("Failed to fetch gallery projects");
       }
-      return response.json();
+      const data = await response.json();
+      // Sort by category (kitchen first, then bathroom) and then by created_at
+      return data.sort((a: GalleryProject, b: GalleryProject) => {
+        if (a.category !== b.category) {
+          if (a.category === 'kitchen') return -1;
+          if (b.category === 'kitchen') return 1;
+          return 0;
+        }
+        return new Date(a.createdAt).getTime() - new Date(b.createdAt).getTime();
+      });
     }
   });
 
