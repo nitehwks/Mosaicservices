@@ -67,23 +67,45 @@ export default function GalleryPage() {
 }
 
 function ProjectCard({ project }: { project: GalleryProject }) {
+  const hasBeforeImage = project.beforeImageUrl && project.beforeImageUrl !== '/images/placeholder-before.svg';
+  const hasAfterImage = project.afterImageUrl && project.afterImageUrl !== '/images/placeholder-after.svg';
+  const hasBothImages = hasBeforeImage && hasAfterImage;
+
   return (
     <Card className="bg-stone-50 shadow-lg hover:shadow-xl transition-shadow duration-300 border border-stone-200">
-      <div className="grid grid-cols-1 min-h-[300px]">
-        {project.afterImageUrl && project.afterImageUrl !== '/images/placeholder-after.svg' && (
+      <div className={`grid ${hasBothImages ? 'grid-cols-2' : 'grid-cols-1'} min-h-[300px] gap-2 p-2`}>
+        {hasBeforeImage && (
+          <div className="relative overflow-hidden rounded-lg">
+            <img
+              src={project.beforeImageUrl}
+              alt={`${project.title} - Before`}
+              className="w-full h-full object-cover"
+              onError={(e) => {
+                console.log('Before image failed to load:', project.beforeImageUrl);
+                e.currentTarget.style.display = 'none';
+              }}
+            />
+            <div className="absolute top-2 left-2">
+              <Badge variant="secondary" className="bg-red-100 text-red-800 text-xs px-2 py-1">
+                Before
+              </Badge>
+            </div>
+          </div>
+        )}
+        {hasAfterImage && (
           <div className="relative overflow-hidden rounded-lg">
             <img
               src={project.afterImageUrl}
-              alt={`${project.title}`}
+              alt={`${project.title} - After`}
               className="w-full h-full object-cover"
               onError={(e) => {
-                console.log('Image failed to load:', project.afterImageUrl);
+                console.log('After image failed to load:', project.afterImageUrl);
                 e.currentTarget.style.display = 'none';
               }}
             />
             <div className="absolute top-2 right-2">
               <Badge variant="secondary" className="bg-green-100 text-green-800 text-xs px-2 py-1">
-                Completed
+                After
               </Badge>
             </div>
           </div>
@@ -94,6 +116,11 @@ function ProjectCard({ project }: { project: GalleryProject }) {
           <Badge className="bg-primary text-white text-xs px-2 py-1 rounded-full">
             {project.category}
           </Badge>
+          {hasBothImages && (
+            <Badge variant="outline" className="text-xs px-2 py-1">
+              Before & After
+            </Badge>
+          )}
         </div>
         <h3 className="text-xl font-bold text-dark-slate mb-2">{project.title}</h3>
         <p className="text-gray-800 text-sm leading-relaxed">{project.description}</p>
