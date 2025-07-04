@@ -96,7 +96,7 @@ function ProjectCard({ project }: { project: GalleryProject }) {
           </Badge>
         </div>
         <h3 className="text-xl font-bold text-dark-slate mb-2">{project.title}</h3>
-        <p className="text-secondary text-sm leading-relaxed">{project.description}</p>
+        <p className="text-gray-800 text-sm leading-relaxed">{project.description}</p>
       </CardContent>
     </Card>
   );
