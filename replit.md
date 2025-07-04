@@ -4,6 +4,7 @@
 Professional handyman services website for Mosaic Services LLC, serving the Twin Cities metropolitan area. The website showcases general repairs, painting, home improvements, electrical work, plumbing, and carpentry services.
 
 ## Recent Changes
+- **Dec 31, 2024**: Added deck construction & repair project to gallery
 - **Dec 31, 2024**: Added natural stone bathroom design to gallery
 - **Dec 31, 2024**: Added open concept kitchen with island to gallery
 - **Dec 31, 2024**: Added contemporary kitchen transformation to gallery
