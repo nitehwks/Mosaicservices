@@ -79,7 +79,7 @@ function ProjectCard({ project }: { project: GalleryProject }) {
             <img
               src={project.beforeImageUrl}
               alt={`${project.title} - Before`}
-              className="w-full h-full object-cover"
+              className={`w-full h-full ${project.title === 'Complete Bathroom Remodel' ? 'object-contain bg-gray-100' : 'object-cover'}`}
               onError={(e) => {
                 console.log('Before image failed to load:', project.beforeImageUrl);
                 e.currentTarget.style.display = 'none';
