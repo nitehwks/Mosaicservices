@@ -89,7 +89,7 @@ export default function HomePage() {
               />
             </div>
             <h1 className="text-4xl md:text-6xl font-bold mb-6 text-white">
-              Professional Home Improvement Services
+              home repair specialist
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto text-white">
               Quality bathroom, kitchen remodeling & handyman services for your home. 
