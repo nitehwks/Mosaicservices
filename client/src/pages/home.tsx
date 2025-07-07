@@ -194,7 +194,7 @@ export default function HomePage() {
               {/* Kitchen Slideshow */}
               <div className="relative rounded-lg overflow-hidden mb-6 h-48">
                 <img 
-                  src="/images/contemporary-kitchen-gallery.jpg"
+                  src="/images/modern-kitchen-white-gallery.jpg"
                   alt="Contemporary Kitchen Transformation"
                   className="w-full h-full object-cover"
                 />
