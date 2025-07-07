@@ -1,6 +1,6 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { Check, Wrench, Paintbrush, Hammer, Settings, Zap, Droplets } from "lucide-react";
+import { Check, Wrench, Paintbrush, Hammer, Settings, Home, CheckCircle } from "lucide-react";
 
 export default function HandymanServicesPage() {
   return (
@@ -10,7 +10,7 @@ export default function HandymanServicesPage() {
         <div className="text-center mb-16">
           <h1 className="text-4xl md:text-5xl font-bold text-black mb-4">Handyman Services</h1>
           <p className="text-xl text-black max-w-3xl mx-auto">
-            Professional repair services, maintenance, painting, electrical, plumbing, and carpentry work.
+            Professional repair services, maintenance, painting, tile work, windows & door installation, and carpentry work.
             We solve household problems creatively and efficiently.
           </p>
         </div>
@@ -97,83 +97,83 @@ export default function HandymanServicesPage() {
           </div>
         </div>
 
-        {/* Electrical Services */}
+        {/* Tile Services */}
         <div className="mb-20">
           <div className="max-w-4xl mx-auto text-center">
             <div>
               <div className="w-20 h-20 bg-primary rounded-lg flex items-center justify-center mx-auto mb-6">
-                <Zap className="text-white h-12 w-12" />
+                <CheckCircle className="text-white h-12 w-12" />
               </div>
-              <h2 className="text-3xl font-bold text-black mb-6">Electrical Work</h2>
+              <h2 className="text-3xl font-bold text-black mb-6">Tile Installation & Repair</h2>
               <p className="text-lg text-black mb-6">
-                Safe, professional electrical services for your home. From simple fixture installation
-                to complex electrical repairs, we handle it all with expertise.
+                Professional tile installation and repair services for kitchens, bathrooms, and floors.
+                Quality craftsmanship with attention to detail and lasting results.
               </p>
               <ul className="space-y-3 mb-8 text-left max-w-lg mx-auto">
                 <li className="flex items-center text-black">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Light fixture and ceiling fan installation
+                  Bathroom and kitchen tile installation
                 </li>
                 <li className="flex items-center text-black">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Outlet and switch installation
+                  Floor tile installation and repair
                 </li>
                 <li className="flex items-center text-black">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  GFCI and safety upgrades
+                  Backsplash installation
                 </li>
                 <li className="flex items-center text-black">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  TV mounting and wiring
+                  Tile replacement and repair
                 </li>
                 <li className="flex items-center text-black">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Troubleshooting and repairs
+                  Grout cleaning and resealing
                 </li>
               </ul>
               <Button asChild className="bg-primary hover:bg-blue-700 text-white">
-                <Link href="/contact">Get Electrical Quote</Link>
+                <Link href="/contact">Get Tile Quote</Link>
               </Button>
             </div>
           </div>
         </div>
 
-        {/* Plumbing Services */}
+        {/* Windows & Door Installation */}
         <div className="mb-20">
           <div className="max-w-4xl mx-auto text-center">
             <div>
               <div className="w-20 h-20 bg-primary rounded-lg flex items-center justify-center mx-auto mb-6">
-                <Droplets className="text-white h-12 w-12" />
+                <Home className="text-white h-12 w-12" />
               </div>
-              <h2 className="text-3xl font-bold text-black mb-6">Plumbing Services</h2>
+              <h2 className="text-3xl font-bold text-black mb-6">Windows & Door Installation</h2>
               <p className="text-lg text-black mb-6">
-                Reliable plumbing services for repairs and installations. Quick response
-                for emergency repairs and professional installation of new fixtures.
+                Professional window and door installation services. Improve your home's energy efficiency,
+                security, and curb appeal with expert installation and replacement services.
               </p>
               <ul className="space-y-3 mb-8 text-left max-w-lg mx-auto">
                 <li className="flex items-center text-black">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Faucet and fixture installation
+                  Window installation and replacement
                 </li>
                 <li className="flex items-center text-black">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Leak detection and repair
+                  Interior and exterior door installation
                 </li>
                 <li className="flex items-center text-black">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Toilet installation and repair
+                  Door frame repair and replacement
                 </li>
                 <li className="flex items-center text-black">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Drain cleaning and unclogging
+                  Weather sealing and insulation
                 </li>
                 <li className="flex items-center text-black">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Water heater maintenance
+                  Hardware installation and repair
                 </li>
               </ul>
               <Button asChild className="bg-primary hover:bg-blue-700 text-white">
-                <Link href="/contact">Get Plumbing Quote</Link>
+                <Link href="/contact">Get Installation Quote</Link>
               </Button>
             </div>
           </div>
