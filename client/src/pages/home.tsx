@@ -33,6 +33,12 @@ export default function HomePage() {
 
   const featuredProjects = [
     {
+      image: "/images/modern-kitchen-white-gallery.jpg",
+      title: "Contemporary Kitchen Transformation",
+      description: "Modern kitchen designs with sleek finishes and contemporary styling",
+      alt: "Contemporary Kitchen Transformation by Mosaic Services"
+    },
+    {
       image: "/images/cocina-featured-updated.jpg",
       title: "Expert Kitchen Renovations",
       description: "Transform your kitchen with our professional craftsmanship and modern designs",
