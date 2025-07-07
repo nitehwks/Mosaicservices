@@ -169,7 +169,16 @@ export default function HomePage() {
 
           <div className="grid md:grid-cols-3 gap-8 mb-12">
             {/* Bathroom Remodeling */}
-            <div id="bath" className="service-card text-center">
+            <div id="bath" className="service-card text-center bg-gray-800 rounded-lg p-6">
+              {/* Bath Slideshow */}
+              <div className="relative rounded-lg overflow-hidden mb-6 h-48">
+                <img 
+                  src="/images/bathroom-renovation-gallery.jpg"
+                  alt="Bathroom Renovation"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+              </div>
               <div className="w-20 h-20 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-6">
                 <Bath className="h-10 w-10 text-white" />
               </div>
@@ -181,7 +190,16 @@ export default function HomePage() {
             </div>
 
             {/* Kitchen Remodeling */}
-            <div id="kitchen" className="service-card text-center">
+            <div id="kitchen" className="service-card text-center bg-gray-800 rounded-lg p-6">
+              {/* Kitchen Slideshow */}
+              <div className="relative rounded-lg overflow-hidden mb-6 h-48">
+                <img 
+                  src="/images/cocina-featured-updated.jpg"
+                  alt="Kitchen Renovation"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+              </div>
               <div className="w-20 h-20 bg-orange-500 rounded-full flex items-center justify-center mx-auto mb-6">
                 <ChefHat className="h-10 w-10 text-white" />
               </div>
@@ -193,7 +211,16 @@ export default function HomePage() {
             </div>
 
             {/* Handyman Services */}
-            <div id="handyman" className="service-card text-center">
+            <div id="handyman" className="service-card text-center bg-gray-800 rounded-lg p-6">
+              {/* Handyman Slideshow */}
+              <div className="relative rounded-lg overflow-hidden mb-6 h-48">
+                <img 
+                  src="/images/deck-with-railings-complete.png"
+                  alt="Handyman Services"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+              </div>
               <div className="w-20 h-20 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-6">
                 <Wrench className="h-10 w-10 text-white" />
               </div>
