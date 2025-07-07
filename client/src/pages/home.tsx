@@ -206,7 +206,7 @@ export default function HomePage() {
           </div>
 
           {/* Additional Services Grid */}
-          <div className="grid md:grid-cols-2 gap-6 max-w-lg mx-auto">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             <div className="text-center p-6 bg-gray-800 rounded-lg">
               <Paintbrush className="h-8 w-8 text-blue-400 mx-auto mb-3" />
               <h4 className="font-semibold text-white mb-2">Painting</h4>
@@ -217,6 +217,18 @@ export default function HomePage() {
               <Hammer className="h-8 w-8 text-purple-400 mx-auto mb-3" />
               <h4 className="font-semibold text-white mb-2">Carpentry</h4>
               <p className="text-sm text-white opacity-80">Custom woodwork & repairs</p>
+            </div>
+            
+            <div className="text-center p-6 bg-gray-800 rounded-lg">
+              <CheckCircle className="h-8 w-8 text-orange-400 mx-auto mb-3" />
+              <h4 className="font-semibold text-white mb-2">Tile</h4>
+              <p className="text-sm text-white opacity-80">Tile installation & repair</p>
+            </div>
+            
+            <div className="text-center p-6 bg-gray-800 rounded-lg">
+              <Home className="h-8 w-8 text-green-400 mx-auto mb-3" />
+              <h4 className="font-semibold text-white mb-2">Windows & Door Installs</h4>
+              <p className="text-sm text-white opacity-80">Professional installation service</p>
             </div>
           </div>
         </div>
