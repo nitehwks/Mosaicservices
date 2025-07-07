@@ -39,7 +39,6 @@ export default function Navigation() {
                 <h1 className="text-xl font-bold text-gray-900">
                   Mosaic Services
                 </h1>
-                <p className="text-sm text-gray-700">Professional Handyman</p>
               </div>
             </Link>
           </div>
