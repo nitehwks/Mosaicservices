@@ -198,7 +198,7 @@ export default function HomePage() {
                 <Wrench className="h-10 w-10 text-white" />
               </div>
               <h3 className="text-2xl font-bold text-white mb-4">Handyman Services</h3>
-              <p className="text-white mb-6 opacity-90">Professional repair services, maintenance, painting, electrical, plumbing, and carpentry work.</p>
+              <p className="text-white mb-6 opacity-90">Professional repair services, maintenance, painting, and carpentry work.</p>
               <Link href="/handyman-services" className="btn-primary">
                 View Handyman Services
               </Link>
@@ -206,23 +206,11 @@ export default function HomePage() {
           </div>
 
           {/* Additional Services Grid */}
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid md:grid-cols-2 gap-6 max-w-lg mx-auto">
             <div className="text-center p-6 bg-gray-800 rounded-lg">
               <Paintbrush className="h-8 w-8 text-blue-400 mx-auto mb-3" />
               <h4 className="font-semibold text-white mb-2">Painting</h4>
               <p className="text-sm text-white opacity-80">Interior & exterior painting</p>
-            </div>
-            
-            <div className="text-center p-6 bg-gray-800 rounded-lg">
-              <Zap className="h-8 w-8 text-orange-400 mx-auto mb-3" />
-              <h4 className="font-semibold text-white mb-2">Electrical</h4>
-              <p className="text-sm text-white opacity-80">Fixtures & outlet installation</p>
-            </div>
-            
-            <div className="text-center p-6 bg-gray-800 rounded-lg">
-              <Droplets className="h-8 w-8 text-green-400 mx-auto mb-3" />
-              <h4 className="font-semibold text-white mb-2">Plumbing</h4>
-              <p className="text-sm text-white opacity-80">Repairs & installations</p>
             </div>
             
             <div className="text-center p-6 bg-gray-800 rounded-lg">
