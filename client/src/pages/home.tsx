@@ -173,8 +173,8 @@ export default function HomePage() {
               {/* Bath Slideshow */}
               <div className="relative rounded-lg overflow-hidden mb-6 h-48">
                 <img 
-                  src="/images/bathroom-renovation-gallery.jpg"
-                  alt="Bathroom Renovation"
+                  src="/images/bathroom-shower-tile.jpg"
+                  alt="Natural Stone Bathroom Design"
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
