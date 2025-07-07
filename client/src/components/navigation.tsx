@@ -36,7 +36,7 @@ export default function Navigation() {
                 className="h-12 w-12 rounded-lg object-cover"
               />
               <div>
-                <h1 className="text-xl font-bold text-gray-900">
+                <h1 className="text-lg font-bold text-gray-900">
                   Mosaic Services
                 </h1>
               </div>
