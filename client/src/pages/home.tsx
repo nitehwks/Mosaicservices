@@ -194,7 +194,7 @@ export default function HomePage() {
               {/* Kitchen Slideshow */}
               <div className="relative rounded-lg overflow-hidden mb-6 h-48">
                 <img 
-                  src="/images/open-concept-kitchen-gallery.jpg"
+                  src="/images/open-kitchen-island-gallery.jpg"
                   alt="Open Concept Kitchen with Island"
                   className="w-full h-full object-cover"
                 />
