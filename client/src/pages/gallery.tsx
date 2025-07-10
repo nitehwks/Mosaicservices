@@ -73,9 +73,9 @@ function ProjectCard({ project }: { project: GalleryProject }) {
 
   return (
     <Card className="bg-stone-50 shadow-lg hover:shadow-xl transition-shadow duration-300 border border-stone-200">
-      <div className={`grid ${hasBothImages ? 'grid-cols-2' : 'grid-cols-1'} min-h-[300px] gap-2 p-2`}>
+      <div className={`grid ${hasBothImages ? (project.title === 'Custom Tile Shower Installation' ? 'grid-cols-3' : 'grid-cols-2') : 'grid-cols-1'} min-h-[300px] gap-2 p-2`}>
         {hasBeforeImage && (
-          <div className="relative overflow-hidden rounded-lg">
+          <div className={`relative overflow-hidden rounded-lg ${project.title === 'Custom Tile Shower Installation' ? 'col-span-1' : ''}`}>
             <img
               src={project.beforeImageUrl}
               alt={`${project.title} - Before`}
@@ -93,7 +93,7 @@ function ProjectCard({ project }: { project: GalleryProject }) {
           </div>
         )}
         {hasAfterImage && (
-          <div className="relative overflow-hidden rounded-lg">
+          <div className={`relative overflow-hidden rounded-lg ${project.title === 'Custom Tile Shower Installation' ? 'col-span-2' : ''}`}>
             <img
               src={project.afterImageUrl}
               alt={`${project.title} - After`}
