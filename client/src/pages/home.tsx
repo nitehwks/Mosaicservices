@@ -64,9 +64,11 @@ export default function HomePage() {
     },
     {
       image: "/images/deck-construction-gallery.jpg",
+      afterImage: "/images/deck-with-railings-complete.png",
       title: "Professional Deck Construction",
       description: "Expert deck building and repair services with quality materials and craftsmanship",
-      alt: "Deck Construction & Repair by Mosaic Services"
+      alt: "Deck Construction & Repair by Mosaic Services",
+      showBeforeAfter: true
     }
   ];
 
@@ -134,15 +136,40 @@ export default function HomePage() {
           <div className="mb-16">
             <div className="relative rounded-2xl overflow-hidden shadow-2xl max-w-5xl mx-auto">
               <div className="relative">
-                <img 
-                  src={featuredProjects[currentSlide].image}
-                  alt={featuredProjects[currentSlide].alt}
-                  className={`w-full h-96 transition-opacity duration-500 ${
-                    featuredProjects[currentSlide].image.includes('rustic-bathroom') 
-                      ? 'object-cover object-center' 
-                      : 'object-cover'
-                  }`}
-                />
+                {featuredProjects[currentSlide].showBeforeAfter ? (
+                  <div className="grid grid-cols-2 h-96">
+                    <div className="relative">
+                      <img 
+                        src={featuredProjects[currentSlide].image}
+                        alt={`${featuredProjects[currentSlide].alt} - Before`}
+                        className="w-full h-full object-cover"
+                      />
+                      <div className="absolute top-4 left-4">
+                        <span className="bg-red-100 text-red-800 text-xs px-2 py-1 rounded">Before</span>
+                      </div>
+                    </div>
+                    <div className="relative">
+                      <img 
+                        src={featuredProjects[currentSlide].afterImage}
+                        alt={`${featuredProjects[currentSlide].alt} - After`}
+                        className="w-full h-full object-cover"
+                      />
+                      <div className="absolute top-4 right-4">
+                        <span className="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">After</span>
+                      </div>
+                    </div>
+                  </div>
+                ) : (
+                  <img 
+                    src={featuredProjects[currentSlide].image}
+                    alt={featuredProjects[currentSlide].alt}
+                    className={`w-full h-96 transition-opacity duration-500 ${
+                      featuredProjects[currentSlide].image.includes('rustic-bathroom') 
+                        ? 'object-cover object-center' 
+                        : 'object-cover'
+                    }`}
+                  />
+                )}
                 <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
                 <div className="absolute bottom-6 left-6 text-white">
                   <h3 className="text-2xl font-bold mb-2">{featuredProjects[currentSlide].title}</h3>
