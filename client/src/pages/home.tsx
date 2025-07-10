@@ -64,9 +64,9 @@ export default function HomePage() {
     },
     {
       image: "/images/deck-with-railings-complete.png",
-      title: "Professional Deck Construction",
-      description: "Expert deck building and repair services with quality materials and craftsmanship",
-      alt: "Deck Construction & Repair by Mosaic Services"
+      title: "Professional Repair Services",
+      description: "Expert repair services with quality materials and craftsmanship for your outdoor spaces",
+      alt: "Professional Repair Services by Mosaic Services"
     }
   ];
 
