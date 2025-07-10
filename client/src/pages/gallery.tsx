@@ -97,7 +97,7 @@ function ProjectCard({ project }: { project: GalleryProject }) {
             <img
               src={project.afterImageUrl}
               alt={`${project.title} - After`}
-              className="w-full h-full object-cover"
+              className={`w-full h-full ${project.title === 'Complete Bathroom Remodel' ? 'object-contain bg-gray-100' : 'object-cover'}`}
               onError={(e) => {
                 console.log('After image failed to load:', project.afterImageUrl);
                 e.currentTarget.style.display = 'none';
