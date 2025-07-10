@@ -34,9 +34,14 @@ export default function GalleryPage() {
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h1 className="text-4xl md:text-5xl font-bold text-dark-slate mb-4">Project Gallery</h1>
-          <p className="text-xl text-secondary max-w-3xl mx-auto">
+          <p className="text-xl text-secondary max-w-3xl mx-auto mb-4">
             See the transformations we've created for our satisfied clients. Each project showcases our commitment to quality craftsmanship.
           </p>
+          <div className="text-center">
+            <p className="text-lg font-bold text-orange-500">
+              Mosaic Services <span className="text-2xl text-orange-600 font-black">LLC</span>
+            </p>
+          </div>
         </div>
 
         {isLoading ? (

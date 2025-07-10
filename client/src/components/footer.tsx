@@ -9,7 +9,7 @@ export default function Footer() {
           {/* Company Info */}
           <div>
             <h3 className="text-2xl font-bold mb-4">
-              Mosaic Services <span className="text-accent">LLC</span>
+              Mosaic Services <span className="text-orange-400 font-bold">LLC</span>
             </h3>
             <p className="text-gray-300 mb-4">
               Comprehensive handyman and home repair services with over 10 years of experience 
@@ -100,7 +100,7 @@ nate@mosaicservicesllc.com
         <div className="border-t border-gray-600 mt-8 pt-8 text-center">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <p className="text-gray-300 mb-4 md:mb-0">
-              &copy; 2024 Mosaic Services LLC. All rights reserved.
+              &copy; 2024 Mosaic Services <span className="text-orange-400 font-bold">LLC</span>. All rights reserved.
             </p>
             <div className="flex space-x-6 text-sm">
               <a href="#" className="text-gray-300 hover:text-accent transition-colors">
