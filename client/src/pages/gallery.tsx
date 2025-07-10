@@ -79,7 +79,7 @@ function ProjectCard({ project }: { project: GalleryProject }) {
             <img
               src={project.beforeImageUrl}
               alt={`${project.title} - Before`}
-              className={`w-full h-full ${project.title === 'Complete Bathroom Remodel' ? 'object-contain bg-gray-100' : 'object-cover'}`}
+              className={`w-full h-full ${(project.title === 'Complete Bathroom Remodel' || project.title === 'Custom Tile Shower Installation') ? 'object-contain bg-gray-100' : 'object-cover'}`}
               onError={(e) => {
                 console.log('Before image failed to load:', project.beforeImageUrl);
                 e.currentTarget.style.display = 'none';
@@ -97,7 +97,7 @@ function ProjectCard({ project }: { project: GalleryProject }) {
             <img
               src={project.afterImageUrl}
               alt={`${project.title} - After`}
-              className={`w-full h-full ${project.title === 'Complete Bathroom Remodel' ? 'object-contain bg-gray-100' : 'object-cover'}`}
+              className={`w-full h-full ${(project.title === 'Complete Bathroom Remodel' || project.title === 'Custom Tile Shower Installation') ? 'object-contain bg-gray-100' : 'object-cover'}`}
               onError={(e) => {
                 console.log('After image failed to load:', project.afterImageUrl);
                 e.currentTarget.style.display = 'none';
