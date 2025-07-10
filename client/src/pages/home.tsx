@@ -63,12 +63,10 @@ export default function HomePage() {
       alt: "Rustic Bathroom Renovation by Mosaic Services"
     },
     {
-      image: "/images/deck-construction-gallery.jpg",
-      afterImage: "/images/deck-with-railings-complete.png",
+      image: "/images/deck-with-railings-complete.png",
       title: "Professional Deck Construction",
       description: "Expert deck building and repair services with quality materials and craftsmanship",
-      alt: "Deck Construction & Repair by Mosaic Services",
-      showBeforeAfter: true
+      alt: "Deck Construction & Repair by Mosaic Services"
     }
   ];
 
