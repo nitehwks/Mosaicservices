@@ -141,13 +141,6 @@ export default function HomePage() {
         <div className="relative z-10 h-full flex items-center justify-center">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center">
-              <div className="mb-8">
-                <img 
-                  src={logoImage} 
-                  alt="Mosaic Services LLC Logo" 
-                  className="h-48 w-auto mx-auto mb-6 rounded-lg shadow-2xl"
-                />
-              </div>
               <h1 className="text-4xl md:text-6xl font-bold mb-6 text-white drop-shadow-2xl">
                 Mosaic Services LLC<br />Home Repair Specialist
               </h1>
