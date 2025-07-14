@@ -103,9 +103,9 @@ export default function HomePage() {
               <img
                 src={project.image}
                 alt={project.alt}
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover brightness-125 contrast-110"
               />
-              <div className="absolute inset-0 bg-black/50"></div>
+              <div className="absolute inset-0 bg-black/40"></div>
             </div>
           ))}
         </div>
