@@ -67,6 +67,12 @@ export default function HomePage() {
       title: "Professional Repair Services",
       description: "Expert repair services with quality materials and craftsmanship for your outdoor spaces",
       alt: "Professional Repair Services by Mosaic Services"
+    },
+    {
+      image: "/images/outdoor-fireplace-feature.jpg",
+      title: "Outdoor Fireplace Installation",
+      description: "Custom outdoor fireplaces and fire features for your patio and backyard entertainment",
+      alt: "Outdoor Fireplace Installation by Mosaic Services"
     }
   ];
 
