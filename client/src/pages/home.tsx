@@ -89,33 +89,90 @@ export default function HomePage() {
 
   return (
     <div style={{ backgroundColor: '#1e3a5f', minHeight: '100vh' }}>
-      {/* Hero Section */}
-      <section className="hero-section-with-kitchen-bg">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center">
-            <div className="mb-8">
-              <img 
-                src={logoImage} 
-                alt="Mosaic Services LLC Logo" 
-                className="h-60 w-auto mx-auto mb-6 rounded-lg shadow-lg"
+      {/* Hero Section with Background Slideshow */}
+      <section className="relative h-screen overflow-hidden">
+        {/* Background Slideshow */}
+        <div className="absolute inset-0">
+          {featuredProjects.map((project, index) => (
+            <div
+              key={index}
+              className={`absolute inset-0 transition-opacity duration-1000 ${
+                index === currentSlide ? 'opacity-100' : 'opacity-0'
+              }`}
+            >
+              <img
+                src={project.image}
+                alt={project.alt}
+                className="w-full h-full object-cover"
               />
+              <div className="absolute inset-0 bg-black/50"></div>
             </div>
-            <h1 className="text-4xl md:text-6xl font-bold mb-6 text-white">
-              Home Repair Specialist
-            </h1>
-            <p className="text-xl mb-8 max-w-3xl mx-auto text-white">
-              Quality bathroom, kitchen remodeling & handyman services for your home. 
-              From small repairs to complete renovations, we do it all with expert craftsmanship.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href="/contact" className="btn-primary">
-                Get Free Estimate
-              </Link>
-              <a href="tel:(612) 501-4158" className="btn-secondary">
-                <Phone className="w-5 h-5" />
-                Call (612) 501-4158
-              </a>
+          ))}
+        </div>
+
+        {/* Navigation Arrows */}
+        <button 
+          onClick={prevSlide}
+          className="absolute left-6 top-1/2 -translate-y-1/2 bg-black/30 hover:bg-black/50 text-white p-3 rounded-full transition-colors z-10"
+        >
+          <ChevronLeft className="h-6 w-6" />
+        </button>
+        <button 
+          onClick={nextSlide}
+          className="absolute right-6 top-1/2 -translate-y-1/2 bg-black/30 hover:bg-black/50 text-white p-3 rounded-full transition-colors z-10"
+        >
+          <ChevronRight className="h-6 w-6" />
+        </button>
+        
+        {/* Slide Indicators */}
+        <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex space-x-2 z-10">
+          {featuredProjects.map((_, index) => (
+            <button
+              key={index}
+              onClick={() => setCurrentSlide(index)}
+              className={`w-3 h-3 rounded-full transition-colors ${
+                index === currentSlide ? 'bg-white' : 'bg-white/50'
+              }`}
+            />
+          ))}
+        </div>
+
+        {/* Hero Content */}
+        <div className="relative z-10 h-full flex items-center justify-center">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="text-center">
+              <div className="mb-8">
+                <img 
+                  src={logoImage} 
+                  alt="Mosaic Services LLC Logo" 
+                  className="h-48 w-auto mx-auto mb-6 rounded-lg shadow-2xl"
+                />
+              </div>
+              <h1 className="text-4xl md:text-6xl font-bold mb-6 text-white drop-shadow-2xl">
+                Mosaic Services LLC<br />Home Repair Specialist
+              </h1>
+              <p className="text-xl mb-8 max-w-3xl mx-auto text-white drop-shadow-lg">
+                Quality bathroom, kitchen remodeling & handyman services for your home. 
+                From small repairs to complete renovations, we do it all with expert craftsmanship.
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4 justify-center">
+                <Link href="/contact" className="btn-primary">
+                  Get Free Estimate
+                </Link>
+                <a href="tel:(612) 501-4158" className="btn-secondary">
+                  <Phone className="w-5 h-5" />
+                  Call (612) 501-4158
+                </a>
+              </div>
             </div>
+          </div>
+        </div>
+
+        {/* Project Info Overlay */}
+        <div className="absolute bottom-20 left-6 z-10 max-w-md">
+          <div className="bg-black/70 backdrop-blur-sm text-white p-4 rounded-lg">
+            <h3 className="text-lg font-semibold mb-2">{featuredProjects[currentSlide].title}</h3>
+            <p className="text-sm opacity-90">{featuredProjects[currentSlide].description}</p>
           </div>
         </div>
       </section>
@@ -130,79 +187,7 @@ export default function HomePage() {
             </p>
           </div>
           
-          {/* Featured Projects Slideshow */}
-          <div className="mb-16">
-            <div className="relative rounded-2xl overflow-hidden shadow-2xl max-w-5xl mx-auto">
-              <div className="relative">
-                {featuredProjects[currentSlide].showBeforeAfter ? (
-                  <div className="grid grid-cols-2 h-96">
-                    <div className="relative">
-                      <img 
-                        src={featuredProjects[currentSlide].image}
-                        alt={`${featuredProjects[currentSlide].alt} - Before`}
-                        className="w-full h-full object-cover"
-                      />
-                      <div className="absolute top-4 left-4">
-                        <span className="bg-red-100 text-red-800 text-xs px-2 py-1 rounded">Before</span>
-                      </div>
-                    </div>
-                    <div className="relative">
-                      <img 
-                        src={featuredProjects[currentSlide].afterImage}
-                        alt={`${featuredProjects[currentSlide].alt} - After`}
-                        className="w-full h-full object-cover"
-                      />
-                      <div className="absolute top-4 right-4">
-                        <span className="bg-green-100 text-green-800 text-xs px-2 py-1 rounded">After</span>
-                      </div>
-                    </div>
-                  </div>
-                ) : (
-                  <img 
-                    src={featuredProjects[currentSlide].image}
-                    alt={featuredProjects[currentSlide].alt}
-                    className={`w-full h-96 transition-opacity duration-500 ${
-                      featuredProjects[currentSlide].image.includes('rustic-bathroom') 
-                        ? 'object-cover object-center' 
-                        : 'object-cover'
-                    }`}
-                  />
-                )}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
-                <div className="absolute bottom-6 left-6 text-white">
-                  <h3 className="text-2xl font-bold mb-2">{featuredProjects[currentSlide].title}</h3>
-                  <p className="text-lg text-white">{featuredProjects[currentSlide].description}</p>
-                </div>
-                
-                {/* Navigation Arrows */}
-                <button 
-                  onClick={prevSlide}
-                  className="absolute left-4 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/70 text-white p-2 rounded-full transition-colors"
-                >
-                  <ChevronLeft className="h-6 w-6" />
-                </button>
-                <button 
-                  onClick={nextSlide}
-                  className="absolute right-4 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/70 text-white p-2 rounded-full transition-colors"
-                >
-                  <ChevronRight className="h-6 w-6" />
-                </button>
-                
-                {/* Slide Indicators */}
-                <div className="absolute bottom-4 right-6 flex space-x-2">
-                  {featuredProjects.map((_, index) => (
-                    <button
-                      key={index}
-                      onClick={() => setCurrentSlide(index)}
-                      className={`w-3 h-3 rounded-full transition-colors ${
-                        index === currentSlide ? 'bg-white' : 'bg-white/50'
-                      }`}
-                    />
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
+
 
           <div className="grid md:grid-cols-3 gap-8 mb-12">
             {/* Bathroom Remodeling */}
