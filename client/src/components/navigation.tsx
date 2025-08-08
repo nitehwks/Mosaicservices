@@ -27,13 +27,13 @@ export default function Navigation() {
   return (
     <nav className="bg-white shadow-sm sticky top-0 z-50 border-b border-gray-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-36">
-          <div className="flex items-center ml-8">
+        <div className="flex justify-between items-center h-36 md:h-36">
+          <div className="flex items-center ml-2 md:ml-8">
             <Link href="/" className="flex items-center">
               <img 
                 src={logoImage} 
                 alt="Mosaic Services LLC Logo" 
-                className="h-32 w-32 rounded-lg object-cover"
+                className="h-20 w-20 md:h-32 md:w-32 rounded-lg object-cover"
               />
             </Link>
           </div>
@@ -64,32 +64,32 @@ export default function Navigation() {
           </div>
 
           {/* Mobile menu button */}
-          <div className="md:hidden">
+          <div className="md:hidden mr-2">
             <Sheet open={mobileMenuOpen} onOpenChange={setMobileMenuOpen}>
               <SheetTrigger asChild>
-                <Button variant="ghost" size="icon">
+                <Button variant="ghost" size="icon" className="h-12 w-12">
                   <Menu className="h-6 w-6 text-gray-800" />
                 </Button>
               </SheetTrigger>
               <SheetContent side="right" className="w-[300px] sm:w-[400px]">
-                <div className="flex flex-col space-y-4 mt-8">
+                <div className="flex flex-col space-y-2 mt-8">
                   {navigation.map((item) => (
                     <Link
                       key={item.name}
                       href={item.href}
-                      className={`block px-3 py-2 font-medium text-lg ${
+                      className={`block px-4 py-4 font-medium text-lg rounded-lg min-h-[48px] flex items-center transition-colors ${
                         isActive(item.href)
-                          ? "text-blue-700"
-                          : "text-gray-800 hover:text-blue-700"
+                          ? "text-blue-700 bg-blue-50"
+                          : "text-gray-800 hover:text-blue-700 hover:bg-gray-50"
                       }`}
                       onClick={() => setMobileMenuOpen(false)}
                     >
                       {item.name}
                     </Link>
                   ))}
-                  <Button asChild className="bg-blue-700 hover:bg-blue-800 text-white mt-4">
-                    <a href="tel:(612) 501-4158">
-                      <Phone className="mr-2 h-4 w-4" />
+                  <Button asChild className="bg-blue-700 hover:bg-blue-800 text-white mt-6 h-12">
+                    <a href="tel:(612) 501-4158" className="flex items-center justify-center">
+                      <Phone className="mr-2 h-5 w-5" />
                       (612) 501-4158
                     </a>
                   </Button>
