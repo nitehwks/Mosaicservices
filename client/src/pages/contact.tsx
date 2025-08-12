@@ -284,10 +284,10 @@ export default function ContactPage() {
                     <div>
                       <p className="font-medium text-dark-slate">Email</p>
                       <a
-                        href="mailto:nate@mosaicservicesllc.com"
+                        href="mailto:natejonlewis@gmail.com"
                         className="text-primary hover:text-blue-700 transition-colors"
                       >
-                        nate@mosaicservicesllc.com
+                        natejonlewis@gmail.com
                       </a>
                     </div>
                   </div>

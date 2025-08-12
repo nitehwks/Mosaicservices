@@ -4,6 +4,9 @@
 Professional handyman services website for Mosaic Services LLC, serving the Twin Cities metropolitan area. The website showcases general repairs, painting, home improvements, electrical work, plumbing, and carpentry services.
 
 ## Recent Changes
+- **Aug 12, 2025**: Updated contact email address from nate@mosaicservicesllc.com to natejonlewis@gmail.com
+- **Aug 12, 2025**: Improved mobile menu text contrast - changed to light gray for better readability
+- **Aug 12, 2025**: Completed comprehensive mobile optimization - navigation, hero section, service cards, touch targets
 - **Jan 4, 2025**: Added Outdoor Fireplace photo to slideshow
 - **Jan 4, 2025**: Made slideshow images brighter with enhanced brightness and contrast
 - **Jan 4, 2025**: Centered logo better in navigation with margin spacing
