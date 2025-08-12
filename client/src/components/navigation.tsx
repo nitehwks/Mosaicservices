@@ -80,7 +80,7 @@ export default function Navigation() {
                       className={`block px-4 py-4 font-medium text-lg rounded-lg min-h-[48px] flex items-center transition-colors ${
                         isActive(item.href)
                           ? "text-blue-700 bg-blue-50"
-                          : "text-gray-800 hover:text-blue-700 hover:bg-gray-50"
+                          : "text-gray-100 hover:text-white hover:bg-gray-100 hover:text-gray-800"
                       }`}
                       onClick={() => setMobileMenuOpen(false)}
                     >
