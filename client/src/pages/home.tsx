@@ -54,7 +54,7 @@ export default function HomePage() {
     {
       image: "/images/vanity-featured.jpg", 
       title: "Custom Bathroom Vanities",
-      description: "Elegant vanities with marble countertops, custom cabinetry, and sophisticated finishes",
+      description: "Elegant vanities with marble countertops and sophisticated finishes",
       alt: "Custom Bathroom Vanity by Mosaic Services"
     },
     {
@@ -236,7 +236,7 @@ export default function HomePage() {
                 <ChefHat className="h-8 w-8 md:h-10 md:w-10 text-white" />
               </div>
               <h3 className="text-xl md:text-2xl font-bold text-white mb-3 md:mb-4">Kitchen Remodeling</h3>
-              <p className="text-white mb-4 md:mb-6 opacity-90 text-sm md:text-base">Transform your kitchen with custom cabinets, countertops, backsplashes, and appliance installation.</p>
+              <p className="text-white mb-4 md:mb-6 opacity-90 text-sm md:text-base">Transform your kitchen with countertops, backsplashes, tile work, and appliance installation.</p>
               <Link href="/kitchen-services" className="btn-primary min-h-[48px] px-4 py-3 text-sm md:text-base">
                 View Kitchen Services
               </Link>

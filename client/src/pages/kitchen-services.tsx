@@ -1,6 +1,6 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { Check, ChefHat, Hammer, Paintbrush, Zap } from "lucide-react";
+import { Check, ChefHat, Zap } from "lucide-react";
 
 export default function KitchenServicesPage() {
   return (
@@ -10,7 +10,7 @@ export default function KitchenServicesPage() {
         <div className="text-center mb-16">
           <h1 className="text-4xl md:text-5xl font-bold text-black mb-4">Kitchen Remodeling Services</h1>
           <p className="text-xl text-black max-w-3xl mx-auto">
-            Transform your kitchen with custom cabinets, countertops, backsplashes, and appliance installation. 
+            Transform your kitchen with countertops, backsplashes, tile work, and appliance installation. 
             Complete kitchen renovations from design to finish.
           </p>
         </div>
@@ -30,7 +30,7 @@ export default function KitchenServicesPage() {
               <ul className="space-y-3 mb-8 text-left max-w-lg mx-auto">
                 <li className="flex items-center text-black">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Custom cabinet design and installation
+                  Complete kitchen design and layout
                 </li>
                 <li className="flex items-center text-black">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
@@ -51,47 +51,6 @@ export default function KitchenServicesPage() {
               </ul>
               <Button asChild className="bg-primary hover:bg-blue-700 text-white">
                 <Link href="/contact">Get Kitchen Quote</Link>
-              </Button>
-            </div>
-          </div>
-        </div>
-
-        {/* Cabinet Services */}
-        <div className="mb-20">
-          <div className="max-w-4xl mx-auto text-center">
-            <div>
-              <div className="w-20 h-20 bg-primary rounded-lg flex items-center justify-center mx-auto mb-6">
-                <Hammer className="text-white h-12 w-12" />
-              </div>
-              <h2 className="text-3xl font-bold text-black mb-6">Cabinet Installation & Refinishing</h2>
-              <p className="text-lg text-black mb-6">
-                Expert cabinet services including new installation, refinishing, and custom modifications.
-                Transform your kitchen storage with professional craftsmanship.
-              </p>
-              <ul className="space-y-3 mb-8 text-left max-w-lg mx-auto">
-                <li className="flex items-center text-black">
-                  <Check className="text-green-500 mr-3 h-5 w-5" />
-                  New cabinet installation
-                </li>
-                <li className="flex items-center text-black">
-                  <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Cabinet refinishing and painting
-                </li>
-                <li className="flex items-center text-black">
-                  <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Hardware installation and upgrade
-                </li>
-                <li className="flex items-center text-black">
-                  <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Custom cabinet modifications
-                </li>
-                <li className="flex items-center text-black">
-                  <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Soft-close drawer and door installation
-                </li>
-              </ul>
-              <Button asChild className="bg-primary hover:bg-blue-700 text-white">
-                <Link href="/contact">Get Cabinet Quote</Link>
               </Button>
             </div>
           </div>

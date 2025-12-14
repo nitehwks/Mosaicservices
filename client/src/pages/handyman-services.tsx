@@ -75,7 +75,7 @@ export default function HandymanServicesPage() {
                 </li>
                 <li className="flex items-center text-black">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Cabinet and furniture painting
+                  Furniture and trim painting
                 </li>
                 <li className="flex items-center text-black">
                   <Check className="text-green-500 mr-3 h-5 w-5" />

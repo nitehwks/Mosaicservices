@@ -121,7 +121,7 @@ export default function ServicesPage() {
                 </li>
                 <li className="flex items-center text-secondary">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Cabinet and vanity installation
+                  Vanity installation
                 </li>
                 <li className="flex items-center text-secondary">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
