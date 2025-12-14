@@ -25,6 +25,7 @@ import {
 } from "lucide-react";
 import TestimonialCarousel from "@/components/testimonial-carousel";
 import logoImage from "@assets/a0a7a0d0-5f4b-4638-9b96-7a463277ab4e_1749290608963.jpeg";
+import familyImage from "@assets/c79f53e1-6f37-44d0-84bc-2925bd06153b_1765753063573.jpeg";
 
 export default function HomePage() {
   const { data: testimonials = [] } = useQuery({
@@ -32,6 +33,12 @@ export default function HomePage() {
   });
 
   const featuredProjects = [
+    {
+      image: familyImage,
+      title: "Family-Owned & Operated",
+      description: "Trusted local handyman services for your home - serving the Twin Cities with pride",
+      alt: "Mosaic Services LLC Family"
+    },
     {
       image: "/images/modern-kitchen-white-gallery.jpg",
       title: "Contemporary Kitchen Transformation",
