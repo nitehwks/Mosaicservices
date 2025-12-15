@@ -83,15 +83,23 @@ export default function HandymanServicesPage() {
                 </li>
                 <li className="flex items-center text-black">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Furniture and trim painting
+                  Enamel trim painting
                 </li>
                 <li className="flex items-center text-black">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Trim and molding installation
+                  Cabinet painting
                 </li>
                 <li className="flex items-center text-black">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Shiplap and decorative finishes
+                  Whole house or touch up painting (exterior or interior)
+                </li>
+                <li className="flex items-center text-black">
+                  <Check className="text-green-500 mr-3 h-5 w-5" />
+                  Staining projects
+                </li>
+                <li className="flex items-center text-black">
+                  <Check className="text-green-500 mr-3 h-5 w-5" />
+                  Caulking services
                 </li>
               </ul>
               <Button asChild className="bg-primary hover:bg-blue-700 text-white">
