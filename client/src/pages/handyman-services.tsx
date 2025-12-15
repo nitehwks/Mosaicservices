@@ -220,6 +220,38 @@ export default function HandymanServicesPage() {
                   <Check className="text-green-500 mr-3 h-5 w-5" />
                   Wood refinishing and restoration
                 </li>
+                <li className="flex items-center text-black">
+                  <Check className="text-green-500 mr-3 h-5 w-5" />
+                  Cabinet door and drawer repairs
+                </li>
+                <li className="flex items-center text-black">
+                  <Check className="text-green-500 mr-3 h-5 w-5" />
+                  Shelf and closet repairs or installs
+                </li>
+                <li className="flex items-center text-black">
+                  <Check className="text-green-500 mr-3 h-5 w-5" />
+                  Siding repair (vinyl, fiber cement, wood)
+                </li>
+                <li className="flex items-center text-black">
+                  <Check className="text-green-500 mr-3 h-5 w-5" />
+                  Rot repair on trim and fascia
+                </li>
+                <li className="flex items-center text-black">
+                  <Check className="text-green-500 mr-3 h-5 w-5" />
+                  Fencing and post replacement
+                </li>
+                <li className="flex items-center text-black">
+                  <Check className="text-green-500 mr-3 h-5 w-5" />
+                  Gutter repair and reattachment
+                </li>
+                <li className="flex items-center text-black">
+                  <Check className="text-green-500 mr-3 h-5 w-5" />
+                  Weatherproofing and sealing
+                </li>
+                <li className="flex items-center text-black">
+                  <Check className="text-green-500 mr-3 h-5 w-5" />
+                  Deck repair and modification
+                </li>
               </ul>
               <Button asChild className="bg-primary hover:bg-blue-700 text-white">
                 <Link href="/contact">Get Carpentry Quote</Link>
