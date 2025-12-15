@@ -265,29 +265,20 @@ export default function HomePage() {
           </div>
 
           {/* Additional Services Grid */}
-          <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
-            <div className="text-center p-4 md:p-6 bg-gray-800 rounded-lg">
-              <Paintbrush className="h-6 w-6 md:h-8 md:w-8 text-blue-400 mx-auto mb-2 md:mb-3" />
-              <h4 className="font-semibold text-white mb-1 md:mb-2 text-sm md:text-base">Painting</h4>
-              <p className="text-xs md:text-sm text-white opacity-80">Interior & exterior painting</p>
+          <div className="grid grid-cols-3 gap-3 md:gap-4">
+            <div className="text-center p-3 md:p-4 bg-gray-800 rounded-lg">
+              <Paintbrush className="h-5 w-5 md:h-6 md:w-6 text-blue-400 mx-auto mb-1 md:mb-2" />
+              <h4 className="font-semibold text-white text-xs md:text-sm">Painting</h4>
             </div>
             
-            <div className="text-center p-4 md:p-6 bg-gray-800 rounded-lg">
-              <Hammer className="h-6 w-6 md:h-8 md:w-8 text-purple-400 mx-auto mb-2 md:mb-3" />
-              <h4 className="font-semibold text-white mb-1 md:mb-2 text-sm md:text-base">Carpentry</h4>
-              <p className="text-xs md:text-sm text-white opacity-80">Custom woodwork & repairs</p>
+            <div className="text-center p-3 md:p-4 bg-gray-800 rounded-lg">
+              <Hammer className="h-5 w-5 md:h-6 md:w-6 text-purple-400 mx-auto mb-1 md:mb-2" />
+              <h4 className="font-semibold text-white text-xs md:text-sm">Carpentry</h4>
             </div>
             
-            <div className="text-center p-4 md:p-6 bg-gray-800 rounded-lg">
-              <CheckCircle className="h-6 w-6 md:h-8 md:w-8 text-orange-400 mx-auto mb-2 md:mb-3" />
-              <h4 className="font-semibold text-white mb-1 md:mb-2 text-sm md:text-base">Tile</h4>
-              <p className="text-xs md:text-sm text-white opacity-80">Tile installation & repair</p>
-            </div>
-            
-            <div className="text-center p-4 md:p-6 bg-gray-800 rounded-lg col-span-2 lg:col-span-1">
-              <Home className="h-6 w-6 md:h-8 md:w-8 text-green-400 mx-auto mb-2 md:mb-3" />
-              <h4 className="font-semibold text-white mb-1 md:mb-2 text-sm md:text-base">Windows & Door Installs</h4>
-              <p className="text-xs md:text-sm text-white opacity-80">Professional installation service</p>
+            <div className="text-center p-3 md:p-4 bg-gray-800 rounded-lg">
+              <CheckCircle className="h-5 w-5 md:h-6 md:w-6 text-orange-400 mx-auto mb-1 md:mb-2" />
+              <h4 className="font-semibold text-white text-xs md:text-sm">Tile</h4>
             </div>
           </div>
         </div>
