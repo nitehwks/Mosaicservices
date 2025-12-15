@@ -30,23 +30,31 @@ export default function HandymanServicesPage() {
               <ul className="space-y-3 mb-8 text-left max-w-lg mx-auto">
                 <li className="flex items-center text-black">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Drywall installation and repair
+                  General handyman repairs
                 </li>
                 <li className="flex items-center text-black">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Door and window repair/installation
+                  Drywall repair
                 </li>
                 <li className="flex items-center text-black">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Furniture assembly and mounting
+                  Interior and exterior door repairs
                 </li>
                 <li className="flex items-center text-black">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  General construction and carpentry
+                  Trim, baseboard, and molding repairs
                 </li>
                 <li className="flex items-center text-black">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Home maintenance and repairs
+                  Fence and gate repairs
+                </li>
+                <li className="flex items-center text-black">
+                  <Check className="text-green-500 mr-3 h-5 w-5" />
+                  Deck repairs (structural as well)
+                </li>
+                <li className="flex items-center text-black">
+                  <Check className="text-green-500 mr-3 h-5 w-5" />
+                  Caulking and sealing (windows, tubs, doors, etc.)
                 </li>
               </ul>
               <Button asChild className="bg-primary hover:bg-blue-700 text-white">
