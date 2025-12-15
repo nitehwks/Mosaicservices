@@ -228,6 +228,26 @@ export default function HandymanServicesPage() {
                 We handle furniture, fixtures, and equipment with care and precision.
               </p>
               <ul className="space-y-3 mb-8 text-left max-w-lg mx-auto">
+                <li className="flex items-center text-black">
+                  <Check className="text-green-500 mr-3 h-5 w-5" />
+                  TV wall mounting
+                </li>
+                <li className="flex items-center text-black">
+                  <Check className="text-green-500 mr-3 h-5 w-5" />
+                  Blinds, curtain rods, and shelves
+                </li>
+                <li className="flex items-center text-black">
+                  <Check className="text-green-500 mr-3 h-5 w-5" />
+                  Furniture assembly
+                </li>
+                <li className="flex items-center text-black">
+                  <Check className="text-green-500 mr-3 h-5 w-5" />
+                  Appliance installation
+                </li>
+                <li className="flex items-center text-black">
+                  <Check className="text-green-500 mr-3 h-5 w-5" />
+                  Door or window installation
+                </li>
               </ul>
               <Button asChild className="bg-primary hover:bg-blue-700 text-white">
                 <Link href="/contact">Get Assembly Quote</Link>
