@@ -255,6 +255,27 @@ export default function HandymanServicesPage() {
             </div>
           </div>
         </div>
+
+        {/* Specialty Services */}
+        <div className="mb-20">
+          <div className="max-w-4xl mx-auto text-center">
+            <div>
+              <div className="w-20 h-20 bg-primary rounded-lg flex items-center justify-center mx-auto mb-6">
+                <Wrench className="text-white h-12 w-12" />
+              </div>
+              <h2 className="text-3xl font-bold text-black mb-6">Specialty Services</h2>
+              <p className="text-lg text-black mb-6">
+                Specialized services for unique home improvement needs.
+                We tackle the projects that require extra care and expertise.
+              </p>
+              <ul className="space-y-3 mb-8 text-left max-w-lg mx-auto">
+              </ul>
+              <Button asChild className="bg-primary hover:bg-blue-700 text-white">
+                <Link href="/contact">Get Specialty Quote</Link>
+              </Button>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );
