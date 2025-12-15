@@ -74,12 +74,6 @@ export default function HomePage() {
       title: "Professional Repair Services",
       description: "Expert repair services with quality materials and craftsmanship for your outdoor spaces",
       alt: "Professional Repair Services by Mosaic Services"
-    },
-    {
-      image: "/images/outdoor-fireplace-feature.jpg",
-      title: "Outdoor Fireplace Installation",
-      description: "Custom outdoor fireplaces and fire features for your patio and backyard entertainment",
-      alt: "Outdoor Fireplace Installation by Mosaic Services"
     }
   ];
 
@@ -265,7 +259,7 @@ export default function HomePage() {
           </div>
 
           {/* Additional Services Grid */}
-          <div className="grid grid-cols-3 gap-3 md:gap-4">
+          <div className="grid grid-cols-4 gap-3 md:gap-4">
             <div className="text-center p-3 md:p-4 bg-gray-800 rounded-lg">
               <Paintbrush className="h-5 w-5 md:h-6 md:w-6 text-blue-400 mx-auto mb-1 md:mb-2" />
               <h4 className="font-semibold text-white text-xs md:text-sm">Painting</h4>
@@ -279,6 +273,11 @@ export default function HomePage() {
             <div className="text-center p-3 md:p-4 bg-gray-800 rounded-lg">
               <CheckCircle className="h-5 w-5 md:h-6 md:w-6 text-orange-400 mx-auto mb-1 md:mb-2" />
               <h4 className="font-semibold text-white text-xs md:text-sm">Tile</h4>
+            </div>
+            
+            <div className="text-center p-3 md:p-4 bg-gray-800 rounded-lg">
+              <Home className="h-5 w-5 md:h-6 md:w-6 text-green-400 mx-auto mb-1 md:mb-2" />
+              <h4 className="font-semibold text-white text-xs md:text-sm">Windows & Doors</h4>
             </div>
           </div>
         </div>
