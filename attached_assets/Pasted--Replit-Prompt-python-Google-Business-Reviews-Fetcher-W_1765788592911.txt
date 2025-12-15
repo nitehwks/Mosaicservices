@@ -1,0 +1,93 @@
+### **Replit Prompt:**
+
+```python
+# Google Business Reviews Fetcher & Website Updater
+
+# Step 1: Install required libraries
+"""
+pip install google-api-python-client google-auth google-auth-oauthlib google-auth-httplib2 flask schedule
+"""
+
+# Step 2: Import libraries
+import os
+import google.auth
+from google.oauth2 import service_account
+from googleapiclient.discovery import build
+from flask import Flask, render_template
+import schedule
+import time
+import threading
+
+# Step 3: Set up Google My Business API credentials
+""" 
+1. Create a Google Cloud project and enable the Google My Business API.
+2. Create service account credentials and download the JSON key file.
+3. Set the environment variable: os.environ["GOOGLE_APPLICATION_CREDENTIALS"] = "path/to/your/credentials.json"
+"""
+
+# Step 4: Initialize Google My Business API
+credentials, project = google.auth.default()
+service = build('mybusiness', 'v4', credentials=credentials)
+
+# Step 5: Fetch reviews function
+def fetch_reviews():
+    try:
+        # Replace with your Google Business location ID
+        location_id = "your_location_id"
+        
+        # Fetch reviews
+        reviews = service.accounts().locations().reviews().list(
+            parent=f"locations/{location_id}"
+        ).execute()
+        
+        # Save reviews to a file or database
+        with open("reviews.txt", "w") as file:
+            for review in reviews.get('reviews', []):
+                file.write(f"{review['comment']}\n")
+        
+        print("Reviews fetched and saved!")
+    except Exception as e:
+        print(f"Error fetching reviews: {e}")
+
+# Step 6: Schedule weekly review fetch
+schedule.every().week.do(fetch_reviews)
+
+# Step 7: Run scheduler in background
+def run_scheduler():
+    while True:
+        schedule.run_pending()
+        time.sleep(1)
+
+scheduler_thread = threading.Thread(target=run_scheduler)
+scheduler_thread.daemon = True
+scheduler_thread.start()
+
+# Step 8: Flask app to display reviews
+app = Flask(__name__)
+
+@app.route("/")
+def display_reviews():
+    try:
+        with open("reviews.txt", "r") as file:
+            reviews = file.readlines()
+        return render_template("reviews.html", reviews=reviews)
+    except Exception as e:
+        return f"Error displaying reviews: {e}"
+
+# Step 9: Run Flask app
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=8080)
+```
+
+---
+
+### **Quick Setup:**  
+1. Replace `"your_location_id"` with your actual Google Business location ID.  
+2. Update `"path/to/your/credentials.json"` with your Google API credentials file path.  
+3. Add a `templates/reviews.html` file to format and display reviews.  
+
+---
+
+### **Optional Enhancements:**  
+- Use a database (e.g., SQLite) instead of a text file for reviews.  
+- Add error handling for missing reviews or API issues.  
