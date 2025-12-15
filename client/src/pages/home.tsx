@@ -116,13 +116,15 @@ export default function HomePage() {
                   />
                 </div>
               ) : (
-                <img
-                  src={project.image}
-                  alt={project.alt}
-                  className="w-full h-full object-cover brightness-125 contrast-110"
-                />
+                <>
+                  <img
+                    src={project.image}
+                    alt={project.alt}
+                    className="w-full h-full object-cover brightness-125 contrast-110"
+                  />
+                  <div className="absolute inset-0 bg-black/40"></div>
+                </>
               )}
-              <div className="absolute inset-0 bg-black/40"></div>
             </div>
           ))}
         </div>
@@ -160,37 +162,41 @@ export default function HomePage() {
           ))}
         </div>
 
-        {/* Hero Content */}
-        <div className="relative z-10 h-full flex items-center justify-center">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="text-center px-4">
-              <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold mb-4 md:mb-6 text-white drop-shadow-2xl leading-tight">
-                Mosaic Services LLC<br />Home Repair Specialist
-              </h1>
-              <p className="text-lg sm:text-xl mb-6 md:mb-8 max-w-3xl mx-auto text-white drop-shadow-lg">
-                Quality bathroom, kitchen remodeling & handyman services for your home. 
-                From small repairs to complete renovations, we do it all with expert craftsmanship.
-              </p>
-              <div className="flex flex-col sm:flex-row gap-3 md:gap-4 justify-center max-w-md sm:max-w-none mx-auto">
-                <Link href="/contact" className="btn-primary min-h-[48px] px-6 py-3 text-base">
-                  Get Free Estimate
-                </Link>
-                <a href="tel:(612) 501-4158" className="btn-secondary min-h-[48px] px-6 py-3 text-base">
-                  <Phone className="w-5 h-5" />
-                  Call (612) 501-4158
-                </a>
+        {/* Hero Content - Hidden on first slide (family photo) */}
+        {currentSlide !== 0 && (
+          <div className="relative z-10 h-full flex items-center justify-center">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div className="text-center px-4">
+                <h1 className="text-3xl sm:text-4xl md:text-6xl font-bold mb-4 md:mb-6 text-white drop-shadow-2xl leading-tight">
+                  Mosaic Services LLC<br />Home Repair Specialist
+                </h1>
+                <p className="text-lg sm:text-xl mb-6 md:mb-8 max-w-3xl mx-auto text-white drop-shadow-lg">
+                  Quality bathroom, kitchen remodeling & handyman services for your home. 
+                  From small repairs to complete renovations, we do it all with expert craftsmanship.
+                </p>
+                <div className="flex flex-col sm:flex-row gap-3 md:gap-4 justify-center max-w-md sm:max-w-none mx-auto">
+                  <Link href="/contact" className="btn-primary min-h-[48px] px-6 py-3 text-base">
+                    Get Free Estimate
+                  </Link>
+                  <a href="tel:(612) 501-4158" className="btn-secondary min-h-[48px] px-6 py-3 text-base">
+                    <Phone className="w-5 h-5" />
+                    Call (612) 501-4158
+                  </a>
+                </div>
               </div>
             </div>
           </div>
-        </div>
+        )}
 
-        {/* Project Info Overlay */}
-        <div className="hidden md:block absolute bottom-20 left-6 z-10 max-w-md">
-          <div className="bg-black/70 backdrop-blur-sm text-white p-4 rounded-lg">
-            <h3 className="text-lg font-semibold mb-2">{featuredProjects[currentSlide].title}</h3>
-            <p className="text-sm opacity-90">{featuredProjects[currentSlide].description}</p>
+        {/* Project Info Overlay - Hidden on first slide (family photo) */}
+        {currentSlide !== 0 && (
+          <div className="hidden md:block absolute bottom-20 left-6 z-10 max-w-md">
+            <div className="bg-black/70 backdrop-blur-sm text-white p-4 rounded-lg">
+              <h3 className="text-lg font-semibold mb-2">{featuredProjects[currentSlide].title}</h3>
+              <p className="text-sm opacity-90">{featuredProjects[currentSlide].description}</p>
+            </div>
           </div>
-        </div>
+        )}
       </section>
 
       {/* Main Service Categories - House Pro Style */}
