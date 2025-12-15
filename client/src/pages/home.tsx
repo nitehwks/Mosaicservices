@@ -107,11 +107,21 @@ export default function HomePage() {
                 index === currentSlide ? 'opacity-100' : 'opacity-0'
               }`}
             >
-              <img
-                src={project.image}
-                alt={project.alt}
-                className="w-full h-full object-cover brightness-125 contrast-110"
-              />
+              {index === 0 ? (
+                <div className="w-full h-full flex items-center justify-center bg-[#1e3a5f]">
+                  <img
+                    src={project.image}
+                    alt={project.alt}
+                    className="max-w-[80%] max-h-[70%] md:max-w-[50%] md:max-h-[60%] object-contain rounded-lg shadow-2xl"
+                  />
+                </div>
+              ) : (
+                <img
+                  src={project.image}
+                  alt={project.alt}
+                  className="w-full h-full object-cover brightness-125 contrast-110"
+                />
+              )}
               <div className="absolute inset-0 bg-black/40"></div>
             </div>
           ))}
