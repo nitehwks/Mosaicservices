@@ -8,9 +8,6 @@ export default function Footer() {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Company Info */}
           <div>
-            <h3 className="text-2xl font-bold mb-4">
-              Mosaic Services <span className="text-orange-400 font-bold">LLC</span>
-            </h3>
             <p className="text-gray-600 mb-4">
               Comprehensive handyman and home repair services with over 10 years of experience 
               solving household problems throughout the metro area.
