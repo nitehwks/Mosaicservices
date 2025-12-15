@@ -88,10 +88,6 @@ export default function BathServicesPage() {
                   <Check className="text-green-500 mr-3 h-5 w-5" />
                   Water line and drain repair
                 </li>
-                <li className="flex items-center text-black">
-                  <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Emergency plumbing repairs
-                </li>
               </ul>
               <Button asChild className="bg-primary hover:bg-blue-700 text-white">
                 <Link href="/contact">Get Plumbing Quote</Link>
