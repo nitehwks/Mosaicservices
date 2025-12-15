@@ -206,10 +206,6 @@ export default function HandymanServicesPage() {
               <ul className="space-y-3 mb-8 text-left max-w-lg mx-auto">
                 <li className="flex items-center text-black">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Custom shelving and built-ins
-                </li>
-                <li className="flex items-center text-black">
-                  <Check className="text-green-500 mr-3 h-5 w-5" />
                   Trim and molding installation
                 </li>
                 <li className="flex items-center text-black">
