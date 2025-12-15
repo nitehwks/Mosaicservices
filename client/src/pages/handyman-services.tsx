@@ -210,10 +210,6 @@ export default function HandymanServicesPage() {
                 </li>
                 <li className="flex items-center text-black">
                   <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Deck and fence repairs
-                </li>
-                <li className="flex items-center text-black">
-                  <Check className="text-green-500 mr-3 h-5 w-5" />
                   Flooring installation and repair
                 </li>
                 <li className="flex items-center text-black">
