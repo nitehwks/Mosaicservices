@@ -109,47 +109,6 @@ export default function HandymanServicesPage() {
           </div>
         </div>
 
-        {/* Tile Services */}
-        <div className="mb-20">
-          <div className="max-w-4xl mx-auto text-center">
-            <div>
-              <div className="w-20 h-20 bg-primary rounded-lg flex items-center justify-center mx-auto mb-6">
-                <CheckCircle className="text-white h-12 w-12" />
-              </div>
-              <h2 className="text-3xl font-bold text-black mb-6">Tile Installation & Repair</h2>
-              <p className="text-lg text-black mb-6">
-                Professional tile installation and repair services for kitchens, bathrooms, and floors.
-                Quality craftsmanship with attention to detail and lasting results.
-              </p>
-              <ul className="space-y-3 mb-8 text-left max-w-lg mx-auto">
-                <li className="flex items-center text-black">
-                  <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Bathroom and kitchen tile installation
-                </li>
-                <li className="flex items-center text-black">
-                  <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Floor tile installation and repair
-                </li>
-                <li className="flex items-center text-black">
-                  <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Backsplash installation
-                </li>
-                <li className="flex items-center text-black">
-                  <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Tile replacement and repair
-                </li>
-                <li className="flex items-center text-black">
-                  <Check className="text-green-500 mr-3 h-5 w-5" />
-                  Grout cleaning and resealing
-                </li>
-              </ul>
-              <Button asChild className="bg-primary hover:bg-blue-700 text-white">
-                <Link href="/contact">Get Tile Quote</Link>
-              </Button>
-            </div>
-          </div>
-        </div>
-
         {/* Windows & Door Installation */}
         <div className="mb-20">
           <div className="max-w-4xl mx-auto text-center">
