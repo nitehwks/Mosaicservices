@@ -269,6 +269,22 @@ export default function HandymanServicesPage() {
                 We tackle the projects that require extra care and expertise.
               </p>
               <ul className="space-y-3 mb-8 text-left max-w-lg mx-auto">
+                <li className="flex items-center text-black">
+                  <Check className="text-green-500 mr-3 h-5 w-5" />
+                  Aging in place modifications
+                </li>
+                <li className="flex items-center text-black">
+                  <Check className="text-green-500 mr-3 h-5 w-5" />
+                  Rental property punch list work
+                </li>
+                <li className="flex items-center text-black">
+                  <Check className="text-green-500 mr-3 h-5 w-5" />
+                  Pre-sale home repair packages
+                </li>
+                <li className="flex items-center text-black">
+                  <Check className="text-green-500 mr-3 h-5 w-5" />
+                  Storm damage minor repairs
+                </li>
               </ul>
               <Button asChild className="bg-primary hover:bg-blue-700 text-white">
                 <Link href="/contact">Get Specialty Quote</Link>
