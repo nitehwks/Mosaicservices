@@ -214,6 +214,27 @@ export default function HandymanServicesPage() {
             </div>
           </div>
         </div>
+
+        {/* Installation and Assembly Services */}
+        <div className="mb-20">
+          <div className="max-w-4xl mx-auto text-center">
+            <div>
+              <div className="w-20 h-20 bg-primary rounded-lg flex items-center justify-center mx-auto mb-6">
+                <Settings className="text-white h-12 w-12" />
+              </div>
+              <h2 className="text-3xl font-bold text-black mb-6">Installation and Assembly Services</h2>
+              <p className="text-lg text-black mb-6">
+                Professional installation and assembly services for your home.
+                We handle furniture, fixtures, and equipment with care and precision.
+              </p>
+              <ul className="space-y-3 mb-8 text-left max-w-lg mx-auto">
+              </ul>
+              <Button asChild className="bg-primary hover:bg-blue-700 text-white">
+                <Link href="/contact">Get Assembly Quote</Link>
+              </Button>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );
