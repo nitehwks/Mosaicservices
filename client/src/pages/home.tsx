@@ -130,13 +130,15 @@ export default function HomePage() {
         {/* Navigation Arrows */}
         <button 
           onClick={prevSlide}
-          className="absolute left-2 md:left-6 top-1/2 -translate-y-1/2 bg-black/30 hover:bg-black/50 text-white p-3 md:p-3 rounded-full transition-colors z-10 touch-none min-h-[48px] min-w-[48px] flex items-center justify-center"
+          className="absolute left-2 md:left-6 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/70 text-white p-3 md:p-3 rounded-full transition-colors z-20 min-h-[48px] min-w-[48px] flex items-center justify-center cursor-pointer"
+          data-testid="slideshow-prev"
         >
           <ChevronLeft className="h-5 w-5 md:h-6 md:w-6" />
         </button>
         <button 
           onClick={nextSlide}
-          className="absolute right-2 md:right-6 top-1/2 -translate-y-1/2 bg-black/30 hover:bg-black/50 text-white p-3 md:p-3 rounded-full transition-colors z-10 touch-none min-h-[48px] min-w-[48px] flex items-center justify-center"
+          className="absolute right-2 md:right-6 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/70 text-white p-3 md:p-3 rounded-full transition-colors z-20 min-h-[48px] min-w-[48px] flex items-center justify-center cursor-pointer"
+          data-testid="slideshow-next"
         >
           <ChevronRight className="h-5 w-5 md:h-6 md:w-6" />
         </button>
